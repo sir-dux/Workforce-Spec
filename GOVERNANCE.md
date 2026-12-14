@@ -1,5 +1,7 @@
 # Axiom Hive Technology — Governance Specification
 
+**Version:** 1.0
+
 ## 1. Leadership and Command Structure
 
 | Role | Identity | Authority |
@@ -63,10 +65,11 @@ Failure on any pillar blocks output.
 
 | Repository | URL | Status |
 |------------|-----|--------|
+| CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | Accessible |
 | Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible |
 | project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible |
 | Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | Accessible |
-| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | HTTP 404 — not accessible, unverified |
-| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | HTTP 404 — not accessible, unverified |
+| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | Accessible (verified 2026-12-14) |
+| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Accessible (verified 2026-12-14) |
 
-Repositories marked not accessible are excluded from technical claims; no assumptions are made about their contents.
+Accessible repositories are treated as read-only sources; inaccessible repositories are excluded from technical claims; no assumptions are made about their contents.
