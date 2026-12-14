@@ -19,6 +19,16 @@
 | SFB-001 | docs/supportive-feedback.md | supportive-feedback, missing-spec-pattern | 1.0 | Draft | — | CHR-001 |
 | SPC-001 | docs/spec-updates.md | spec-update, filebase-update | 1.0 | Draft | — | CHR-001 |
 | REV-001 | REVIEW.md | review, audit-record | 1.0 | Draft | — | REV-001 |
+| DOC-002 | docs/README.md | axiom-hive-governance, five-step-sequence, index | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-003 | docs/five-step-implementation-sequence.md | five-step-sequence, select, apply, configure, structure, generate | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-004 | docs/verification-accountability-loop.md | verification-loop, evidence-check, accountability | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-005 | docs/role-authority-safeguards.md | role-boundaries, non-authoritative, human-authority | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-006 | docs/output-formatting-guidelines.md | output-formatting, prohibited-content, phrasing | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-007 | docs/hypothesis-management.md | hypothesis-management, evidence-differentiation | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-008 | docs/information-governance.md | information-governance, a-f-map, tagging | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-009 | docs/quick-reference-for-agents.md | quick-reference, stop-conditions | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
 
 ## 2. Functional Tag Map
 
@@ -56,6 +66,35 @@
 | filebase-update | Location rules for new or revised specs | SPC-001 |
 | review | Review record | REV-001 |
 | audit-record | Structured technical record of review and audit | REV-001 |
+| axiom-hive-governance | Axiom Hive governance documentation set | DOC-002 |
+| five-step-sequence | Select, Apply, Configure, Structure, Generate pipeline | DOC-002, DOC-003 |
+| select | Step 1 term selection | DOC-003 |
+| apply | Step 2 parameter enforcement | DOC-003 |
+| configure | Step 3 A-F categorization | DOC-003 |
+| structure | Step 4 A-F listing categories | DOC-003 |
+| generate | Step 5 verified-output generation | DOC-003 |
+| verification-loop | Iterative response checking | DOC-004 |
+| evidence-check | Claims require adequate support | DOC-004 |
+| accountability | Verification completion checklist | DOC-004 |
+| role-boundaries | Non-authoritative supportive role | DOC-005 |
+| non-authoritative | No commander-level authority language | DOC-005 |
+| human-authority | Human oversight and F/f authorization gate | DOC-005, DOC-010 |
+| output-formatting | Formatting standards across all steps | DOC-006 |
+| prohibited-content | Content prohibited at all steps | DOC-006 |
+| phrasing | Preferred supportive phrasing patterns | DOC-006, DOC-009 |
+| hypothesis-management | Structured hypothesis research and verification | DOC-007 |
+| evidence-differentiation | Direct and indirect evidence mapped separately | DOC-007 |
+| information-governance | Dynamic structuring and tagging framework | DOC-008 |
+| a-f-map | Six-tier A-F discussion map | DOC-008 |
+| tagging | Deterministic A-F tagging | DOC-008 |
+| quick-reference | Agent self-check questions | DOC-009 |
+| stop-conditions | Immediate stop and rework conditions | DOC-009 |
+| integration | Axiom Hive + MM Model + A-F interaction | DOC-010 |
+| mm-model | Response formulation governance | DOC-010 |
+| a-f-governance | Content categorization governance | DOC-010 |
+| supportive-responses | Supportive response boundaries | DOC-011 |
+| emotional-cognitive-separation | Feelings acknowledged, not treated as proof | DOC-011 |
+| non-escalatory | Non-escalatory reasoning without retaliation | DOC-011 |
 
 ## 3. Change History Mapping
 
@@ -63,6 +102,7 @@
 |------|-----------|--------|---------------|--------------|
 | 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 

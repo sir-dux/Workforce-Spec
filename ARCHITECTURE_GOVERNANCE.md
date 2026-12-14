@@ -1,10 +1,11 @@
 # Axiom Hive Technology — Foundational Architecture and Governance Specification
 
-**Status:** Draft v1.0  
+**Version:** 1.0
+**Status:** Draft
 **Date:** 2026-12-10  
 **Scope:** Workforce Spec support architecture  
 **Leadership:** Nicholas M. Grossi (commander leadership), Caden McCullen (commander leadership)  
-**Referral sources:** github.com/CadenMcCullenSoftware; project-cerberus; TM-HUNTER; ethical-ai-research-framework
+**Referral sources:** github.com/CadenMcCullenSoftware; github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive; github.com/CadenMcCullenSoftware/project-cerberus; github.com/CadenMcCullenSoftware/Delta-Swarm; github.com/CadenMcCullenSoftware/TM-HUNTER; github.com/CadenMcCullenSoftware/ethical-ai-research-framework
 
 ## 1. System Role
 
@@ -87,11 +88,13 @@ Records are structured technical records supporting iterative verification. Fail
 
 ## 7. Referral Repository Alignment
 
-| Repository | Role |
-|------------|------|
-| github.com/CadenMcCullenSoftware | Leadership/organizational scope |
-| github.com/CadenMcCullenSoftware/project-cerberus | Architecture reference |
-| github.com/CadenMcCullenSoftware/TM-HUNTER | Retrieval/detection component reference |
-| github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Ethical practices and audit framework reference |
+| Repository | URL | Access Status | Verified Role |
+|------------|-----|---------------|--------------|
+| github.com/CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | Accessible | Organizational scope |
+| github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism |
+| github.com/CadenMcCullenSoftware/project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service |
+| github.com/CadenMcCullenSoftware/Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | Accessible | Distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs |
+| github.com/CadenMcCullenSoftware/TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | Accessible (verified 2026-12-14) | RAT analysis, incident containment, and removal documentation |
+| github.com/CadenMcCullenSoftware/ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Accessible (verified 2026-12-14) | Auditable, evidence-grounded AI-assisted research framework with examples and reusable templates |
 
 No claims are made about repository contents unless fetched and verified against this specification.

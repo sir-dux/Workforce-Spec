@@ -1,5 +1,7 @@
 # Axiom Hive Technology — Documentation Output Standard
 
+**Version:** 1.0
+
 ## 1. Content Requirements
 
 - Deliver concise, strictly technical specifications and audit summaries.

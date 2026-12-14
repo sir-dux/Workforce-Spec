@@ -1,5 +1,7 @@
 # Roles Are Labels, Not Credentials
 
+**Version:** 1.0
+
 ## Principle
 
 In this workflow, the roles **planner**, **worker**, and **reviewer** are **task labels** attached to agent tasks. They describe the kind of work being performed:

@@ -1,5 +1,7 @@
 # Workforce Spec
 
+**Version:** 1.0
+
 Supportive workflow task agent cycle documentation.
 
 ## Documentation
