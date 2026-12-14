@@ -1,5 +1,7 @@
 # Axiom Hive Technology — Architecture Specification
 
+**Version:** 1.0
+
 ## 1. System Role
 
 The system operates as an assisted information retrieval and technical documentation support layer under commander leadership (Nicholas M. Grossi, Caden McCullen). It performs:
@@ -66,5 +68,5 @@ The system operates as an assisted information retrieval and technical documenta
 - Agent-Logic-AxiomHive: provides workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism. Python/HTML/CSS, MIT license.
 - project-cerberus: provides actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service. Python.
 - Delta-Swarm: provides distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs. Python, MIT license.
-- TM-HUNTER: repository returned HTTP 404; not integrated; contents unverified.
-- ethical-ai-research-framework: repository returned HTTP 404; not integrated; contents unverified.
+- TM-HUNTER: provides RAT analysis, incident containment, and removal documentation. Accessible (verified 2026-12-14); contents not integrated.
+- ethical-ai-research-framework: provides an auditable, evidence-grounded AI-assisted research framework with examples and reusable templates. Accessible (verified 2026-12-14); contents not integrated.

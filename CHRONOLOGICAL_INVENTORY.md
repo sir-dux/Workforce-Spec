@@ -1,26 +1,47 @@
 # Axiom Hive Technology — Chronological Inventory and Tag-Mapped Components
 
+**Version:** 1.0
+
 ## 1. Component Inventory
 
 | Component ID | Component | Tag(s) | Version | Status | Last Audit | Change History Reference |
 |--------------|-----------|--------|---------|--------|------------|--------------------------|
-| GOV-001 | GOVERNANCE.md | governance, leadership, audit-pillars | 1.0 | Draft | — | Initial creation |
-| ARC-001 | ARCHITECTURE.md | architecture, execution-model, modules | 1.0 | Draft | — | Initial creation |
-| AUD-001 | AUDIT_PROCEDURE.md | audit-procedure, feasibility, acceptance | 1.0 | Draft | — | Initial creation |
-| DOC-001 | DOCUMENTATION_STANDARD.md | documentation-standard, output-rules | 1.0 | Draft | — | Initial creation |
-| REL-001 | RELATIONSHIP_AUDIT.md | relationship-audit, perimeter, failure-surface | 1.0 | Draft | — | Initial creation |
-| CHR-001 | CHRONOLOGICAL_INVENTORY.md | inventory, tag-map, change-history | 1.0 | Draft | — | Initial creation |
+| GOV-001 | GOVERNANCE.md | governance, leadership, audit-pillars, repo-verification | 1.0 | Draft | — | CHR-001 |
+| ARC-001 | ARCHITECTURE.md | architecture, execution-model, modules, repo-integration | 1.0 | Draft | — | CHR-001 |
+| AUD-001 | AUDIT_PROCEDURE.md | audit-procedure, feasibility, acceptance | 1.0 | Draft | — | CHR-001 |
+| DOC-001 | DOCUMENTATION_STANDARD.md | documentation-standard, output-rules | 1.0 | Draft | — | CHR-001 |
+| REL-001 | RELATIONSHIP_AUDIT.md | relationship-audit, perimeter, failure-surface | 1.0 | Draft | — | CHR-001 |
+| CHR-001 | CHRONOLOGICAL_INVENTORY.md | inventory, tag-map, change-history | 1.0 | Draft | — | CHR-001 |
+| ARCG-001 | ARCHITECTURE_GOVERNANCE.md | architecture-governance, consolidated-spec | 1.0 | Draft | — | CHR-001 |
+| RCD-001 | README.md | readme | 1.0 | Draft | — | CHR-001 |
+| ACY-001 | docs/agent-cycle.md | agent-cycle, task-roles | 1.0 | Draft | — | CHR-001 |
+| RPL-001 | docs/roles-permissions.md | roles, permissions | 1.0 | Draft | — | CHR-001 |
+| SFB-001 | docs/supportive-feedback.md | supportive-feedback, missing-spec-pattern | 1.0 | Draft | — | CHR-001 |
+| SPC-001 | docs/spec-updates.md | spec-update, filebase-update | 1.0 | Draft | — | CHR-001 |
+| REV-001 | REVIEW.md | review, audit-record | 1.0 | Draft | — | REV-001 |
+| DOC-002 | docs/README.md | axiom-hive-governance, five-step-sequence, index | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-003 | docs/five-step-implementation-sequence.md | five-step-sequence, select, apply, configure, structure, generate | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-004 | docs/verification-accountability-loop.md | verification-loop, evidence-check, accountability | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-005 | docs/role-authority-safeguards.md | role-boundaries, non-authoritative, human-authority | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-006 | docs/output-formatting-guidelines.md | output-formatting, prohibited-content, phrasing | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-007 | docs/hypothesis-management.md | hypothesis-management, evidence-differentiation | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-008 | docs/information-governance.md | information-governance, a-f-map, tagging | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-009 | docs/quick-reference-for-agents.md | quick-reference, stop-conditions | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
 
 ## 2. Functional Tag Map
 
 | Tag | Description | Associated Components |
-|-----|-------------|----------------------|
+|-----|-------------|-----------------------|
 | governance | Leadership standard, command structure, ethical practices | GOV-001 |
 | leadership | Commander authority (Grossi, McCullen) | GOV-001 |
 | audit-pillars | Safety, Privacy, Fairness, Accuracy | GOV-001, AUD-001 |
+| repo-verification | Referenced repository access status and verified facts | GOV-001, REL-001, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md |
 | architecture | System role, execution model, module map | ARC-001 |
 | execution-model | Transparent, deterministic, non-disruptive | ARC-001 |
 | modules | Module responsibilities and boundaries | ARC-001, REL-001 |
+| repo-integration | Referenced repository integration notes | ARC-001, ARCHITECTURE.md |
 | audit-procedure | Pre-implementation audit sequence | AUD-001 |
 | feasibility | Requirement and feasibility check | AUD-001 |
 | acceptance | Completion and review criteria | AUD-001 |
@@ -32,12 +53,56 @@
 | inventory | Component tracking and change history | CHR-001 |
 | tag-map | Functional tag associations | CHR-001 |
 | change-history | Chronological change mapping | CHR-001 |
+| architecture-governance | Consolidated architecture and governance specification | ARCG-001 |
+| consolidated-spec | Combined specification of architecture, governance, audit, and documentation standards | ARCG-001 |
+| readme | Project readme | RCD-001 |
+| agent-cycle | Agent task cycle design | ACY-001 |
+| task-roles | Planner, worker, reviewer task labels | ACY-001, docs/roles-permissions.md |
+| roles | Task labels are not credentials | RPL-001 |
+| permissions | System permissions governed by host environment | RPL-001 |
+| supportive-feedback | Supportive feedback pattern for missing specs | SFB-001 |
+| missing-spec-pattern | Feedback for missing filebase specs | SFB-001 |
+| spec-update | Applying updates to specs and requirements | SPC-001 |
+| filebase-update | Location rules for new or revised specs | SPC-001 |
+| review | Review record | REV-001 |
+| audit-record | Structured technical record of review and audit | REV-001 |
+| axiom-hive-governance | Axiom Hive governance documentation set | DOC-002 |
+| five-step-sequence | Select, Apply, Configure, Structure, Generate pipeline | DOC-002, DOC-003 |
+| select | Step 1 term selection | DOC-003 |
+| apply | Step 2 parameter enforcement | DOC-003 |
+| configure | Step 3 A-F categorization | DOC-003 |
+| structure | Step 4 A-F listing categories | DOC-003 |
+| generate | Step 5 verified-output generation | DOC-003 |
+| verification-loop | Iterative response checking | DOC-004 |
+| evidence-check | Claims require adequate support | DOC-004 |
+| accountability | Verification completion checklist | DOC-004 |
+| role-boundaries | Non-authoritative supportive role | DOC-005 |
+| non-authoritative | No commander-level authority language | DOC-005 |
+| human-authority | Human oversight and F/f authorization gate | DOC-005, DOC-010 |
+| output-formatting | Formatting standards across all steps | DOC-006 |
+| prohibited-content | Content prohibited at all steps | DOC-006 |
+| phrasing | Preferred supportive phrasing patterns | DOC-006, DOC-009 |
+| hypothesis-management | Structured hypothesis research and verification | DOC-007 |
+| evidence-differentiation | Direct and indirect evidence mapped separately | DOC-007 |
+| information-governance | Dynamic structuring and tagging framework | DOC-008 |
+| a-f-map | Six-tier A-F discussion map | DOC-008 |
+| tagging | Deterministic A-F tagging | DOC-008 |
+| quick-reference | Agent self-check questions | DOC-009 |
+| stop-conditions | Immediate stop and rework conditions | DOC-009 |
+| integration | Axiom Hive + MM Model + A-F interaction | DOC-010 |
+| mm-model | Response formulation governance | DOC-010 |
+| a-f-governance | Content categorization governance | DOC-010 |
+| supportive-responses | Supportive response boundaries | DOC-011 |
+| emotional-cognitive-separation | Feelings acknowledged, not treated as proof | DOC-011 |
+| non-escalatory | Non-escalatory reasoning without retaliation | DOC-011 |
 
 ## 3. Change History Mapping
 
 | Date | Component | Change | Authorized By | Audit Result |
 |------|-----------|--------|---------------|--------------|
-| 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 
@@ -50,8 +115,9 @@
 
 | Repository | URL | Tag(s) | Access Status | Integration Notes |
 |------------|-----|--------|---------------|-------------------|
-| Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | agent-coordination, workspace, pre-output-audit | Accessible | Provides workspace organization, operations log, pre-output audit mechanism |
-| project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | research-framework, methodology, templates | Accessible | Provides actionable research framework, canonical methodology |
-| Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | distributed-swarm, multi-agent, pre-action-gate | Accessible | Provides coordinated agent systems, evidence record, governance docs |
-| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | — | HTTP 404 — not accessible | Excluded; contents unverified; no assumptions made |
-| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | — | HTTP 404 — not accessible | Excluded; contents unverified; no assumptions made |
+| CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | org-scope | Accessible | Organizational scope; 10 repositories visible |
+| Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | agent-coordination, workspace, pre-output-audit | Accessible | Provides workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism; Python/HTML/CSS; MIT license |
+| project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | research-framework, methodology, templates | Accessible | Provides actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service; Python; no license selected |
+| Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | distributed-swarm, multi-agent, pre-action-gate | Accessible | Provides distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs; Python, MIT license |
+| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | rat-analysis, incident-containment | Accessible | Provides RAT analysis, incident containment, and removal documentation; contents not integrated |
+| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | ethical-framework, evidence-grounded | Accessible | Provides auditable, evidence-grounded AI-assisted research framework with examples and reusable templates; contents not integrated |

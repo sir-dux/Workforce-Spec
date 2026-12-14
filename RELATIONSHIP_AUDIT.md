@@ -1,5 +1,7 @@
 # Axiom Hive Technology — Relationship and Perimeter Audit
 
+**Version:** 1.0
+
 ## 1. Module Interface Trace
 
 | Module | Interfaces | State Transitions | Execution Parameters | Coupling Type | Data Flow Boundary | Failure Surface |
@@ -16,7 +18,7 @@
 - All modules operate within the documentation artifact boundary.
 - No runtime state is introduced by this specification.
 - No sensitive personal data, credentials, or unauthorized internal system exposure crosses the perimeter.
-- External references (GitHub repositories) are treated as read-only sources; inaccessible repositories (TM-HUNTER, ethical-ai-research-framework) are excluded from claims.
+- External references (GitHub repositories) are treated as read-only sources; all referenced repositories were accessed (accessible as of 2026-12-14); inaccessible repositories are excluded from claims.
 
 ## 3. Failure Surface Summary
 
@@ -26,7 +28,7 @@
 | Infeasibility | Change violates constraints or compatibility | Implementation blocked; requirement refinement |
 | Missing authorization | Commander authorization not recorded | Implementation blocked |
 | Missing evidence | Claim lacks verifiable source | Claim excluded |
-| Repository inaccessibility | TM-HUNTER or ethical-ai-research-framework unavailable | Contents marked unverified; no assumptions made |
+| Repository inaccessibility | A referenced repository is inaccessible | Contents excluded; no assumptions made |
 
 ## 4. Audit Conditions
 

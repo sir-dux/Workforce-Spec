@@ -1,5 +1,7 @@
 # Axiom Hive Technology — Pre-Implementation Audit Procedure
 
+**Version:** 1.0
+
 ## 1. Audit Sequence (Pre-Implementation)
 
 Execute the following sequence in order before modifying code or accepting an implementation path:
