@@ -1,5 +1,7 @@
 # Verification & Accountability Loop (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 6. Verification & Accountability Loop
 
 **Purpose:** Every generated response and code artifact undergoes iterative verification checks at all five steps to ensure technical correctness and compliance with Axiom Hive principles.
