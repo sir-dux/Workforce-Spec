@@ -1,5 +1,7 @@
 # Agent Task Cycle Design
 
+**Version:** 1.0
+
 ## Overview
 
 The agent system operates as a supportive workflow task-agent cycle. Work is represented as **tasks**, and tasks are assigned **roles** (planner, worker, reviewer) that describe the activity being performed at each stage of the cycle.

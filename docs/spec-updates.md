@@ -1,5 +1,7 @@
 # Applying Updates to Specs and Requirements
 
+**Version:** 1.0
+
 ## How updates are applied
 
 1. **Identify the gap** — reviewer or planner determines which spec or requirement is missing or outdated.

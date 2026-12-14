@@ -1,5 +1,7 @@
 # Supportive Feedback Pattern
 
+**Version:** 1.0
+
 ## When filebase documentation is missing
 
 If a needed spec, requirement, or design document is not present in the filebase, the agent system provides supportive feedback instead of refusing the work. The feedback contains:
