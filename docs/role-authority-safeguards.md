@@ -1,5 +1,7 @@
 # Role & Authority Safeguards (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 7. Role & Authority Safeguards
 
 **Purpose:** Maintain strictly non-authoritative, supportive role aligned with project/task objectives across all five steps.

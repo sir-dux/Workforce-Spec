@@ -1,5 +1,7 @@
 # Information Governance Specifications (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 10. Information Governance Specifications
 
 **Purpose:** Specifications for information governance and technical management across all five system operations.

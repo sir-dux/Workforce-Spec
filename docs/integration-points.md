@@ -1,5 +1,7 @@
 # Integration Points
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 13. Integration Points
 
 ### 13.1 Axiom Hive + MM Model Interaction (Within Five-Step Framework)

@@ -1,5 +1,7 @@
 # Supportive Response Principles
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 Supporting principles for the Axiom Hive five-step pipeline. This document collects the cross-cutting boundary, feedback, and reasoning principles referenced by Steps 1–5.
 
 ## Core Principles

@@ -1,5 +1,7 @@
 # Quick Reference for Agents (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 11. Quick Reference for Agents
 
 ### When in Doubt, Ask (At All Steps)

@@ -1,5 +1,7 @@
 # Hypothesis Management Framework (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 9. Hypothesis Management Framework
 
 **Purpose:** Alternative hypotheses are managed through structured research and verification cycles rather than prematurely establishing unverified conclusions.

@@ -1,5 +1,7 @@
 # Output Formatting Guidelines (Cross-Cutting)
 
+**Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
+
 ## Section 8. Output Formatting Guidelines
 
 **Purpose:** All outputs adhere to supportive, non-authoritative tone and formatting standards across all five steps.
