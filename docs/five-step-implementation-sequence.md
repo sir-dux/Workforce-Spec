@@ -21,6 +21,7 @@ The system identifies and selects terms based on explicit definitions, updating 
 ### Term Selection Criteria
 
 - Terms must have explicit definitions within the Axiom Hive taxonomy
+- Map supplied terms to the formal terms in [Information Governance](information-governance.md) without changing the source record
 - Selection updates cross-references incrementally without disrupting active workflows
 - Selected terms serve as the foundation for all subsequent processing steps
 - Ambiguous or undefined terms are flagged for clarification before proceeding
@@ -51,7 +52,8 @@ Operational parameters are enforced strictly. Vocabulary corrections are applied
 ### Parameter Enforcement
 
 - All operational parameters derived from Step 1 are enforced consistently
-- Vocabulary corrections apply automatically based on the Review for Scope mechanism
+- Vocabulary corrections follow the Review for Scope mechanism and the terminology mapping in [Information Governance](information-governance.md)
+- Keep original wording and corrected terminology distinguishable in the record
 - Corrections are applied seamlessly without disrupting active workflows
 - Non-compliant vocabulary is flagged and documented
 
@@ -128,6 +130,8 @@ Content is organized into registered A-F listing categories while preserving non
 | D/d | Referenced baselines — maintain historical information and evidence |
 | E/e | Consolidation & comparison — cross-references option metrics and evaluation findings |
 | F/f | Resolution & human authorization — formulates bounded recommendations awaiting human sign-off |
+
+For information that progresses through multiple steps, retain its history and record the applicable tag at each step. Do not reorder source statements or treat the E/e and F/f stages as multiple simultaneous primary tags.
 
 ### Related Principles
 

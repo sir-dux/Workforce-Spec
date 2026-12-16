@@ -41,7 +41,11 @@ A-F prohibitions aligning with MM Model protections across all steps:
 - Never assume complete resolution of hypotheses; maintain unresolved options when evidence insufficient
 - Present validated findings for human oversight, not as final conclusions
 
+<<<<<<< HEAD
 ## Version & Review History
+=======
+## Section 12. Version & Review History
+>>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 - **Version:** 1.0
 - **Date:** December 13, 2026

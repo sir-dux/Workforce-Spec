@@ -61,7 +61,10 @@ The detailed governance set is indexed in [docs/README.md](docs/README.md). Key 
 - [Quick reference for agents](docs/quick-reference-for-agents.md)
 - [Integration points](docs/integration-points.md)
 - [Supportive response principles](docs/supportive-response-principles.md)
+<<<<<<< HEAD
 - [AI assistant boundaries](docs/ai-assistant-boundaries.md)
+=======
+>>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 ## Current Status
 

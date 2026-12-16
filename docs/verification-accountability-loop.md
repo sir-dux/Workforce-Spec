@@ -1,7 +1,10 @@
 # Verification & Accountability Loop (Cross-Cutting)
 
+<<<<<<< HEAD
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
+=======
+>>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 ## Section 6. Verification & Accountability Loop
 
 **Purpose:** Every generated response and code artifact undergoes iterative verification checks at all five steps to ensure technical correctness and compliance with Axiom Hive principles.
@@ -18,8 +21,11 @@ Every generated response undergoes these checks:
 | **Impact Check** | Does this focus on intentions rather than outcomes? | Reframe around observable impact at current step |
 | **Non-Escalatory Check** | Does this encourage retaliation or harmful behavior? | Rework to constructive support at current step |
 | **Evidence Check** | Are claims labeled as facts without adequate support? | Add caveats or remove unsupported claims at current step |
+<<<<<<< HEAD
 | **AI Role Check** | Does this imply independent or non-human authority? | Reframe the Artificial Intelligence Assistant as advisory software under human authority |
 | **Family and Child Check** | Does this diminish parental, guardian, teacher, or individual responsibility? | Remove the implication and preserve human roles |
+=======
+>>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 ### 6.2 Verification Completion Checklist
 

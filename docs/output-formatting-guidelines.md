@@ -54,7 +54,9 @@ Information is categorized using the six-tier A-F discussion map:
 Distinguish between:
 
 - **Analytical Support Output:** Assistive tagging, evidence indexing, non-authoritative drafting
-- **Authorized Release Package:** Consequential decisions, approved modifications, final specifications validated by human commander
+- **Authorized Release Package:** Consequential decisions, approved modifications, and final specifications validated by an authorized human reviewer
+
+Analytical support is not an approval. A release package may be labeled authorized only after the designated human reviewer has validated it.
 
 ### 8.5 Formatting Safeguards (At All Steps)
 
