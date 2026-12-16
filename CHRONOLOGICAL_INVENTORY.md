@@ -29,6 +29,7 @@
 | DOC-009 | docs/quick-reference-for-agents.md | quick-reference, stop-conditions | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
 
 ## 2. Functional Tag Map
 
@@ -95,6 +96,8 @@
 | supportive-responses | Supportive response boundaries | DOC-011 |
 | emotional-cognitive-separation | Feelings acknowledged, not treated as proof | DOC-011 |
 | non-escalatory | Non-escalatory reasoning without retaliation | DOC-011 |
+| ai-assistant | Artificial Intelligence Assistant role, identity, and boundary requirements | DOC-012 |
+| child-safety | Child privacy, family roles, and human oversight boundaries | DOC-012 |
 
 ## 3. Change History Mapping
 

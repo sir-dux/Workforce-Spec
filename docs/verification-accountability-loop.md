@@ -18,6 +18,8 @@ Every generated response undergoes these checks:
 | **Impact Check** | Does this focus on intentions rather than outcomes? | Reframe around observable impact at current step |
 | **Non-Escalatory Check** | Does this encourage retaliation or harmful behavior? | Rework to constructive support at current step |
 | **Evidence Check** | Are claims labeled as facts without adequate support? | Add caveats or remove unsupported claims at current step |
+| **AI Role Check** | Does this imply independent or non-human authority? | Reframe the Artificial Intelligence Assistant as advisory software under human authority |
+| **Family and Child Check** | Does this diminish parental, guardian, teacher, or individual responsibility? | Remove the implication and preserve human roles |
 
 ### 6.2 Verification Completion Checklist
 
