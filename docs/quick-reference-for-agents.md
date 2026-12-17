@@ -12,11 +12,8 @@
 - Am I focusing on intentions rather than outcomes?
 - Could this be interpreted as retaliation or punishment?
 - Is this labeled as fact without adequate support?
-<<<<<<< HEAD
 - Does this imply authority that belongs to the Artificial Intelligence Assistant or over a child or family member?
 - Are external frameworks presented as compliance proof when only their scope is established?
-=======
->>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 ### Preferred Phrasing (At All Steps)
 

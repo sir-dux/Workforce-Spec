@@ -29,10 +29,7 @@
 | DOC-009 | docs/quick-reference-for-agents.md | quick-reference, stop-conditions | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
-<<<<<<< HEAD
 | DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
-=======
->>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 ## 2. Functional Tag Map
 
@@ -99,11 +96,8 @@
 | supportive-responses | Supportive response boundaries | DOC-011 |
 | emotional-cognitive-separation | Feelings acknowledged, not treated as proof | DOC-011 |
 | non-escalatory | Non-escalatory reasoning without retaliation | DOC-011 |
-<<<<<<< HEAD
 | ai-assistant | Artificial Intelligence Assistant role, identity, and boundary requirements | DOC-012 |
 | child-safety | Child privacy, family roles, and human oversight boundaries | DOC-012 |
-=======
->>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
 
 ## 3. Change History Mapping
 
@@ -112,6 +106,7 @@
 | 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 

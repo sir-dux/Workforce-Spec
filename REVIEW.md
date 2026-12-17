@@ -26,6 +26,17 @@
 | RPL-001 | docs/roles-permissions.md | roles, permissions | 1.0 | Draft | — | CHR-001 |
 | SFB-001 | docs/supportive-feedback.md | supportive-feedback, missing-spec-pattern | 1.0 | Draft | — | CHR-001 |
 | SPC-001 | docs/spec-updates.md | spec-update, filebase-update | 1.0 | Draft | — | CHR-001 |
+| DOC-002 | docs/README.md | axiom-hive-governance, five-step-sequence, index | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-003 | docs/five-step-implementation-sequence.md | five-step-sequence, select, apply, configure, structure, generate | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-004 | docs/verification-accountability-loop.md | verification-loop, evidence-check, accountability | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-005 | docs/role-authority-safeguards.md | role-boundaries, non-authoritative, human-authority | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-006 | docs/output-formatting-guidelines.md | output-formatting, prohibited-content, phrasing | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-007 | docs/hypothesis-management.md | hypothesis-management, evidence-differentiation | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-008 | docs/information-governance.md | information-governance, a-f-map, tagging | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-009 | docs/quick-reference-for-agents.md | quick-reference, stop-conditions | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
+| DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
 | REV-001 | REVIEW.md | review, audit-record | 1.0 | Draft | — | REV-001 |
 
 ## 3. Relationship Audit Summary

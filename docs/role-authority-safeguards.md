@@ -40,7 +40,6 @@ Related: [roles-permissions.md](roles-permissions.md) — Planner, Worker, and R
 - [ ] Authority claims explicitly qualified or avoided at each step
 - [ ] Human oversight maintained; final approval at step 5 (F/f) gate
 - [ ] Role-swapping prevention mechanisms active across all steps
-<<<<<<< HEAD
 
 ### 7.5 Artificial Intelligence Assistant Boundaries
 
@@ -52,5 +51,3 @@ Related: [roles-permissions.md](roles-permissions.md) — Planner, Worker, and R
 - Human authority remains responsible for design, approval, and consequential decisions.
 
 See [ai-assistant-boundaries.md](ai-assistant-boundaries.md) for the complete boundary and verification standard.
-=======
->>>>>>> ef264936725c09c8e6e4c7e07f2d707a051d00cd
