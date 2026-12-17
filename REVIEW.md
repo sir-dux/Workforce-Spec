@@ -39,6 +39,8 @@
 | DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
 | RPT-001 | SPEC_REPORT.md | consolidated-specification, architecture, governance, audit-process | 1.0 | Draft | — | 2026-12-13 creation |
 | KILO-001 | .kilo/agents/data.md | data-analysis, notebook, jupyter-agent | 1.0 | Draft | — | 2026-12-17 creation |
+| RPO-001 | PROJECT_REQUIREMENTS_ORCHESTRATION.md | project-requirements, administrator-review, pre-code-generation, traceability | 0.1 | Draft | — | 2026-12-17 creation |
+| AIR-001 | AI_AGENT_ROLE_DEFINITION.md | ai-role, administrator-authority, task-handoffs, verification, rollback | 1.0 | Draft | — | 2026-12-17 creation |
 | REV-001 | REVIEW.md | review, audit-record | 1.0 | Draft | — | REV-001 |
 
 ## 3. Relationship Audit Summary
@@ -55,6 +57,8 @@
 | 2026-12-11 | GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001 | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-14 | REV-001 | Review record creation | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPT-001, KILO-001, REV-001 | Updated review inventory and resolved the unresolved data-analysis skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-17 | RPO-001 | Added the AI-assisted project requirements orchestration specification | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-17 | AIR-001 | Added the AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 5. Repository Verification
 
@@ -81,6 +85,8 @@
 | F-08 | Info | All components are Draft with audit result "Pending four-pillar audit"; four-pillar audit not executed | No implementation path accepted; audit remains pending |
 | F-09 | Medium | SPEC_REPORT.md was omitted from CHRONOLOGICAL_INVENTORY.md | Added as RPT-001 with tags and change history reference |
 | F-10 | Medium | .kilo/agents/data.md referenced an unavailable data-investigation skill | Removed the unresolved skill requirement |
+| F-11 | Info | Pasted project requirements specification was not represented in the repository | Added PROJECT_REQUIREMENTS_ORCHESTRATION.md and registered RPO-001 |
+| F-12 | Medium | The supplied AI agent role definition was not represented as a standalone repository component | Added AI_AGENT_ROLE_DEFINITION.md and registered AIR-001 |
 
 ## 7. Completion Criteria Status
 

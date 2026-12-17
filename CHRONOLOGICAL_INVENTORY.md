@@ -32,6 +32,8 @@
 | DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
 | RPT-001 | SPEC_REPORT.md | consolidated-specification, architecture, governance, audit-process | 1.0 | Draft | — | 2026-12-13 creation |
 | KILO-001 | .kilo/agents/data.md | data-analysis, notebook, jupyter-agent | 1.0 | Draft | — | 2026-12-17 creation |
+| RPO-001 | PROJECT_REQUIREMENTS_ORCHESTRATION.md | project-requirements, administrator-review, pre-code-generation, traceability | 0.1 | Draft | — | 2026-12-17 creation |
+| AIR-001 | AI_AGENT_ROLE_DEFINITION.md | ai-role, administrator-authority, task-handoffs, verification, rollback | 1.0 | Draft | — | 2026-12-17 creation |
 
 ## 2. Functional Tag Map
 
@@ -104,6 +106,14 @@
 | data-analysis | Notebook-first data analysis agent configuration | KILO-001 |
 | notebook | Notebook-based working surface requirements | KILO-001 |
 | jupyter-agent | Jupyter and kernel execution agent configuration | KILO-001 |
+| project-requirements | Requirements collection and pre-code-generation review process | RPO-001 |
+| administrator-review | Human review and approval gate for project decisions | RPO-001 |
+| pre-code-generation | Requirements and decision gate before code generation | RPO-001 |
+| traceability | Requirement provenance and change-history tracking | RPO-001 |
+| ai-role | Artificial Intelligence Assistant authority and process boundaries | AIR-001 |
+| task-handoffs | Planner, Worker, and Reviewer responsibility separation | AIR-001 |
+| verification | Pre- and post-execution verification requirements | AIR-001 |
+| rollback | Automated rollback, logging, and escalation requirements | AIR-001 |
 
 ## 3. Change History Mapping
 
@@ -113,7 +123,9 @@
 | 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-17 | RPO-001 | Creation of the AI-assisted project requirements orchestration draft | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 

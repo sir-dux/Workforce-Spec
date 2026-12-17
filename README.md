@@ -23,6 +23,8 @@ The design is intended to:
 - [Axiom Hive governance documentation index](docs/README.md) — detailed governance documents.
 - [Governance specification](GOVERNANCE.md) — authority model, operational boundaries, and four-pillar audit.
 - [Architecture specification](ARCHITECTURE.md) — system role, modules, state transitions, and failure surfaces.
+- [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) — administrator authority, task handoffs, verification, and rollback requirements.
+- [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) — draft requirements-collection and pre-code-generation review process.
 
 ## Design at a Glance
 
@@ -47,6 +49,8 @@ The design is intended to:
 | [DOCUMENTATION_STANDARD.md](DOCUMENTATION_STANDARD.md) | Evidence, terminology, and output rules |
 | [RELATIONSHIP_AUDIT.md](RELATIONSHIP_AUDIT.md) | Interface, perimeter, and failure-surface audit |
 | [CHRONOLOGICAL_INVENTORY.md](CHRONOLOGICAL_INVENTORY.md) | Component inventory and change history |
+| [AI_AGENT_ROLE_DEFINITION.md](AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, task handoffs, verification, and rollback requirements |
+| [PROJECT_REQUIREMENTS_ORCHESTRATION.md](PROJECT_REQUIREMENTS_ORCHESTRATION.md) | Draft requirements-collection and pre-code-generation review process |
 | [REVIEW.md](REVIEW.md) | Existing review record |
 
 ## Governance Details

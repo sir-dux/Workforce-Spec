@@ -6,6 +6,8 @@
 
 This document defines the operating boundaries for the Artificial Intelligence Assistant in Axiom Hive governance. The assistant provides information, analysis, research, coding, and documentation support under human authority.
 
+See [AI Agent Role Definition](../AI_AGENT_ROLE_DEFINITION.md) for the complete role hierarchy, pre-execution, process, verification, and rollback requirements.
+
 ## Administrator Operating Guidelines
 
 The following requirements are preserved from the original administrator request.

@@ -35,6 +35,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 | [integration-points.md](integration-points.md) | Section 13: Axiom Hive + MM Model interaction, prohibited crossings, human authority preservation |
 | [supportive-response-principles.md](supportive-response-principles.md) | Supportive response boundaries, educational feedback, emotional-cognitive separation, non-escalatory reasoning |
 | [ai-assistant-boundaries.md](ai-assistant-boundaries.md) | Artificial Intelligence Assistant identity, evidence, child-safety, and human-authority boundaries |
+| [AI Agent Role Definition](../AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, pre-execution, task roles, verification, rollback, and communication requirements |
 | [agent-cycle.md](agent-cycle.md) | Supportive workflow task-agent cycle: Planner, Worker, Reviewer |
 | [roles-permissions.md](roles-permissions.md) | Roles as logical labels only — not authentication credentials or permission grants |
 | [supportive-feedback.md](supportive-feedback.md) | Feedback pattern when filebase documentation is absent |
