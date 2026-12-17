@@ -64,12 +64,12 @@
 
 | Repository | Access Status | Verified Facts | Integration in Workspace Docs |
 | ------------ | --------------- | ---------------- | -------------------------------- |
-| https://github.com/CadenMcCullenSoftware | Accessible | Organizational scope; 10 repositories visible | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE_GOVERNANCE.md |
-| https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism; Python/HTML/CSS; MIT license | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
-| https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service; Python; no license selected | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
-| https://github.com/CadenMcCullenSoftware/Delta-Swarm | Accessible | Distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs; Python; MIT license | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
-| https://github.com/CadenMcCullenSoftware/TM-HUNTER | Accessible | RAT analysis, incident containment, and removal documentation | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 (contents not integrated) |
-| https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Accessible | Auditable, evidence-grounded AI-assisted research framework with examples and reusable templates | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 (contents not integrated) |
+| [CadenMcCullenSoftware](https://github.com/CadenMcCullenSoftware) | Accessible | Organizational scope; 10 repositories visible | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE_GOVERNANCE.md |
+| [Agent-Logic-AxiomHive](https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive) | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism; Python/HTML/CSS; MIT license | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
+| [project-cerberus](https://github.com/CadenMcCullenSoftware/project-cerberus) | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service; Python; no license selected | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
+| [Delta-Swarm](https://github.com/CadenMcCullenSoftware/Delta-Swarm) | Accessible | Distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs; Python; MIT license | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 |
+| [TM-HUNTER](https://github.com/CadenMcCullenSoftware/TM-HUNTER) | Accessible | RAT analysis, incident containment, and removal documentation | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 (contents not integrated) |
+| [ethical-ai-research-framework](https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework) | Accessible | Auditable, evidence-grounded AI-assisted research framework with examples and reusable templates | Referenced in GOVERNANCE.md, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md Â§7 (contents not integrated) |
 
 ## 6. Findings
 
