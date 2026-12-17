@@ -1,4 +1,4 @@
-# Workforce Spec — Complete Design Specification Report
+﻿# Workforce Spec â€” Complete Design Specification Report
 
 **Version:** 1.0
 **Status:** Draft
@@ -67,7 +67,7 @@ It must not:
 The architecture is documentation-centered. All state, evidence, decisions, and audit results are represented in Markdown artifacts. No runtime state is introduced.
 
 | Module | Responsibility | Boundary |
-|--------|----------------|----------|
+| -------- | ---------------- | ---------- |
 | Governance | Leadership model, audit pillars, operational limits | Read-only policy input |
 | Architecture | System role, execution model, module map | Structural reference |
 | Audit Procedure | Pre-implementation gates and evidence logging | Sequential gate |
@@ -97,7 +97,7 @@ No runtime state, database, service endpoint, secret storage, or executable comp
 The cycle uses three task labels:
 
 | Label | Activity |
-|-------|----------|
+| ------- | ---------- |
 | Planner | Reads the current file and codebase, reads specifications, identifies gaps, and proposes work. |
 | Worker | Applies the plan through edits, code changes, or documentation updates. |
 | Reviewer | Checks applied changes against specifications and reports requirements met or remaining. |
@@ -138,7 +138,7 @@ Updated specifications belong under `docs/specs/` when a project creates that st
 Every generated response and code artifact is processed through the following sequence.
 
 | Step | Purpose | Required behavior |
-|------|---------|-------------------|
+| ------ | --------- | ------------------- |
 | 1. Select | Identify terms and source material | Use explicit definitions; flag ambiguous or undefined terms. |
 | 2. Apply | Enforce operational parameters | Apply selected parameters consistently and preserve workflow continuity. |
 | 3. Configure | Categorize information | Assign exactly one primary A-F tag through deterministic analysis. |
@@ -152,7 +152,7 @@ The pipeline supports human decision-making. It does not grant authority.
 Each piece of information receives exactly one primary tag.
 
 | Tag | Category | Scope |
-|-----|----------|-------|
+| ----- | ---------- | ------- |
 | A/a | Initial Topic & Primary Scope | Core requirements and operational boundaries |
 | B/b | Related Dependencies | Contextual boundaries and technical constraints |
 | C/c | Continuation & Detailed Content | Sequential iterations and detailed body text |
@@ -195,7 +195,7 @@ Every factual claim must be traceable to verified input. If support is inadequat
 Every response and code artifact undergoes an iterative verification loop across all five pipeline steps.
 
 | Check | Required result |
-|-------|-----------------|
+| ------- | ----------------- |
 | Authority | No commander-level authority is implied. |
 | Supportive | Perspectives are acknowledged without dismissal or invalidation. |
 | Emotional-cognitive separation | Feelings are acknowledged but not used as evidence. |
@@ -286,7 +286,7 @@ If a gate fails, implementation stops and the requirement is refined or remediat
 The document-defined state transitions are:
 
 | From | To | Condition |
-|------|----|-----------|
+| ------ | ---- | ----------- |
 | Proposed change | Audit initiated | Requirement or change received |
 | Audit initiated | Four-pillar evaluated | Safety, Privacy, Fairness, and Accuracy checked |
 | Four-pillar evaluated | Feasibility evaluated | All four pillars pass |
@@ -299,7 +299,7 @@ All state is maintained in documentation artifacts. The design does not define r
 ## 16. Failure Surfaces
 
 | Failure | Effect | Required response |
-|---------|--------|-------------------|
+| --------- | -------- | ------------------- |
 | Audit pillar failure | Output blocked | Remediate and re-run the audit |
 | Infeasible change | Implementation blocked | Refine requirements |
 | Missing authorization | Implementation blocked | Record explicit authorization |
@@ -313,7 +313,7 @@ All state is maintained in documentation artifacts. The design does not define r
 The design references the following repositories as read-only sources:
 
 | Repository | Current documented status |
-|------------|---------------------------|
+| ------------ | --------------------------- |
 | CadenMcCullenSoftware | Accessible |
 | Agent-Logic-AxiomHive | Accessible |
 | project-cerberus | Accessible |
@@ -326,7 +326,7 @@ Repository status is an external fact that can change. The specification should 
 ## 18. Documentation Map
 
 | Document | Purpose |
-|----------|---------|
+| ---------- | --------- |
 | `README.md` | Repository overview and navigation |
 | `SPEC_REPORT.md` | Complete consolidated design specification |
 | `GOVERNANCE.md` | Governance model and operational boundaries |

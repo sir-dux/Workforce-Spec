@@ -1,4 +1,4 @@
-# Axiom Hive Technology — Pre-Implementation Audit Procedure
+﻿# Axiom Hive Technology â€” Pre-Implementation Audit Procedure
 
 **Version:** 1.0
 
@@ -7,7 +7,7 @@
 Execute the following sequence in order before modifying code or accepting an implementation path:
 
 | Step | Action | Output |
-|------|--------|--------|
+| ------ | -------- | -------- |
 | 1 | Map chronological change history and functional tags across components | Chronological inventory update |
 | 2 | Trace module interfaces, state transitions, and execution parameters | Relationship audit record |
 | 3 | Identify coupling, data flow boundaries, and failure surfaces | Coupling and failure surface analysis |
@@ -32,7 +32,7 @@ Result: FEASIBLE or INFEASIBLE. INFEASIBLE results block implementation and requ
 Define before code execution begins:
 
 | Criterion | Specification |
-|-----------|---------------|
+| ----------- | --------------- |
 | Acceptance checks | Explicit, measurable conditions that must pass for the change to be accepted |
 | Test coverage targets | Minimum coverage percentage or condition coverage for affected components |
 | Audit conditions | Four-pillar audit results (Safety, Privacy, Fairness, Accuracy) must all pass |
@@ -52,7 +52,7 @@ No implementation proceeds without:
 After implementation, record in structured technical records:
 
 | Field | Content |
-|-------|---------|
+| ------- | --------- |
 | Findings | Technical observations from execution |
 | Test outcomes | Pass/fail per acceptance check and coverage target |
 | Failure modes | Observed or potential failure paths |

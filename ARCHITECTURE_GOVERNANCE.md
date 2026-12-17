@@ -1,4 +1,4 @@
-# Axiom Hive Technology — Foundational Architecture and Governance Specification
+﻿# Axiom Hive Technology â€” Foundational Architecture and Governance Specification
 
 **Version:** 1.0
 **Status:** Draft
@@ -41,7 +41,7 @@ Authority flows from commander leadership (Nicholas M. Grossi and Caden McCullen
 Every output must pass:
 
 | Pillar | Requirement |
-|--------|-------------|
+| -------- | ------------- |
 | Safety | No unsafe operational instructions, destructive actions, or unguarded failure paths |
 | Privacy | No sensitive personal data, credentials, or unauthorized internal system exposure |
 | Fairness | Neutral, consistent technical criteria; no subjective value judgments |
@@ -60,10 +60,10 @@ Execution is transparent, deterministic, and non-disruptive.
 
 Before any code modification or implementation path acceptance:
 
-1. **Chronological audit** — map change history and functional tags across components
-2. **Relationship and perimeter verification** — trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
-3. **Requirement and feasibility check** — validate against constraints, backward compatibility rules, non-destructive integration criteria
-4. **Completion and review criteria** — define explicit acceptance checks, test coverage targets, and audit conditions before code execution
+1. **Chronological audit** â€” map change history and functional tags across components
+2. **Relationship and perimeter verification** â€” trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
+3. **Requirement and feasibility check** â€” validate against constraints, backward compatibility rules, non-destructive integration criteria
+4. **Completion and review criteria** â€” define explicit acceptance checks, test coverage targets, and audit conditions before code execution
 
 ## 5. Post-Execution Audit and Evidence Log
 
@@ -89,7 +89,7 @@ Records are structured technical records supporting iterative verification. Fail
 ## 7. Referral Repository Alignment
 
 | Repository | URL | Access Status | Verified Role |
-|------------|-----|---------------|--------------|
+| ------------ | ----- | --------------- | -------------- |
 | github.com/CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | Accessible | Organizational scope |
 | github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism |
 | github.com/CadenMcCullenSoftware/project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service |

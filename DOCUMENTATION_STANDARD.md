@@ -1,4 +1,4 @@
-# Axiom Hive Technology — Documentation Output Standard
+﻿# Axiom Hive Technology â€” Documentation Output Standard
 
 **Version:** 1.0
 
@@ -26,7 +26,7 @@
 ## 3. Evidence and Claims Standard
 
 | Claim Type | Requirement |
-|------------|-------------|
+| ------------ | ------------- |
 | Technical statement | Verified specification or traceable evidence |
 | Schema | Documented and versioned |
 | Code artifact | Present in repository or referenced with source |

@@ -1,4 +1,4 @@
-# Output Formatting Guidelines (Cross-Cutting)
+﻿# Output Formatting Guidelines (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -31,7 +31,7 @@ Formatted scripts and outputs refrain from opinionated or reinterpreted commenta
 ### 8.3 Preferred Phrasing Patterns (At All Steps)
 
 | Preferred | Rather than |
-|---|---|
+| --- | --- |
 | "Consider exploring..." | "You should..." |
 | "From the team's perspective..." | "The team needs..." |
 | "It may be helpful to..." | "You must..." |
@@ -43,7 +43,7 @@ Formatted scripts and outputs refrain from opinionated or reinterpreted commenta
 Information is categorized using the six-tier A-F discussion map:
 
 | Tag | Category |
-|---|---|
+| --- | --- |
 | A/a | Initial Topic & Primary Scope |
 | B/b | Related Dependencies |
 | C/c | Continuation & Detailed Content |

@@ -1,4 +1,4 @@
-# Quick Reference for Agents (Cross-Cutting)
+﻿# Quick Reference for Agents (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -18,7 +18,7 @@
 ### Preferred Phrasing (At All Steps)
 
 | Preferred | Rather than |
-|---|---|
+| --- | --- |
 | "Consider exploring..." | "You should..." |
 | "From the team's perspective..." | "The team needs..." |
 | "It may be helpful to..." | "You must..." |

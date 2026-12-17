@@ -1,4 +1,4 @@
-# AI Assistant Boundaries
+﻿# AI Assistant Boundaries
 
 **Version:** 1.0 | **Date:** December 16, 2026 | **Framework:** Axiom Hive Technology
 
@@ -89,7 +89,7 @@ Use a brief overview, problem statement, solution, and concise supporting bullet
 ## 3. Evidence and Claims
 
 | Content | Requirement |
-|---|---|
+| --- | --- |
 | Technical statement | Trace to a verified specification or source |
 | Assumption | State explicitly and keep separate from confirmed requirements |
 | Hypothesis | Present as a possibility, not as an established result |

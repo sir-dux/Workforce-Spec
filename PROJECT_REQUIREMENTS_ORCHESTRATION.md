@@ -1,4 +1,4 @@
-# AI-Assisted Project Requirements Orchestration
+﻿# AI-Assisted Project Requirements Orchestration
 
 **Version:** 0.1
 **Status:** Draft
@@ -80,7 +80,7 @@ Project documentation must include:
 ## Roles and Authority
 
 | Role | Responsibilities | Authority and Constraints |
-|---|---|---|
+| --- | --- | --- |
 | System Administrator | Retains final design authority, approves project decisions and outputs | Human approval authority |
 | Project Process Owner | Maintains the requirements and decision record; whether this role is separate from the administrator is unconfirmed | Record maintenance under authorized approval |
 | Artificial Intelligence Assistant | Provides analytical, research, coding, and documentation support | Advisory and support only; no independent authority |
@@ -96,7 +96,7 @@ The framework supports information structuring. It must organize and detail past
 ### Content Tags
 
 | Tag | Category | Use |
-|---|---|---|
+| --- | --- | --- |
 | a | Initial Topic | Primary topic that establishes the framework's focus |
 | b | Related Topic | Topic connected to the initial topic or another topic |
 | c | Referenced Information | Information supplied or cited to support a topic |
@@ -137,7 +137,7 @@ Code generation must not be treated as ready until the required approval gate ha
 ## Functional Requirements
 
 | Identifier | Requirement |
-|---|---|
+| --- | --- |
 | FR-1 | Elicit project requirements. |
 | FR-2 | Identify users and tasks. |
 | FR-3 | Identify qualifications and benchmarks. |
@@ -262,7 +262,7 @@ All assumptions remain distinct from approved requirements.
 ## Risks and Controls
 
 | Risk | Control |
-|---|---|
+| --- | --- |
 | A summary changes meaning | Preserve original wording and traceability. |
 | An ambiguous term is treated as settled | Mark it unresolved and ask a question. |
 | An assumption is mistaken for an approved requirement | Label assumptions explicitly. |

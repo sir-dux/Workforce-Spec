@@ -1,4 +1,4 @@
-# Information Governance Specifications (Cross-Cutting)
+﻿# Information Governance Specifications (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -15,10 +15,10 @@
 - Preserve source wording, chronology, and historical context when reorganizing content
 - Apply terminology corrections through the Review for Scope mechanism; record original terms and their mapped terms
 
-### Information Categorization — A-F Discussion Map
+### Information Categorization â€” A-F Discussion Map
 
 | Tag | Category | Scope |
-|---|---|---|
+| --- | --- | --- |
 | A/a | Initial Topic & Primary Scope | Core requirements and operational boundaries |
 | B/b | Related Dependencies | Contextual boundaries and technical constraints |
 | C/c | Continuation & Detailed Content | Sequential iterations and detailed body text |
@@ -33,13 +33,13 @@ Each piece of information receives exactly one primary tag. Tags are applied det
 The following mappings standardize vocabulary within the documented workflow. Preserve each original term in source records and use the corrected term in structured summaries where it fits the stated scope.
 
 | Original term | Corrected term | Framework role | A-F alignment |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Objective | Requirements | Initial scope parameters | A/a |
 | Capture | Detailed Content | Structured body and data | C/c |
 | Material | Historical Information | Evidentiary baseline | D/d |
 | Evidence Traceability | AF AI Assistance | Supportive review gate | E/e and F/f |
 
-“AF AI Assistance” is retained as supplied; its expansion is not defined here. Its E/e and F/f alignment describes the consolidation and human-review stages, not simultaneous assignment of multiple primary tags. At any one stage, each information item retains exactly one primary tag.
+â€œAF AI Assistanceâ€ is retained as supplied; its expansion is not defined here. Its E/e and F/f alignment describes the consolidation and human-review stages, not simultaneous assignment of multiple primary tags. At any one stage, each information item retains exactly one primary tag.
 
 ### Five-Step Sequence
 
