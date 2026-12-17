@@ -6,8 +6,6 @@ options:
   displayName: Data
   id: data
 requirements:
-  skills:
-    - data-investigation
   vscode_extensions:
     - name: Jupyter
       id: ms-toolsai.jupyter

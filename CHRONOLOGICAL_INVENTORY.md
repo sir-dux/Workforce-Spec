@@ -30,6 +30,8 @@
 | DOC-010 | docs/integration-points.md | integration, mm-model, a-f-governance | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-011 | docs/supportive-response-principles.md | supportive-responses, emotional-cognitive-separation, non-escalatory | 1.0 | Draft | — | 2026-12-13 creation |
 | DOC-012 | docs/ai-assistant-boundaries.md | ai-assistant, identity, evidence, child-safety, human-authority | 1.0 | Draft | — | 2026-12-16 creation |
+| RPT-001 | SPEC_REPORT.md | consolidated-specification, architecture, governance, audit-process | 1.0 | Draft | — | 2026-12-13 creation |
+| KILO-001 | .kilo/agents/data.md | data-analysis, notebook, jupyter-agent | 1.0 | Draft | — | 2026-12-17 creation |
 
 ## 2. Functional Tag Map
 
@@ -98,6 +100,10 @@
 | non-escalatory | Non-escalatory reasoning without retaliation | DOC-011 |
 | ai-assistant | Artificial Intelligence Assistant role, identity, and boundary requirements | DOC-012 |
 | child-safety | Child privacy, family roles, and human oversight boundaries | DOC-012 |
+| consolidated-specification | Consolidated system design and current repository status | RPT-001 |
+| data-analysis | Notebook-first data analysis agent configuration | KILO-001 |
+| notebook | Notebook-based working surface requirements | KILO-001 |
+| jupyter-agent | Jupyter and kernel execution agent configuration | KILO-001 |
 
 ## 3. Change History Mapping
 
@@ -107,6 +113,7 @@
 | 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 
