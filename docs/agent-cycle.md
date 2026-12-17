@@ -1,4 +1,4 @@
-# Agent Task Cycle Design
+﻿# Agent Task Cycle Design
 
 **Version:** 1.0
 
@@ -8,9 +8,9 @@ The agent system operates as a supportive workflow task-agent cycle. Work is rep
 
 The cycle:
 
-1. **Planner** — examines the current file/codebase, reads specs and requirements from the filebase, and proposes what work is needed.
-2. **Worker** — applies the plan: makes edits, writes code, or updates documentation.
-3. **Reviewer** — checks the applied changes against the spec, verifies consistency, and reports whether requirements are met or what remains.
+1. **Planner** â€” examines the current file/codebase, reads specs and requirements from the filebase, and proposes what work is needed.
+2. **Worker** â€” applies the plan: makes edits, writes code, or updates documentation.
+3. **Reviewer** â€” checks the applied changes against the spec, verifies consistency, and reports whether requirements are met or what remains.
 
 Roles are **task labels**, not identity credentials. They describe what a step in the workflow does; they do not grant system permissions or authenticate any actor.
 
@@ -27,13 +27,13 @@ The task cycle also follows the Axiom Hive governance framework. The framework a
 
 The framework has two interacting parts:
 
-- **MM Model** — governs how responses are formulated: supportive tone, emotional-cognitive separation, non-escalatory reasoning, and non-authoritative role boundaries.
-- **A-F Governance** — governs what content is produced: categorization, evidence traceability, scope boundaries, and the human authorization gate.
+- **MM Model** â€” governs how responses are formulated: supportive tone, emotional-cognitive separation, non-escalatory reasoning, and non-authoritative role boundaries.
+- **A-F Governance** â€” governs what content is produced: categorization, evidence traceability, scope boundaries, and the human authorization gate.
 
 ### Five-step implementation sequence
 
 | Step | Purpose | Required behavior |
-|------|---------|-------------------|
+| ------ | --------- | ------------------- |
 | 1. Select | Identify terms and source material | Select terms only when they have explicit definitions in the governance taxonomy. Flag ambiguous or undefined terms for clarification. |
 | 2. Apply | Enforce operational parameters | Apply the selected parameters consistently and make vocabulary corrections through the Review for Scope mechanism without disrupting active workflows. |
 | 3. Configure | Categorize information | Assign exactly one primary A-F tag to each piece of information using deterministic content analysis. |
@@ -47,7 +47,7 @@ The five-step sequence is a processing pipeline, not a grant of authority. It su
 Every piece of information receives exactly one primary tag:
 
 | Tag | Category | Purpose |
-|-----|----------|---------|
+| ----- | ---------- | --------- |
 | A/a | Initial Topic & Primary Scope | Define the core requirement and operational boundaries. |
 | B/b | Related Dependencies | Map contextual boundaries and technical constraints. |
 | C/c | Continuation & Detailed Content | Capture sequential iterations and detailed body text. |
@@ -75,7 +75,7 @@ Every factual claim must be traceable to verified input data. If adequate suppor
 Every generated response and code artifact undergoes an iterative verification loop at all five steps.
 
 | Check | Required result |
-|-------|-----------------|
+| ------- | ----------------- |
 | Authority | The response does not imply commander-level authority. |
 | Supportive | The response acknowledges perspectives without dismissing or invalidating them. |
 | Emotional-cognitive separation | Feelings are acknowledged but not treated as factual proof. |
@@ -157,7 +157,7 @@ Stop and revise the output when any of these conditions appear:
 The governance sequence integrates with the existing task roles as follows:
 
 | Cycle role | Governance responsibility |
-|------------|---------------------------|
+| ------------ | --------------------------- |
 | Planner | Select terms and source material, identify the scope, and map evidence and assumptions. |
 | Worker | Apply parameters, configure A-F tags, and structure verified content without overwriting lineage. |
 | Reviewer | Run the verification loop, identify gaps, and report whether requirements are met. |
@@ -167,6 +167,6 @@ The cycle remains iterative: when requirements change, update the spec, re-run t
 
 ## Files
 
-- `docs/roles-permissions.md` — role labels vs. system permissions
-- `docs/supportive-feedback.md` — feedback pattern for missing specs
-- `docs/spec-updates.md` — applying updates to specs and requirements
+- `docs/roles-permissions.md` â€” role labels vs. system permissions
+- `docs/supportive-feedback.md` â€” feedback pattern for missing specs
+- `docs/spec-updates.md` â€” applying updates to specs and requirements

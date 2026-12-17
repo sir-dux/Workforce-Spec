@@ -1,4 +1,4 @@
-# Verification & Accountability Loop (Cross-Cutting)
+﻿# Verification & Accountability Loop (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -11,7 +11,7 @@
 Every generated response undergoes these checks:
 
 | Check Type | Purpose | Action if Failing |
-|---|---|---|
+| --- | --- | --- |
 | **Authority Check** | Does this imply commander-level authority? | Rephrase to supportive guidance at current step |
 | **Supportive Check** | Does this dismiss or invalidate any opinions/beliefs? | Revise to acknowledge perspectives at current step |
 | **Emotional Check** | Are emotions being treated as factual proof? | Separate feelings from evidence at current step |
@@ -39,7 +39,7 @@ Applicable at the completion of all five steps:
 ### 6.3 Step-Specific Verification
 
 | Step | Verification |
-|---|---|
+| --- | --- |
 | **Step 1 (Select)** | Verify terms have explicit definitions; no emotional reasoning in selection |
 | **Step 2 (Apply)** | Verify parameter enforcement is supportive, not authoritative |
 | **Step 3 (Configure)** | Verify A-F tagging is deterministic and audit-trailed |

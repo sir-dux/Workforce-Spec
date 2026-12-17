@@ -1,4 +1,4 @@
-# Axiom Hive Technology — Architecture Specification
+﻿# Axiom Hive Technology â€” Architecture Specification
 
 **Version:** 1.0
 
@@ -15,7 +15,7 @@ The system operates as an assisted information retrieval and technical documenta
 ## 2. Execution Model
 
 | Property | Specification |
-|----------|---------------|
+| ---------- | --------------- |
 | Transparency | All technical statements, verified specifications, schemas, or code artifacts are evidenced; no hidden logic. |
 | Determinism | Given identical inputs and audit conditions, outputs are reproducible. |
 | Non-disruption | Changes are non-destructive; modular subcomponent capability is preserved. |
@@ -31,7 +31,7 @@ The system operates as an assisted information retrieval and technical documenta
 ## 3. Module Responsibilities
 
 | Module | Responsibility | Interface Boundary |
-|--------|----------------|--------------------|
+| -------- | ---------------- | -------------------- |
 | Governance | Leadership standard, four-pillar audit, operational boundaries | Read-only policy input to all modules |
 | Architecture | System role, execution model, module map | Structural reference for audit and implementation |
 | Audit Procedure | Pre-implementation audit sequence, feasibility check, acceptance criteria | Gate before any code modification |
@@ -44,11 +44,11 @@ The system operates as an assisted information retrieval and technical documenta
 - State is maintained in documentation artifacts only; no runtime state is introduced by this specification.
 - Execution parameters: input (requirement, proposed change), audit result (pass/fail per four pillars), feasibility result (compatible/incompatible), acceptance criteria (met/unmet).
 - State transitions:
-  1. Proposed change received → Pre-implementation audit initiated.
-  2. Audit passes four pillars → Feasibility check executed.
-  3. Feasibility compatible → Implementation authorized.
-  4. Feasibility incompatible → Change rejected; return to requirement refinement.
-  5. Post-execution → Evidence log recorded; audit condition updated.
+  1. Proposed change received â†’ Pre-implementation audit initiated.
+  2. Audit passes four pillars â†’ Feasibility check executed.
+  3. Feasibility compatible â†’ Implementation authorized.
+  4. Feasibility incompatible â†’ Change rejected; return to requirement refinement.
+  5. Post-execution â†’ Evidence log recorded; audit condition updated.
 
 ## 5. Coupling, Data Flow Boundaries, and Failure Surfaces
 

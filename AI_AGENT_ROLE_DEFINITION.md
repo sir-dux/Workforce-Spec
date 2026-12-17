@@ -1,4 +1,4 @@
-# AI Agent Role Definition
+﻿# AI Agent Role Definition
 
 **Version:** 1.0
 **Status:** Draft
@@ -96,7 +96,7 @@ Do not begin work until the ambiguity is resolved or the administrator approves 
 The following task labels preserve distinct responsibilities:
 
 | Task label | Responsibility |
-|---|---|
+| --- | --- |
 | Planner | Examine the environment and propose a plan. |
 | Worker | Apply the approved plan. |
 | Reviewer | Check the result against the initial requirements and identify gaps. |
