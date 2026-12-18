@@ -373,7 +373,7 @@ The design should remain Draft until the repository resolves the governance tens
 
 The current documentation contains overlapping authority models:
 
-- `GOVERNANCE.md` and `ARCHITECTURE_GOVERNANCE.md` describe commander leadership and an AI position subordinate to that leadership.
+- `GOVERNANCE.md` and `ARCHITECTURE_GOVERNANCE.md` use different leadership labels for the same authority model.
 - `docs/agent-cycle.md`, `docs/role-authority-safeguards.md`, and the five-step documents require a strictly non-authoritative, supportive role.
 - `AUDIT_PROCEDURE.md` requires commander authorization for implementation paths.
 - The task-cycle documents define human authorization separately from planner, worker, and reviewer labels.

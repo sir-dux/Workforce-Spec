@@ -35,13 +35,18 @@
 | RPO-001 | PROJECT_REQUIREMENTS_ORCHESTRATION.md | project-requirements, administrator-review, pre-code-generation, traceability | 0.1 | Draft | - | 2026-12-17 creation |
 | COM-001 | COMMERCIALIZATION_READINESS.md | commercialization, pilot-evaluation, rights-review, open-decisions | 0.1 | Proposed | - | 2026-12-18 creation |
 | AIR-001 | AI_AGENT_ROLE_DEFINITION.md | ai-role, administrator-authority, task-handoffs, verification, rollback | 1.0 | Draft | - | 2026-12-17 creation |
+| AGT-001 | AGENTS.md | repository-guidelines, administrator-authority, task-handoffs | 1.0 | Implemented | - | 2026-12-17 creation |
+| PLAN-001 | AI_ROLE_CONFIGURATION_PLAN.md | role-plan, phases, ordered-requirements | 1.0 | Implemented | - | 2026-12-17 creation |
+| PDI-001 | PROJECT_DOCUMENTATION.json | project-documentation, setup, glossary, role-guidance | 1.0 | Draft | - | 2026-12-17 creation |
+| PIS-001 | PROJECT_IMPLEMENTATION_SCHEMA.json | json-schema, implementation-record, code-generation-gate | 1.0 | Draft | - | 2026-12-18 creation |
+| KILO-002 | .kilo/agent/kilocode.md | kilo-agent, repository-instructions | 1.0 | Implemented | - | 2026-12-17 creation |
 
 ## 2. Functional Tag Map
 
 | Tag | Description | Associated Components |
 | ----- | ------------- | ----------------------- |
 | governance | Leadership standard, command structure, ethical practices | GOV-001 |
-| leadership | Commander authority (Grossi, McCullen) | GOV-001 |
+| leadership | Final human authority (Grossi); community reference (McCullen) | GOV-001 |
 | audit-pillars | Safety, Privacy, Fairness, Accuracy | GOV-001, AUD-001 |
 | repo-verification | Referenced repository access status and verified facts | GOV-001, REL-001, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md |
 | architecture | System role, execution model, module map | ARC-001 |
@@ -119,19 +124,25 @@
 | task-handoffs | Planner, Worker, and Reviewer responsibility separation | AIR-001 |
 | verification | Pre- and post-execution verification requirements | AIR-001 |
 | rollback | Automated rollback, logging, and escalation requirements | AIR-001 |
+| repository-guidelines | Administrator authority and task process guidelines | AGT-001, PLAN-001 |
+| project-documentation | Structured repository guide and role guidance | PDI-001 |
+| json-schema | Draft-07 implementation configuration schema | PIS-001 |
+| code-generation-gate | Approval and approver record for implementation | PIS-001 |
+| kilo-agent | Kilo-specific repository instructions | KILO-002 |
 
 ## 3. Change History Mapping
 
 | Date | Component | Change | Authorized By | Audit Result |
 | ------ | ----------- | -------- | --------------- | -------------- |
-| 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6-13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
+| 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6-13) | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
+| 2026-12-14 | REV-001 | Creation of review record | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
+| 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
+| 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
+| 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Historical leadership record; final authority later standardized to Grossi | Pending four-pillar audit |
 | 2026-12-17 | RPO-001, RCD-001, DOC-003, DOC-008, ACY-001, RPT-001 | Added status conventions, separate a-d/A-F taxonomy guidance, proposed record structures, ambiguity register, and implementation acceptance criteria; corrected unsupported deterministic-tag and exactly-one-tag claims | Pending administrator approval | Pending four-pillar audit |
 | 2026-12-18 | COM-001 | Created and revised the proposed pilot-first commercialization readiness plan, including rights and four-pillar safeguards; no license or agreement selected | Pending administrator approval | Pending rights review |
+| 2026-12-18 | AGT-001, PLAN-001, PDI-001, PIS-001, KILO-002, GOV-001, ARC-001, AUD-001, DOC-001, ARCG-001, REL-001, REV-001 | Corrected encoding, synchronized omitted component records, and separated final human authority from advisory AI support | Grossi final human authority; pending recorded approval | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 
@@ -144,9 +155,9 @@
 
 | Repository | URL | Tag(s) | Access Status | Integration Notes |
 | ------------ | ----- | -------- | --------------- | ------------------- |
-| CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | org-scope | Accessible | Organizational scope; 10 repositories visible |
-| Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | agent-coordination, workspace, pre-output-audit | Accessible | Provides workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism; Python/HTML/CSS; MIT license |
-| project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | research-framework, methodology, templates | Accessible | Provides actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service; Python; no license selected |
-| Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | distributed-swarm, multi-agent, pre-action-gate | Accessible | Provides distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs; Python, MIT license |
-| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | rat-analysis, incident-containment | Accessible | Provides RAT analysis, incident containment, and removal documentation; contents not integrated |
-| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | ethical-framework, evidence-grounded | Accessible | Provides auditable, evidence-grounded AI-assisted research framework with examples and reusable templates; contents not integrated |
+| CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | org-scope | Priorly verified; re-verification pending | Prior verified organizational scope; 10 repositories visible |
+| Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | agent-coordination, workspace, pre-output-audit | Priorly verified; re-verification pending | Prior verified workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism; Python/HTML/CSS; MIT license |
+| project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | research-framework, methodology, templates | Priorly verified; re-verification pending | Prior verified actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service; Python; no license selected |
+| Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | distributed-swarm, multi-agent, pre-action-gate | Priorly verified; re-verification pending | Prior verified distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs; Python, MIT license |
+| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | rat-analysis, incident-containment | Priorly verified; re-verification pending | Prior verified RAT analysis, incident containment, and removal documentation; contents not integrated |
+| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | ethical-framework, evidence-grounded | Priorly verified; re-verification pending | Prior verified auditable, evidence-grounded AI-assisted research framework with examples and reusable templates; contents not integrated |

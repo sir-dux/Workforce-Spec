@@ -1,4 +1,48 @@
 {
+  "$schema": "./PROJECT_IMPLEMENTATION_SCHEMA.json",
+  "projectId": "Workforce-Spec",
+  "version": "1.0",
+  "status": "pending",
+  "authority": {
+    "finalApproval": "Grossi",
+    "assistantRole": "advisory"
+  },
+  "requirements": [
+    {
+      "id": "FR-1",
+      "description": "Record project requirements and original wording.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-2",
+      "description": "Identify users, customers, engineers, administrators, and their tasks.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-3",
+      "description": "Preserve source provenance and chronological change history.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-4",
+      "description": "Separate source material, verified findings, interpretations, assumptions, and recommendations.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-5",
+      "description": "Keep unresolved items visible and require evidence for factual claims.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-6",
+      "description": "Require human review and authorization for consequential decisions.",
+      "status": "pending"
+    }
+  ],
+  "codeGenerationGate": {
+    "approved": false,
+    "approver": "Grossi"
+  },
   "documentation": {
     "title": "Repository Standards and Project Guide",
     "language": "en",
@@ -174,6 +218,14 @@
       {
         "path": "PROJECT_DOCUMENTATION.json",
         "purpose": "Implementation-ready project documentation for this repository."
+      },
+      {
+        "path": "PROJECT_IMPLEMENTATION_SCHEMA.json",
+        "purpose": "Draft-07 implementation configuration schema."
+      },
+      {
+        "path": ".kilo/agent/kilocode.md",
+        "purpose": "Kilo-specific repository instructions."
       }
     ],
     "directory_rules": [
@@ -620,6 +672,7 @@
     "PROJECT_REQUIREMENTS_ORCHESTRATION.md",
     "AI_AGENT_ROLE_DEFINITION.md",
     "COMMERCIALIZATION_READINESS.md",
+    "PROJECT_IMPLEMENTATION_SCHEMA.json",
     "docs/README.md",
     "docs/agent-cycle.md",
     "docs/spec-updates.md"

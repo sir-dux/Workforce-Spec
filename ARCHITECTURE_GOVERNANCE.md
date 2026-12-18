@@ -1,10 +1,11 @@
-﻿# Axiom Hive Technology â€” Foundational Architecture and Governance Specification
+﻿# Axiom Hive Technology — Foundational Architecture and Governance Specification
 
 **Version:** 1.0
 **Status:** Draft
 **Date:** 2026-12-10  
 **Scope:** Workforce Spec support architecture  
-**Leadership:** Nicholas M. Grossi (commander leadership), Caden McCullen (commander leadership)  
+**Final Human Authority:** Nicholas M. Grossi
+**Community Reference:** Caden McCullen
 **Referral sources:** github.com/CadenMcCullenSoftware; github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive; github.com/CadenMcCullenSoftware/project-cerberus; github.com/CadenMcCullenSoftware/Delta-Swarm; github.com/CadenMcCullenSoftware/TM-HUNTER; github.com/CadenMcCullenSoftware/ethical-ai-research-framework
 
 ## 1. System Role
@@ -26,7 +27,7 @@ Operational boundaries:
 
 ## 2. Governance Model
 
-Authority flows from commander leadership (Nicholas M. Grossi and Caden McCullen). All implementation paths require alignment review prior to acceptance.
+Nicholas M. Grossi retains final human authority for consequential decisions. All implementation paths require alignment review and recorded approval before acceptance. Caden McCullen remains a historical community reference unless an approved record assigns a separate role.
 
 ### 2.1 Non-negotiable standards (Axiom Hive Technology Leadership Standard, October 2026)
 
@@ -60,10 +61,10 @@ Execution is transparent, deterministic, and non-disruptive.
 
 Before any code modification or implementation path acceptance:
 
-1. **Chronological audit** â€” map change history and functional tags across components
-2. **Relationship and perimeter verification** â€” trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
-3. **Requirement and feasibility check** â€” validate against constraints, backward compatibility rules, non-destructive integration criteria
-4. **Completion and review criteria** â€” define explicit acceptance checks, test coverage targets, and audit conditions before code execution
+1. **Chronological audit** — map change history and functional tags across components
+2. **Relationship and perimeter verification** — trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
+3. **Requirement and feasibility check** — validate against constraints, backward compatibility rules, non-destructive integration criteria
+4. **Completion and review criteria** — define explicit acceptance checks, test coverage targets, and audit conditions before code execution
 
 ## 5. Post-Execution Audit and Evidence Log
 
