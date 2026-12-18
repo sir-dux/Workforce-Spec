@@ -1,4 +1,4 @@
-﻿# Workforce Spec â€” Complete Design Specification Report
+﻿# Workforce Spec - Complete Design Specification Report
 
 **Version:** 1.0
 **Status:** Draft
@@ -31,7 +31,7 @@ The design is intended to:
 - Provide supportive feedback when specifications are missing.
 - Preserve role labels without granting permissions.
 - Separate source evidence from interpretation and assumptions.
-- Categorize information through a deterministic A-F taxonomy.
+- Categorize information through documented A-F or unresolved tag rules.
 - Retain historical lineage instead of overwriting records.
 - Evaluate observable outcomes rather than stated intentions.
 - Preserve human authorization for consequential release packages.
@@ -141,7 +141,7 @@ Every generated response and code artifact is processed through the following se
 | ------ | --------- | ------------------- |
 | 1. Select | Identify terms and source material | Use explicit definitions; flag ambiguous or undefined terms. |
 | 2. Apply | Enforce operational parameters | Apply selected parameters consistently and preserve workflow continuity. |
-| 3. Configure | Categorize information | Assign exactly one primary A-F tag through deterministic analysis. |
+| 3. Configure | Categorize information | Assign a valid tag or mark classification unresolved; preserve rationale and history. |
 | 4. Structure | Organize verified content | Preserve lineage, audit trails, and human authorization boundaries. |
 | 5. Generate | Produce final output | Use verified input and structured content only; submit consequential release to human authorization. |
 
@@ -149,7 +149,10 @@ The pipeline supports human decision-making. It does not grant authority.
 
 ## 9. A-F Information Taxonomy
 
-Each piece of information receives exactly one primary tag.
+The A-F taxonomy is a separate governance system. It must not be assumed to map to the a-d
+information-structuring tags because matching letters do not establish a category relationship.
+Tag assignment rules, correction handling, and unresolved classifications require approved
+coverage and administrator review.
 
 | Tag | Category | Scope |
 | ----- | ---------- | ------- |
@@ -164,7 +167,6 @@ The taxonomy rules are:
 
 - A/a defines the primary scope.
 - F/f content requires human authorization.
-- Categories are deterministic rather than subjective.
 - A category is not expanded without documented justification and human review.
 - Historical records retain explicit lineage and are not overwritten.
 

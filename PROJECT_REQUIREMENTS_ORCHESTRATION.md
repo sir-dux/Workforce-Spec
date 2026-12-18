@@ -5,6 +5,17 @@
 **Date:** December 17, 2026
 **Review Status:** Pending administrator review
 
+## Status Conventions
+
+- **Supplied:** stated directly in provided source material.
+- **Proposed:** a design detail offered for administrator review, not an approved requirement.
+- **Unresolved:** missing, unclear, or awaiting an authorized decision.
+- **Verified:** checked against identified evidence.
+- **Approved:** explicitly accepted through an established approval method.
+
+These labels do not make a statement approved merely because it appears in this repository.
+Original wording remains separate from edited, organized, interpreted, or summarized wording.
+
 ## Purpose
 
 Define a process for collecting, organizing, clarifying, and validating project requirements before code-generation decisions are made.
@@ -102,6 +113,24 @@ The framework supports information structuring. It must organize and detail past
 | c | Referenced Information | Information supplied or cited to support a topic |
 | d | Past-Turn Topic Without Output | Past-turn topic with no output, including nontechnical information |
 
+The a-d tags and the separate A/a through F/f governance taxonomy must not be combined or mapped
+by letter alone. The relationship between the two systems is unresolved and requires administrator
+approval.
+
+The A-F categories are:
+
+| Category | Purpose |
+| --- | --- |
+| A/a | Initial topic and primary scope |
+| B/b | Related dependencies |
+| C/c | Continuation and detailed content |
+| D/d | Referenced baseline |
+| E/e | Consolidation and comparison |
+| F/f | Resolution and human authorization |
+
+An implementation must require a valid tag or an explicit unresolved classification. A tag is not
+evidence that a statement is true or approved.
+
 ### Processing Rules
 
 1. Assign each new statement the applicable tag.
@@ -111,6 +140,8 @@ The framework supports information structuring. It must organize and detail past
 5. Preserve exact details and chronology.
 6. Do not reorder the underlying timeline.
 7. Do not assume predetermined information, targeted objectives, research questions, summary targets, or endpoints.
+8. Assign uncertain classifications to unresolved rather than guessing.
+9. Preserve a tag rationale and retain prior tag assignments when a correction is made.
 
 ## Five-Stage Process
 
@@ -157,14 +188,46 @@ Each requirement record must include:
 - Original wording.
 - Source.
 - Date.
+- Chronological position.
 - Organized statement.
 - Separate interpretation.
 - Status.
 - Rationale.
 - Related questions.
 - Dependencies.
+- Conflicts.
 - Verification method.
+- Evidence references.
 - Approval status.
+-Approval record.
+
+## Statement Record Format
+
+Each captured statement must include:
+
+- Identifier.
+- Original wording.
+- Source.
+- Date or timestamp.
+- Chronological position.
+- Information tag and tag rationale, if assigned.
+- Related identifiers.
+- Evidence references.
+- Status.
+- Change history.
+
+## Question Record Format
+
+Each clarification question must include:
+
+- Identifier.
+- Question text.
+- Related statement or requirement identifiers.
+- Reason the question is needed.
+- Answer, if supplied.
+- Answer source and date.
+- Status: open, answered, or deferred.
+- Record changes resulting from the answer.
 
 ## Decision Record Format
 
@@ -179,6 +242,8 @@ Each decision record must include:
 - Risks and mitigations.
 - Dependencies.
 - Owner.
+-Authorized approver.
+-Approval method.
 - Approval date.
 
 A decision must not be described as approved unless the authorized approver and approval method are established.
@@ -247,6 +312,19 @@ The following terms require clarification:
 - "Generate the provided information."
 - "Without altering inputted information."
 - "Before code-generation decisions."
+- "Actionable paths."
+- "Past-turn topic without output."
+- "Detailed descriptions" and "consolidation."
+- "All ages" and "beginner-level."
+- "Supportive," "neutral," and "non-escalatory."
+- "Destructive action."
+- "Human authority" and "administrator."
+- "Approval."
+- "Source-backed findings."
+- "Repository indexing."
+- "Continuously update."
+
+Until these terms are clarified, they must not imply an enforceable requirement or an approved decision.
 
 ## Assumptions
 
@@ -270,6 +348,10 @@ All assumptions remain distinct from approved requirements.
 | A benchmark is not measurable | Request the measure, target, conditions, and authority. |
 | Code generation begins before review | Define the approval gate before implementation. |
 | Change history is unreliable | Maintain attributable, dated records. |
+| Evidence is inadequate or conflicting | Mark claims unverified or unresolved; preserve supporting and challenging evidence. |
+| A tag rule is incomplete | Record classification as unresolved and require documented review. |
+| A timestamp lacks sufficient precision | Preserve source order with an explicit sequence number. |
+| A consolidation changes meaning | Link the result to every source statement and retain the original text. |
 
 ## Administrator Acceptance Criteria
 
@@ -283,6 +365,37 @@ Administrator review is complete only when:
 - The administrator has reviewed the records.
 - Approval authority is established or recorded as unresolved.
 - The code-generation gate is defined or recorded as unresolved.
+
+The draft is not ready for administrator review until:
+
+- Original statements remain separate from interpretations and summaries.
+- The a-d tags and A-F governance categories remain distinct unless a mapping is approved.
+- The ambiguity register remains visible and unresolved items stay unresolved.
+- Statements, requirements, questions, evidence, and decisions are linked by identifiers.
+- Changes preserve prior wording and traceable history.
+- No decision is labeled approved without an identified approver and approval record.
+- The code-generation gate is defined or explicitly unresolved.
+- Authority boundaries for the administrator, process owner, Axiom Hive, and AI assistant are confirmed or unresolved.
+- Privacy, retention, and access rules are defined before sensitive information is recorded.
+- Claims are linked to evidence or clearly marked as unverified, assumed, or proposed.
+
+## Implementation Acceptance Criteria
+
+A future implementation must define and test:
+
+- Record creation, retrieval, updating, and history preservation.
+- Original text and source order preservation.
+- Identifier and timestamp handling across save and load operations.
+- Tag validation and uncertain classification handling.
+- Links among statements, requirements, questions, evidence, and decisions.
+- Detection and display of unresolved items and conflicts.
+- Approval recording and enforcement of the code-generation gate.
+- Access, privacy, and retention controls for the approved scope.
+- Language checks that report problems without changing source records.
+- Error handling for invalid records, missing evidence, and incomplete approvals.
+
+No implementation technology, performance target, security control set, or test framework is selected
+by this draft.
 
 ## Documentation Implementation Schema
 

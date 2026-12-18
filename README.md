@@ -17,14 +17,14 @@ The design is intended to:
 
 ## Start Here
 
-- [Complete specification report](SPEC_REPORT.md) â€” consolidated system design, architecture, controls, audit process, and current status.
-- [Agent task cycle](docs/agent-cycle.md) â€” planner, worker, and reviewer workflow.
-- [Five-step implementation sequence](docs/five-step-implementation-sequence.md) â€” Select, Apply, Configure, Structure, Generate.
-- [Axiom Hive governance documentation index](docs/README.md) â€” detailed governance documents.
-- [Governance specification](GOVERNANCE.md) â€” authority model, operational boundaries, and four-pillar audit.
-- [Architecture specification](ARCHITECTURE.md) â€” system role, modules, state transitions, and failure surfaces.
-- [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) â€” administrator authority, task handoffs, verification, and rollback requirements.
-- [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) â€” draft requirements-collection and pre-code-generation review process.
+- [Complete specification report](SPEC_REPORT.md) - consolidated system design, architecture, controls, audit process, and current status.
+- [Agent task cycle](docs/agent-cycle.md) - planner, worker, and reviewer workflow.
+- [Five-step implementation sequence](docs/five-step-implementation-sequence.md) - Select, Apply, Configure, Structure, Generate.
+- [Axiom Hive governance documentation index](docs/README.md) - detailed governance documents.
+- [Governance specification](GOVERNANCE.md) - authority model, operational boundaries, and four-pillar audit.
+- [Architecture specification](ARCHITECTURE.md) - system role, modules, state transitions, and failure surfaces.
+- [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) - administrator authority, task handoffs, verification, and rollback requirements.
+- [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) - draft requirements-collection and pre-code-generation review process.
 
 ## Design at a Glance
 
@@ -32,7 +32,7 @@ The design is intended to:
 | ------ | ------------ |
 | Task roles | Planner, Worker, and Reviewer describe workflow activity only. |
 | Processing pipeline | Select, Apply, Configure, Structure, Generate. |
-| Information taxonomy | A/a through F/f, with exactly one primary tag per piece of information. |
+| Information taxonomies | The a-d structuring tags and A-F governance categories are separate systems. Any relationship between them is unresolved until approved. |
 | Evidence rule | Claims require verified input; assumptions and gaps remain explicit. |
 | Authorization rule | Human sign-off is required for consequential release packages. |
 | Data boundary | Documentation artifacts only; no runtime state is defined. |

@@ -8,9 +8,9 @@ The agent system operates as a supportive workflow task-agent cycle. Work is rep
 
 The cycle:
 
-1. **Planner** â€” examines the current file/codebase, reads specs and requirements from the filebase, and proposes what work is needed.
-2. **Worker** â€” applies the plan: makes edits, writes code, or updates documentation.
-3. **Reviewer** â€” checks the applied changes against the spec, verifies consistency, and reports whether requirements are met or what remains.
+1. **Planner** - examines the current file/codebase, reads specs and requirements from the filebase, and proposes what work is needed.
+2. **Worker** - applies the plan: makes edits, writes code, or updates documentation.
+3. **Reviewer** - checks the applied changes against the spec, verifies consistency, and reports whether requirements are met or what remains.
 
 Roles are **task labels**, not identity credentials. They describe what a step in the workflow does; they do not grant system permissions or authenticate any actor.
 
@@ -27,8 +27,8 @@ The task cycle also follows the Axiom Hive governance framework. The framework a
 
 The framework has two interacting parts:
 
-- **MM Model** â€” governs how responses are formulated: supportive tone, emotional-cognitive separation, non-escalatory reasoning, and non-authoritative role boundaries.
-- **A-F Governance** â€” governs what content is produced: categorization, evidence traceability, scope boundaries, and the human authorization gate.
+- **MM Model** - governs how responses are formulated: supportive tone, emotional-cognitive separation, non-escalatory reasoning, and non-authoritative role boundaries.
+- **A-F Governance** - governs what content is produced: categorization, evidence traceability, scope boundaries, and the human authorization gate.
 
 ### Five-step implementation sequence
 
@@ -36,7 +36,7 @@ The framework has two interacting parts:
 | ------ | --------- | ------------------- |
 | 1. Select | Identify terms and source material | Select terms only when they have explicit definitions in the governance taxonomy. Flag ambiguous or undefined terms for clarification. |
 | 2. Apply | Enforce operational parameters | Apply the selected parameters consistently and make vocabulary corrections through the Review for Scope mechanism without disrupting active workflows. |
-| 3. Configure | Categorize information | Assign exactly one primary A-F tag to each piece of information using deterministic content analysis. |
+| 3. Configure | Categorize information | Assign a valid tag or mark classification unresolved; preserve the tag rationale and history. |
 | 4. Structure | Organize verified content | Place content in the appropriate A-F category, preserve historical lineage, and maintain audit trails without overwriting prior records. |
 | 5. Generate | Produce final output | Generate outputs exclusively from verified input data and structured content from Step 4. Submit consequential release packages to the human authorization gate. |
 
@@ -44,7 +44,8 @@ The five-step sequence is a processing pipeline, not a grant of authority. It su
 
 ### A-F categorization map
 
-Every piece of information receives exactly one primary tag:
+The A-F categories are a separate governance taxonomy. The relationship to the a-d
+information-structuring tags is unresolved until approved:
 
 | Tag | Category | Purpose |
 | ----- | ---------- | --------- |
@@ -167,6 +168,6 @@ The cycle remains iterative: when requirements change, update the spec, re-run t
 
 ## Files
 
-- `docs/roles-permissions.md` â€” role labels vs. system permissions
-- `docs/supportive-feedback.md` â€” feedback pattern for missing specs
-- `docs/spec-updates.md` â€” applying updates to specs and requirements
+- `docs/roles-permissions.md` - role labels vs. system permissions
+- `docs/supportive-feedback.md` - feedback pattern for missing specs
+- `docs/spec-updates.md` - applying updates to specs and requirements
