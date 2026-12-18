@@ -25,6 +25,7 @@ The design is intended to:
 - [Architecture specification](ARCHITECTURE.md) - system role, modules, state transitions, and failure surfaces.
 - [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) - administrator authority, task handoffs, verification, and rollback requirements.
 - [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) - draft requirements-collection and pre-code-generation review process.
+- [Commercialization readiness](COMMERCIALIZATION_READINESS.md) - proposed pilot-first evaluation path and unresolved rights and business decisions.
 
 ## Design at a Glance
 
@@ -51,6 +52,7 @@ The design is intended to:
 | [CHRONOLOGICAL_INVENTORY.md](CHRONOLOGICAL_INVENTORY.md) | Component inventory and change history |
 | [AI_AGENT_ROLE_DEFINITION.md](AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, task handoffs, verification, and rollback requirements |
 | [PROJECT_REQUIREMENTS_ORCHESTRATION.md](PROJECT_REQUIREMENTS_ORCHESTRATION.md) | Draft requirements-collection and pre-code-generation review process |
+| [COMMERCIALIZATION_READINESS.md](COMMERCIALIZATION_READINESS.md) | Proposed pilot-first commercialization planning; not an approved license or legal agreement |
 | [REVIEW.md](REVIEW.md) | Existing review record |
 
 ## Governance Details

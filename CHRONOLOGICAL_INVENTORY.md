@@ -33,6 +33,7 @@
 | RPT-001 | SPEC_REPORT.md | consolidated-specification, architecture, governance, audit-process | 1.0 | Draft | - | 2026-12-13 creation |
 | KILO-001 | .kilo/agents/data.md | data-analysis, notebook, jupyter-agent | 1.0 | Draft | - | 2026-12-17 creation |
 | RPO-001 | PROJECT_REQUIREMENTS_ORCHESTRATION.md | project-requirements, administrator-review, pre-code-generation, traceability | 0.1 | Draft | - | 2026-12-17 creation |
+| COM-001 | COMMERCIALIZATION_READINESS.md | commercialization, pilot-evaluation, rights-review, open-decisions | 0.1 | Proposed | - | 2026-12-18 creation |
 | AIR-001 | AI_AGENT_ROLE_DEFINITION.md | ai-role, administrator-authority, task-handoffs, verification, rollback | 1.0 | Draft | - | 2026-12-17 creation |
 
 ## 2. Functional Tag Map
@@ -110,6 +111,10 @@
 | administrator-review | Human review and approval gate for project decisions | RPO-001 |
 | pre-code-generation | Requirements and decision gate before code generation | RPO-001 |
 | traceability | Requirement provenance and change-history tracking | RPO-001 |
+| commercialization | Pilot-first commercial evaluation planning, subject to rights and administrator review | COM-001 |
+| pilot-evaluation | Bounded evaluation sequence and success-measure worksheet | COM-001 |
+| rights-review | Ownership, provenance, dependency, license, and brand clearance gates | COM-001 |
+| open-decisions | Unresolved commercial scope, license, pricing, and authority decisions | COM-001 |
 | ai-role | Artificial Intelligence Assistant authority and process boundaries | AIR-001 |
 | task-handoffs | Planner, Worker, and Reviewer responsibility separation | AIR-001 |
 | verification | Pre- and post-execution verification requirements | AIR-001 |
@@ -120,13 +125,13 @@
 | Date | Component | Change | Authorized By | Audit Result |
 | ------ | ----------- | -------- | --------------- | -------------- |
 | 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6-13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-17 | RPO-001 | Creation of the AI-assisted project requirements orchestration draft | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPO-001, RCD-001, DOC-003, DOC-008, ACY-001, RPT-001 | Added status conventions, separate a-d/A-F taxonomy guidance, proposed record structures, ambiguity register, and implementation acceptance criteria; corrected unsupported deterministic-tag and exactly-one-tag claims | Pending administrator approval | Pending four-pillar audit |
+| 2026-12-18 | COM-001 | Created and revised the proposed pilot-first commercialization readiness plan, including rights and four-pillar safeguards; no license or agreement selected | Pending administrator approval | Pending rights review |
 
 ## 4. Inventory Maintenance
 
