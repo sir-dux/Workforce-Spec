@@ -73,7 +73,7 @@ Operational parameters are enforced strictly. Vocabulary corrections are applied
 
 **Step-Specific Verification:** Verify parameter enforcement is supportive, not authoritative.
 
-**Integration:** A-F vocabulary corrections applied â†’ MM Model ensures supportive tone.
+**Integration:** A-F vocabulary corrections applied → MM Model ensures supportive tone.
 
 ---
 
@@ -187,7 +187,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 **Step-Specific Verification:** Verify outputs traceable to verified input data only.
 
-**Integration:** Final outputs from verified input â†’ A-F F/f gate for human authorization.
+**Integration:** Final outputs from verified input → A-F F/f gate for human authorization.
 
 ---
 

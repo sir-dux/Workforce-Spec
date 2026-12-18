@@ -1,4 +1,4 @@
-﻿# Axiom Hive Technology â€” Pre-Implementation Audit Procedure
+﻿# Axiom Hive Technology — Pre-Implementation Audit Procedure
 
 **Version:** 1.0
 
@@ -15,7 +15,7 @@ Execute the following sequence in order before modifying code or accepting an im
 | 5 | Validate backward compatibility rules | Compatibility determination |
 | 6 | Validate non-destructive integration criteria | Integration approval or rejection |
 | 7 | Define explicit acceptance checks, test coverage targets, and audit conditions | Acceptance criteria record |
-| 8 | Obtain commander authorization (Nicholas M. Grossi, Caden McCullen) | Authorization record |
+| 8 | Obtain recorded final human authorization from Nicholas M. Grossi | Authorization record |
 
 ## 2. Requirement and Feasibility Check
 
@@ -45,7 +45,7 @@ No implementation proceeds without:
 - Feasibility check: FEASIBLE.
 - Backward compatibility: COMPATIBLE.
 - Non-destructive integration: APPROVED.
-- Commander authorization: RECORDED.
+- Final human authorization by Nicholas M. Grossi: RECORDED.
 
 ## 5. Post-Execution Audit and Evidence Log
 
