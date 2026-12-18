@@ -1,4 +1,4 @@
-# Hypothesis Management Framework (Cross-Cutting)
+# Hypothesis Management Framework
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 

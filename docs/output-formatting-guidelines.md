@@ -1,4 +1,4 @@
-﻿# Output Formatting Guidelines (Cross-Cutting)
+# Output Formatting Guidelines
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
