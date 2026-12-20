@@ -1,4 +1,5 @@
 # Beginner Documentation – Configuration
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  
@@ -15,7 +16,7 @@
 Each piece of information receives exactly one primary tag:
 
 | Tag | Category | Purpose |
-|-----|----------|---------|
+| ----- | ---------- | --------- |
 | **A/a** | Initial Topic & Primary Scope | Core requirements and operational boundaries |
 | **B/b** | Related Dependencies | Contextual boundaries and technical constraints |
 | **C/c** | Continuation & Detailed Content | Sequential iterations and detailed body text |
@@ -24,6 +25,7 @@ Each piece of information receives exactly one primary tag:
 | **F/f** | Resolution & Human Authorization | Bounded recommendations awaiting human sign-off |
 
 **Rules:**
+
 - A/a defines the primary scope.
 - F/f content always requires human authorization.
 - Categories are deterministic rather than subjective.
@@ -33,7 +35,7 @@ Each piece of information receives exactly one primary tag:
 ### 3. Five-Step Governance Pipeline
 
 | Step | Purpose | Required behavior |
-|------|---------|-------------------|
+| ------ | --------- | ------------------- |
 | **1. Select** | Identify terms and source material | Use explicit definitions; flag ambiguous or undefined terms. |
 | **2. Apply** | Enforce operational parameters | Apply selected parameters consistently; preserve workflow continuity. |
 | **3. Configure** | Categorize information | Assign exactly one primary A-F tag through deterministic analysis. |
