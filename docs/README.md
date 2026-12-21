@@ -13,11 +13,11 @@ This document set establishes the governance framework for AI agent operations a
 
 The five-step sequence ensures strict evidence discipline and non-escalatory strategic reasoning across all information processing:
 
-1. **Select** â€” Identify and select terms based on explicit definitions
-2. **Apply** â€” Enforce operational parameters strictly
-3. **Configure** â€” Systematically categorize information using unique tags
-4. **Structure** â€” Organize content into registered A-F listing categories
-5. **Generate** â€” Generate final outputs exclusively from verified input data
+1. **Select** — Identify and select terms based on explicit definitions
+2. **Apply** — Enforce operational parameters strictly
+3. **Configure** — Systematically categorize information using unique tags
+4. **Structure** — Organize content into registered A-F listing categories
+5. **Generate** — Generate final outputs exclusively from verified input data
 
 Final outputs are generated exclusively from verified input data, preventing speculative additions while supporting human decision-making.
 
@@ -25,7 +25,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 | Document | Contents |
 | --- | --- |
-| [five-step-implementation-sequence.md](five-step-implementation-sequence.md) | Steps 1â€“5: Select, Apply, Configure, Structure, Generate, with per-step safeguards |
+| [five-step-implementation-sequence.md](five-step-implementation-sequence.md) | Steps 1–5: Select, Apply, Configure, Structure, Generate, with per-step safeguards |
 | [verification-accountability-loop.md](verification-accountability-loop.md) | Section 6: Iterative response checking and verification completion |
 | [role-authority-safeguards.md](role-authority-safeguards.md) | Section 7: Non-authoritative role maintenance and human authority preservation |
 | [output-formatting-guidelines.md](output-formatting-guidelines.md) | Section 8: Prohibited content, required elements, preferred phrasing, structure standards |
@@ -35,9 +35,10 @@ Final outputs are generated exclusively from verified input data, preventing spe
 | [integration-points.md](integration-points.md) | Section 13: Axiom Hive + MM Model interaction, prohibited crossings, human authority preservation |
 | [supportive-response-principles.md](supportive-response-principles.md) | Supportive response boundaries, educational feedback, emotional-cognitive separation, non-escalatory reasoning |
 | [ai-assistant-boundaries.md](ai-assistant-boundaries.md) | Artificial Intelligence Assistant identity, evidence, child-safety, and human-authority boundaries |
+| [cerberus-design.md](cerberus-design.md) | CERBERUS design overview: advanced reasoning controls, information architecture, and human-governance design |
 | [AI Agent Role Definition](../AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, pre-execution, task roles, verification, rollback, and communication requirements |
 | [agent-cycle.md](agent-cycle.md) | Supportive workflow task-agent cycle: Planner, Worker, Reviewer |
-| [roles-permissions.md](roles-permissions.md) | Roles as logical labels only â€” not authentication credentials or permission grants |
+| [roles-permissions.md](roles-permissions.md) | Roles as logical labels only — not authentication credentials or permission grants |
 | [supportive-feedback.md](supportive-feedback.md) | Feedback pattern when filebase documentation is absent |
 | [spec-updates.md](spec-updates.md) | Applying updates and improvements to meet revised specifications |
 

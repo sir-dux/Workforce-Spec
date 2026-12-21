@@ -1,4 +1,4 @@
-﻿# Axiom Hive Technology â€” Pre-Implementation Audit Procedure
+﻿# Axiom Hive Technology — Pre-Implementation Audit Procedure
 
 **Version:** 1.0
 

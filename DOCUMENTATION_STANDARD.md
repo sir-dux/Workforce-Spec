@@ -1,4 +1,4 @@
-﻿# Axiom Hive Technology â€” Documentation Output Standard
+﻿# Axiom Hive Technology — Documentation Output Standard
 
 **Version:** 1.0
 

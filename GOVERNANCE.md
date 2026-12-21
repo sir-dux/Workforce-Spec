@@ -1,4 +1,4 @@
-﻿# Axiom Hive Technology â€” Governance Specification
+﻿# Axiom Hive Technology — Governance Specification
 
 **Version:** 1.0
 
