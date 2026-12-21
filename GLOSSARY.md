@@ -8,7 +8,7 @@
 ### 1. A-F Taxonomy Terms
 
 | Term | Definition | Status |
-|------|------------|--------|
+| ----- | ---------- | ------ |
 | **A/a – Initial Topic & Primary Scope** | Defines the core requirement and operational boundaries. | Supplied |
 | **B/b – Related Dependencies** | Maps contextual boundaries and technical constraints. | Supplied |
 | **C/c – Continuation & Detailed Content** | Records sequential iterations and detailed body text. | Supplied |
@@ -19,7 +19,7 @@
 ### 2. Governance and Architecture Terms
 
 | Term | Definition | Status |
-|------|------------|--------|
+| ----- | ---------- | ------ |
 | **Commander Leadership** | Nicholas M. Grossi and Caden McCullen; primary/co-command authority. | Supplied |
 | **Four-Pillar Audit** | Safety, Privacy, Fairness, and Accuracy checks that must all pass for output release. | Supplied |
 | **F/f Gate** | Human authorization gate requiring explicit sign-off before consequential release. | Supplied |
@@ -31,7 +31,7 @@
 ### 3. Workflow and Pipeline Terms
 
 | Term | Definition | Status |
-|------|------------|--------|
+| ----- | ---------- | ------ |
 | **Planner** | Examines current file/codebase, reads specs and requirements, proposes what work is needed. | Supplied |
 | **Worker** | Applies the plan: makes edits, writes code, or updates documentation. | Supplied |
 | **Reviewer** | Checks applied changes against spec, verifies consistency, reports requirements met or remaining. | Supplied |
@@ -42,7 +42,7 @@
 ### 4. Role-Based Terms
 
 | Term | Definition | Status |
-|------|------------|--------|
+| ----- | ---------- | ------ |
 | **Users** | Individuals who use the documentation and workflow outputs. | Supplied |
 | **Customers** | Recipients of project deliverables; overview of support and change-request process. | Supplied |
 | **Engineers** | Builders who follow instructions, extension guides, testing, and maintenance procedures. | Supplied |

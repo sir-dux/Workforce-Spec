@@ -89,12 +89,12 @@ Records are structured technical records supporting iterative verification. Fail
 ## 7. Referral Repository Alignment
 
 | Repository | URL | Access Status | Verified Role |
-| ------------ | ----- | --------------- | -------------- |
-| github.com/CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | Accessible | Organizational scope |
-| github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism |
-| github.com/CadenMcCullenSoftware/project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service |
-| github.com/CadenMcCullenSoftware/Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | Accessible | Distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs |
-| github.com/CadenMcCullenSoftware/TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | Accessible (verified 2026-12-14) | RAT analysis, incident containment, and removal documentation |
-| github.com/CadenMcCullenSoftware/ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Accessible (verified 2026-12-14) | Auditable, evidence-grounded AI-assisted research framework with examples and reusable templates |
+| ----- | --- | ----------- | ----------- |
+| github.com/CadenMcCullenSoftware | [CadenMcCullenSoftware](https://github.com/CadenMcCullenSoftware) | Accessible | Organizational scope |
+| github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | [Agent-Logic-AxiomHive](https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive) | Accessible | Workspace organization, project state, agent coordination records, operations log, pre-output audit mechanism |
+| github.com/CadenMcCullenSoftware/project-cerberus | [project-cerberus](https://github.com/CadenMcCullenSoftware/project-cerberus) | Accessible | Actionable research framework, source-backed findings, canonical methodology, research templates, minimal_service, local research service |
+| github.com/CadenMcCullenSoftware/Delta-Swarm | [Delta-Swarm](https://github.com/CadenMcCullenSoftware/Delta-Swarm) | Accessible | Distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs |
+| github.com/CadenMcCullenSoftware/TM-HUNTER | [TM-HUNTER](https://github.com/CadenMcCullenSoftware/TM-HUNTER) | Accessible (verified 2026-12-14) | RAT analysis, incident containment, and removal documentation |
+| github.com/CadenMcCullenSoftware/ethical-ai-research-framework | [ethical-ai-research-framework](https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework) | Accessible (verified 2026-12-14) | Auditable, evidence-grounded AI-assisted research framework with examples and reusable templates |
 
 No claims are made about repository contents unless fetched and verified against this specification.
