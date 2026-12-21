@@ -1,0 +1,103 @@
+{
+  "topic_id": "cerberus-intake-001",
+  "definitions": {
+    "provenance": "Chronological record preserving original source wording and attribution.",
+    "release_gate": "Human authorization boundary separating advisory output from approved release."
+  },
+  "vocabulary_map": {
+    "material": "historical_information"
+  },
+  "items": [
+    {
+      "id": "src-001",
+      "timestamp": "2026-12-21T15:00:00Z",
+      "source": "Administrator brief",
+      "original_wording": "Verify provenance and preserve source material separately from interpretation.",
+      "separate_interpretation": "Keep raw user submissions untouched in an append-only ledger.",
+      "evidence_status": "confirmed",
+      "epistemic_type": "verified_finding",
+      "af_tag": "A/a",
+      "terms": ["provenance"]
+    },
+    {
+      "id": "src-002",
+      "timestamp": "2026-12-21T15:02:00Z",
+      "source": "Design review",
+      "original_wording": "Evaluate whether release_gate requires both four-pillar audit and human sign-off.",
+      "separate_interpretation": "Keep open hypotheses visible until human review completes.",
+      "evidence_status": "proposed",
+      "epistemic_type": "hypothesis",
+      "af_tag": "E/e",
+      "terms": ["release_gate"],
+      "parent_ids": ["src-001"]
+    }
+  ],
+  "hypotheses": [
+    {
+      "hypothesis_id": "H-1",
+      "topic_id": "cerberus-intake-001",
+      "statement": "Enforcing continuous verification at each pipeline stage prevents unsupported conclusions.",
+      "supporting_evidence": {
+        "direct": ["src-001"],
+        "indirect": ["docs/verification-accountability-loop.md"]
+      },
+      "non_supporting_evidence": [],
+      "limitations": ["Pattern rules cover explicit markers; human review remains essential."],
+      "alternatives": ["Post-generation verification only"],
+      "risks": ["Delayed detection of speculative framing"],
+      "mitigations": ["Run ContinuousVerifier at all five steps"],
+      "missing_data": ["Long-term runtime usage metrics"],
+      "evidence_status": "proposed"
+    },
+    {
+      "hypothesis_id": "H-2",
+      "topic_id": "cerberus-intake-001",
+      "statement": "Post-generation checks alone are sufficient for advisory outputs.",
+      "supporting_evidence": {
+        "direct": [],
+        "indirect": []
+      },
+      "non_supporting_evidence": ["Violates continuous verification design requirement"],
+      "limitations": ["Allows mid-pipeline errors to propagate into downstream steps"],
+      "alternatives": ["Per-step continuous verification"],
+      "risks": ["Unverified claims reaching Step 5 output"],
+      "mitigations": ["Halt pipeline on per-step verification failure"],
+      "missing_data": [],
+      "evidence_status": "disputed"
+    }
+  ],
+  "requirements": [
+    {
+      "identifier": "FR-1",
+      "original_wording": "Elicit and preserve project requirements with provenance.",
+      "source": "Administrator brief",
+      "date": "2026-12-21",
+      "organized_statement": "System must record original requirement wording separately from interpretation.",
+      "separate_interpretation": "Append-only JSON records enforce non-destructive storage.",
+      "evidence_status": "confirmed",
+      "epistemic_type": "verified_finding",
+      "rationale": "Preserves accountability and audit traceability.",
+      "related_questions": ["Which approver roles sign off at the gate?"],
+      "dependencies": [],
+      "verification_method": "Automated unit tests and schema validation",
+      "approval_status": "admin_approved"
+    }
+  ],
+  "decisions": [
+    {
+      "identifier": "DR-1",
+      "statement": "Use standard-library Python and JSON Schema Draft 2020-12 for CERBERUS.",
+      "status": "approved",
+      "linked_requirements": ["FR-1"],
+      "rationale": "Runs with zero external installation dependencies.",
+      "alternatives_considered": ["Third-party jsonschema package", "Documentation-only specs"],
+      "reasons_not_selected": "Third-party packages add install friction; docs-only lacks executable checks.",
+      "risks_identified": ["Custom validator supports a focused schema subset"],
+      "mitigations": "Unit tests verify every supported schema rule and edge case.",
+      "dependencies": ["FR-1"],
+      "owner": "Administrator",
+      "approval_date": "2026-12-21",
+      "code_generation_ready": true
+    }
+  ]
+}

@@ -42,6 +42,14 @@
     "d": {
       "label": "Past-Turn Topic Without Output",
       "description": "A topic from a previous turn that has no output, including nontechnical data."
+    },
+    "e": {
+      "label": "Consolidation & Comparison",
+      "description": "Cross-references option metrics and evaluation findings."
+    },
+    "f": {
+      "label": "Resolution & Human Authorization",
+      "description": "Bounded recommendations awaiting human sign-off."
     }
   },
   "language_guidelines": {

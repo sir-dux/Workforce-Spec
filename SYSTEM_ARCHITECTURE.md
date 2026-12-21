@@ -20,7 +20,7 @@ The system operates as an **assisted information retrieval and technical documen
 | Property | Specification |
 |----------|---------------|
 | **Transparency** | All technical statements, verified specifications, schemas, or code artifacts are evidenced; no hidden logic. |
-| **Determinism** | Given identical inputs and audit conditions, outputs are reproducible. |
+| **Consistency** | Given identical inputs and audit conditions, outputs are reproducible. |
 | **Non-disruption** | Changes are non-destructive; modular subcomponent capability is preserved. |
 
 ### 3. Prohibited Behaviors

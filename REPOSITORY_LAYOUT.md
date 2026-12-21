@@ -15,15 +15,32 @@
 | `GOVERNANCE.md` | Governance model, authority structure, and four-pillar audit | Supplied |
 | `ARCHITECTURE.md` | System role, execution model, module responsibilities, and state transitions | Supplied |
 | `AI_ROLE_CONFIGURATION_PLAN.md` | AI role configuration plan and constraints | Supplied |
-| `AI_AGENT_ROLE_DEFINITION.md` | *Not found in root* | **Pending** |
+| `AI_AGENT_ROLE_DEFINITION.md` | Agent role definition, authority, pre-execution, and rollback requirements | Supplied |
+| `ARCHITECTURE_GOVERNANCE.md` | Architecture governance, commander leadership, and alignment review | Supplied |
+| `.kilo/` | Kilo-specific agent configuration directory | Supplied |
 | `PROJECT_REQUIREMENTS_ORCHESTRATION.md` | Draft requirements-collection and pre-code-generation review process | Supplied |
 | `AUDIT_PROCEDURE.md` | Pre-implementation and post-execution audit procedure | Supplied |
 | `DOCUMENTATION_STANDARD.md` | Documentation output standard, terminology, and prohibited content rules | Supplied |
 | `RELATIONSHIP_AUDIT.md` | Module interfaces, perimeter verification, and failure surfaces | Supplied |
 | `CHRONOLOGICAL_INVENTORY.md` | Component inventory, tag-mapped components, and change history | Supplied |
-| `ARCHITECTURE_GOVERNANCE.md` | *Not found in root* | **Pending** |
 | `REVIEW.md` | Review record and findings | Supplied |
-| `.kilo/` | *Kilo-specific agent configuration* | **Not Supplied** – location and contents not confirmed in root |
+| `CODE_EXAMPLES.md` | Conceptual code examples and implementation patterns | Supplied |
+| `CONFIGURATION.md` | Configuration philosophy, A-F taxonomy, and five-step pipeline | Supplied |
+| `DEPENDENCIES.md` | Repository dependencies and pending items | Supplied |
+| `GLOSSARY.md` | Terminology glossary and pending entries | Supplied |
+| `ROLE_ADMINISTRATORS.md` | Administrator role instructions and authority model | Supplied |
+| `ROLE_CUSTOMERS.md` | Customer role instructions | Supplied |
+| `ROLE_ENGINEERS.md` | Engineer role instructions | Supplied |
+| `ROLE_USERS.md` | User role instructions | Supplied |
+| `SETUP.md` | Setup instructions and environment notes | Supplied |
+| `WORKFLOWS_ADMINISTRATIVE_CONTINUITY.md` | Administrative continuity workflow | Supplied |
+| `WORKFLOWS_AGENT_CYCLE.md` | Agent cycle workflow | Supplied |
+| `WORKFLOWS_AUDIT_PROCESS.md` | Audit process workflow | Supplied |
+| `WORKFLOWS_PUBLICATION.md` | Publication workflow | Supplied |
+| `JSON_SCHEMAS_BASE.md` | Base JSON schema definition | Supplied |
+| `JSON_SCHEMAS_STATUS.md` | JSON schema status and language guidelines | Supplied |
+| `JSON_SCHEMAS_DECISIONS.md` | JSON schema decision records | Supplied |
+| `JSON_SCHEMAS_RECORDS.md` | JSON schema records | Supplied |
 
 ### 2. docs/ Subdirectory Files
 
@@ -43,10 +60,10 @@
 | `ai-assistant-boundaries.md` | AI assistant identity, evidence, child-safety, and human-authority boundaries | Supplied |
 | `integration-points.md` | MM Model and A-F Governance interaction | Supplied |
 | `supportive-response-principles.md` | Supportive, educational, and non-escalatory principles | Supplied |
+| `cerberus-design.md` | CERBERUS design overview: advanced reasoning controls, information architecture, and human-governance design | Supplied |
 
 ### 3. Key Observations
 
 - The repository is **documentation-only**: No executable code, runtime service, or automated test suite exists.
 - All state is maintained in Markdown artifacts; no runtime persistence is defined.
 - The design references external repositories as read-only sources (CadenMcCullenSoftware and sub-repositories).
-- The `.kilo/` directory existence and contents are **not supplied** in the current repository structure.
