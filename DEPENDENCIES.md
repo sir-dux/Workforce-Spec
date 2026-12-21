@@ -31,7 +31,7 @@ The specification references the following external repositories as read-only so
 
 ### 3. Pending Dependencies
 
-- **.kilo/agent/kilocode.md**: Kilo-specific role and process requirements. **Not Supplied** – location and contents unconfirmed.
+- **.kilo/agent/kilocode.md**: Kilo-specific role and process requirements. **Supplied** – confirmed in root repository.
 - External repository integration details: Specific integration points, version compatibility, and connection protocols are **Pending** – not documented in the current repository.
 - Machine-readable A-F taxonomy implementation: **Not Supplied** – no machine-readable schema implements the A-F taxonomy (noted in SPEC_REPORT.md s.363)
 - Runtime implementation dependencies: **Not Supplied** – this is a documentation specification only

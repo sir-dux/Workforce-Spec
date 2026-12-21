@@ -50,5 +50,5 @@
 
 ### 5. Pending Glossary Entries
 
-- **.kilo-specific terminology**: Role and process requirements for the `.kilo` agent configuration. **Not Supplied** – contents unconfirmed.
+- **.kilo-specific terminology**: Role and process requirements for the `.kilo` agent configuration. **Supplied** – documented in `.kilo/agent/kilocode.md` and `AGENTS.md`.
 - **Implementation-specific terms**: Any terms related to runtime execution, build processes, or code generation. **Not Supplied** – this is a documentation specification only.

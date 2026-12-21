@@ -7,58 +7,49 @@
 
 ### 1. Prerequisites
 
-Since this is a **documentation-only repository**, no runtime setup, build commands, or execution environments are required. The "setup" involves cloning or downloading the repository and reviewing the documentation.
+The CERBERUS Python package (`cerberus/`), schema validator, CLI, and automated test suite use the **Python 3.11+ standard library only** (zero third-party `pip` packages are required).
 
-**Standard prerequisites for Markdown documentation:**
+**Prerequisites:**
 
-- Git (for version control and change history) – optional, for cloning
-- Text editor or IDE (for reading Markdown files) – e.g., VS Code, Sublime Text, Vim
-- Web browser (for viewing GitHub-hosted content) – optional
-- Internet access (for referencing external repositories) – optional
+- Python 3.11 or newer (verified on Python 3.15.3)
+- Git (for version control and change history) – optional
+- Text editor or IDE (for reading Markdown, JSON schemas, and Python source files)
 
 ### 2. Installation/Cloning
 
-```bash
-# Clone the repository
-
+```powershell
+# Clone the repository and enter the workspace
 git clone https://github.com/your-organization/Workforce-Spec.git
-
-# Navigate into the repository
-
 cd Workforce-Spec
 
-# Review the documentation
-
-ls -la
-ls -la docs/
+# Verify Python is available
+python --version
 ```
 
 ### 3. Verification
 
-After cloning, verify the repository structure:
+Run the automated test suite and sample CLI commands from the repository root:
 
-```bash
-# Check key files exist
+```powershell
+# Run all unit and integration tests
+python -m unittest discover -s tests -p "test_*.py" -v
 
-ls AGENTS.md README.md SPEC_REPORT.md GOVERNANCE.md ARCHITECTURE.md
+# Validate the sample session against the pipeline JSON Schema
+python -m cerberus validate-record --schema schemas/af-pipeline-record.schema.json --input .agents/skills/cerberus/examples/sample-session.json
 
-# Check docs directory
-
-ls docs/
+# Run the five-step SELECT -> APPLY -> CONFIGURE -> STRUCTURE -> GENERATE pipeline
+python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json
 ```
 
-### 4. Development Environment
+### 4. Workspace Skill Tool
 
-⚠️ **NOT SUPPLIED**: This repository contains no executable implementation, test suite, or runtime service. There is no development environment to configure.
+An Antigravity workspace skill is provided in `.agents/skills/cerberus/`:
 
-**If an implementation is desired**, the administrator must define:
-
-- Technology stack
-- Build architecture
-- Execution environment
-- Test targets and acceptance harnesses
+```powershell
+python .agents/skills/cerberus/scripts/cerberus_tool.py verify --step structure --input .agents/skills/cerberus/examples/sample-session.json
+```
 
 ### 5. Local Development Status
 
-- **Status**: Not supplied – this is a documentation specification, not an implemented project.
-- **Next steps**: If an implementation is desired, the administrator must define the technology stack, build architecture, and execution environment per `PROJECT_REQUIREMENTS_ORCHESTRATION.md` administrator acceptance criteria.
+- **Status**: Supplied — standard-library Python package (`cerberus/`), Draft 2020-12 JSON Schemas (`schemas/`), `unittest` suite (`tests/`), and workspace skill (`.agents/skills/cerberus/`) are runnable locally.
+- **Next steps**: Evaluate analytical outputs with `python -m cerberus check-gate` and record explicit human authorization before promoting any release package.

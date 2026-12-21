@@ -5,7 +5,20 @@
 **Version:** 1.0  
 **Status:** Draft – Under Construction  
 
+### 1. Machine-Readable JSON Schema Files (`schemas/`)
+
+Executable Draft 2020-12 JSON Schema files live in `schemas/` and can be validated offline with `python -m cerberus validate-record`:
+
+- `schemas/provenance-entry.schema.json` — chronological source/interpretation separation and evidence status (`confirmed`, `proposed`, `assumed`, `disputed`, `unresolved`)
+- `schemas/hypothesis-record.schema.json` — competing hypotheses with supporting/non-supporting evidence, limitations, alternatives, risks, and mitigations
+- `schemas/requirement-record.schema.json` — requirement traceability, evidence status, epistemic type, and approval status
+- `schemas/decision-record.schema.json` — decision rationale, alternatives, risks, mitigations, and code-generation readiness
+- `schemas/af-pipeline-record.schema.json` — five-step `SELECT -> APPLY -> CONFIGURE -> STRUCTURE -> GENERATE` input contract using the full `A/a`–`F/f` taxonomy
+- `schemas/release-gate.schema.json` — separation between `analytical_advisory` outputs and human-authorized `approved_release` packages
+
 ### 2. Information Structuring Framework Schema
+
+> **Reconciliation Note:** The embedded framework below uses lowercase `a`–`f` keys for turn-level structuring (`a`–`d` for past-turn structuring plus `e`–`f` aligned with the Axiom Hive `A/a`–`F/f` taxonomy in [CONFIGURATION.md](CONFIGURATION.md) and [docs/information-governance.md](docs/information-governance.md)).
 
 ```json
 {

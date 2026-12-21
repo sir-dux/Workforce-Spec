@@ -18,13 +18,17 @@
 | `AI_AGENT_ROLE_DEFINITION.md` | Agent role definition, authority, pre-execution, and rollback requirements | Supplied |
 | `ARCHITECTURE_GOVERNANCE.md` | Architecture governance, commander leadership, and alignment review | Supplied |
 | `.kilo/` | Kilo-specific agent configuration directory | Supplied |
+| `.agents/skills/cerberus/` | Antigravity workspace skill (`SKILL.md`, helper script, checklist reference, sample session) | Supplied |
+| `cerberus/` | Python 3.11+ standard-library CERBERUS package (models, provenance, hypotheses, verifier, pipeline, gate, schema validator, CLI) | Supplied |
+| `schemas/` | Draft 2020-12 JSON Schemas for provenance, hypotheses, requirements, decisions, pipeline inputs, and release gates | Supplied |
+| `tests/` | Automated `unittest` suite verifying CERBERUS modules, JSON Schemas, and CLI | Supplied |
 | `PROJECT_REQUIREMENTS_ORCHESTRATION.md` | Draft requirements-collection and pre-code-generation review process | Supplied |
 | `AUDIT_PROCEDURE.md` | Pre-implementation and post-execution audit procedure | Supplied |
 | `DOCUMENTATION_STANDARD.md` | Documentation output standard, terminology, and prohibited content rules | Supplied |
 | `RELATIONSHIP_AUDIT.md` | Module interfaces, perimeter verification, and failure surfaces | Supplied |
 | `CHRONOLOGICAL_INVENTORY.md` | Component inventory, tag-mapped components, and change history | Supplied |
 | `REVIEW.md` | Review record and findings | Supplied |
-| `CODE_EXAMPLES.md` | Conceptual code examples and implementation patterns | Supplied |
+| `CODE_EXAMPLES.md` | Conceptual and runnable Python/CLI code examples | Supplied |
 | `CONFIGURATION.md` | Configuration philosophy, A-F taxonomy, and five-step pipeline | Supplied |
 | `DEPENDENCIES.md` | Repository dependencies and pending items | Supplied |
 | `GLOSSARY.md` | Terminology glossary and pending entries | Supplied |
@@ -32,13 +36,13 @@
 | `ROLE_CUSTOMERS.md` | Customer role instructions | Supplied |
 | `ROLE_ENGINEERS.md` | Engineer role instructions | Supplied |
 | `ROLE_USERS.md` | User role instructions | Supplied |
-| `SETUP.md` | Setup instructions and environment notes | Supplied |
+| `SETUP.md` | Setup instructions, test commands, and environment notes | Supplied |
 | `WORKFLOWS_ADMINISTRATIVE_CONTINUITY.md` | Administrative continuity workflow | Supplied |
 | `WORKFLOWS_AGENT_CYCLE.md` | Agent cycle workflow | Supplied |
 | `WORKFLOWS_AUDIT_PROCESS.md` | Audit process workflow | Supplied |
 | `WORKFLOWS_PUBLICATION.md` | Publication workflow | Supplied |
 | `JSON_SCHEMAS_BASE.md` | Base JSON schema definition | Supplied |
-| `JSON_SCHEMAS_STATUS.md` | JSON schema status and language guidelines | Supplied |
+| `JSON_SCHEMAS_STATUS.md` | JSON schema status, schema index, and language guidelines | Supplied |
 | `JSON_SCHEMAS_DECISIONS.md` | JSON schema decision records | Supplied |
 | `JSON_SCHEMAS_RECORDS.md` | JSON schema records | Supplied |
 
@@ -46,6 +50,7 @@
 
 | File | Description | Status |
 |------|-------------|--------|
+| `README.md` | Axiom Hive governance documentation index and A-F summary | Supplied |
 | `agent-cycle.md` | Planner/Worker/Reviewer task cycle and governance integration | Supplied |
 | `five-step-implementation-sequence.md` | Five-step governance pipeline: Select, Apply, Configure, Structure, Generate | Supplied |
 | `verification-accountability-loop.md` | Iterative verification loop across all five steps | Supplied |
@@ -64,6 +69,6 @@
 
 ### 3. Key Observations
 
-- The repository is **documentation-only**: No executable code, runtime service, or automated test suite exists.
-- All state is maintained in Markdown artifacts; no runtime persistence is defined.
-- The design references external repositories as read-only sources (CadenMcCullenSoftware and sub-repositories).
+- The repository pairs Axiom Hive governance documentation with an executable Python 3.11+ standard-library implementation under `cerberus/`, Draft 2020-12 JSON Schemas in `schemas/`, unit tests in `tests/`, and an Antigravity workspace skill in `.agents/skills/cerberus/`.
+- Provenance, verification, pipeline, and release-gate checks run locally without third-party packages.
+- The design references external repositories as read-only sources (`CadenMcCullenSoftware` and sub-repositories).

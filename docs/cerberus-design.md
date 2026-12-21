@@ -6,7 +6,7 @@
 
 This document describes the design of CERBERUS, a structured, evidence-first reasoning system. It explains how the system preserves uncertainty, traceability, and human control instead of producing confident answers without support.
 
-This is a design description. It records intended behavior and controls; it does not claim that any specific implementation, test result, or deployment has been verified. Where a detail has not been supplied, it is marked as pending, unresolved, or not supplied.
+This specification is accompanied by standard-library Python modules in `cerberus/`, Draft 2020-12 JSON Schemas in `schemas/`, an Antigravity workspace skill in `.agents/skills/cerberus/`, and unit tests in `tests/`. Verification of individual deployments and acceptance of any release package remain subject to recorded checks and human approval. Where a project detail has not been supplied, it is marked as pending, unresolved, or not supplied.
 
 Human design and approval authority remains with the designated human approver. The assistant provides advisory support only and has no independent decision-making authority.
 
@@ -24,7 +24,7 @@ Provenance and memory: the system keeps original statements separate from later 
 
 Structured workflow: the SELECT → APPLY → CONFIGURE → STRUCTURE → GENERATE sequence controls how inputs are defined, categorized, organized, verified, and turned into output.
 
-Operational records: requirement and decision records preserve original wording, rationale, alternatives considered, risks, approval status, and code-generation readiness. A JSON schema makes those controls machine-readable and auditable.
+Operational records: requirement and decision records preserve original wording, rationale, alternatives considered, risks, approval status, and code-generation readiness. Machine-readable JSON Schemas under `schemas/` make those controls verifiable and auditable.
 
 ## Safety and Human-Governance Design
 
@@ -38,11 +38,13 @@ Non-destructive constraints: the design aims to avoid coercive automation, unsup
 
 CERBERUS combines research support, versioned knowledge management, hypothesis tracking, safety checks, role-based documentation, and approval controls into one governed process. The document's central innovation is not autonomous decision-making; it is making complex reasoning traceable, reviewable, and safer for human decision-makers.
 
-## Related Documents
+## Implementation & Related Documents
 
+- [CERBERUS Python Package](../cerberus/__init__.py) — models, provenance ledger, hypothesis registry, continuous verifier, 5-step pipeline, and release gate
+- [CERBERUS Workspace Skill](../.agents/skills/cerberus/SKILL.md) — Antigravity skill instructions, helper script, checklist, and sample JSON session
 - [System Architecture](../SYSTEM_ARCHITECTURE.md) — overall system layout and operating model
 - [Information Governance](information-governance.md) — A-F tagging and dynamic structuring
 - [Hypothesis Management](hypothesis-management.md) — alternative paths and evidence differentiation
 - [Five-Step Implementation Sequence](five-step-implementation-sequence.md) — the SELECT to GENERATE pipeline
-- [JSON Schemas Status](../JSON_SCHEMAS_STATUS.md) — machine-readable schema status
+- [JSON Schemas Status](../JSON_SCHEMAS_STATUS.md) — machine-readable schema status and `schemas/*.schema.json` index
 - [AI Assistant Boundaries](ai-assistant-boundaries.md) — assistant identity and human-authority boundaries

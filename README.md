@@ -1,10 +1,10 @@
-﻿# Workforce Spec
+# Workforce Spec
 
 **Version:** 1.0
 **Status:** Draft
-**Scope:** Axiom Hive governance and supportive agent workflow documentation
+**Scope:** Axiom Hive governance, supportive agent workflow documentation, and CERBERUS reasoning implementation
 
-Workforce Spec defines a documentation-only design for a supportive, evidence-grounded agent workflow. It combines a planner/worker/reviewer task cycle with a five-step Axiom Hive governance pipeline.
+Workforce Spec defines a supportive, evidence-grounded agent workflow combining a planner/worker/reviewer task cycle with the five-step Axiom Hive governance pipeline and the CERBERUS Python engine (`cerberus/`), JSON Schemas (`schemas/`), and workspace skill (`.agents/skills/cerberus/`).
 
 The design is intended to:
 
@@ -18,6 +18,7 @@ The design is intended to:
 ## Start Here
 
 - [Complete specification report](SPEC_REPORT.md) — consolidated system design, architecture, controls, audit process, and current status.
+- [CERBERUS design overview](docs/cerberus-design.md) — evidence-first reasoning controls, `cerberus/` Python library, `schemas/` JSON Schemas, and `.agents/skills/cerberus/` skill.
 - [Agent task cycle](docs/agent-cycle.md) — planner, worker, and reviewer workflow.
 - [Five-step implementation sequence](docs/five-step-implementation-sequence.md) — Select, Apply, Configure, Structure, Generate.
 - [Axiom Hive governance documentation index](docs/README.md) — detailed governance documents.
@@ -35,8 +36,8 @@ The design is intended to:
 | Information taxonomy | A/a through F/f, with exactly one primary tag per piece of information. |
 | Evidence rule | Claims require verified input; assumptions and gaps remain explicit. |
 | Authorization rule | Human sign-off is required for consequential release packages. |
-| Data boundary | Documentation artifacts only; no runtime state is defined. |
-| Repository status | Documentation specification; no executable implementation or test suite. |
+| Data boundary | Documentation artifacts and local JSON records; no external service or credential store is defined. |
+| Repository status | Governance specification with Python 3.11+ CERBERUS package, Draft 2020-12 JSON Schemas, workspace skill, and `unittest` suite. |
 
 ## Core Documents
 
@@ -66,9 +67,10 @@ The detailed governance set is indexed in [docs/README.md](docs/README.md). Key 
 - [Integration points](docs/integration-points.md)
 - [Supportive response principles](docs/supportive-response-principles.md)
 - [AI assistant boundaries](docs/ai-assistant-boundaries.md)
+- [CERBERUS design overview](docs/cerberus-design.md)
 
 ## Current Status
 
-This repository is a draft specification. It contains no application code, runtime service, executable test suite, or machine-readable implementation of the governance pipeline.
+This repository includes the Axiom Hive governance specification alongside the Python 3.11+ standard-library **CERBERUS** package (`cerberus/`), Draft 2020-12 JSON Schemas (`schemas/`), Antigravity workspace skill (`.agents/skills/cerberus/`), and automated `unittest` suite (`tests/`).
 
-The complete report identifies unresolved authority-model tensions and future acceptance criteria. Review [SPEC_REPORT.md](SPEC_REPORT.md) before using the design as an implementation baseline.
+The complete report identifies authority-model alignment questions and acceptance criteria. Review [SPEC_REPORT.md](SPEC_REPORT.md) and [docs/cerberus-design.md](docs/cerberus-design.md) before using the design or engine for consequential release decisions.

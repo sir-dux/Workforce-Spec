@@ -7,11 +7,11 @@
 
 ### 1. Available Code Examples
 
-⚠️ **NOT SUPPLIED**: This repository contains **no application code, runtime service, executable test suite, or machine-readable implementation**. All artifacts are documentation (Markdown files). However, conceptual examples are documented below.
+This repository provides both conceptual design patterns (Sections 2.1–2.5) and a runnable Python 3.11+ standard-library implementation under `cerberus/` alongside Draft 2020-12 JSON Schemas in `schemas/` (Section 2.6).
 
-### 2. Conceptual Code Example Patterns
+### 2. Conceptual and Executable Patterns
 
-The following patterns are documented in the repository and can serve as conceptual references:
+The following patterns illustrate and implement the CERBERUS governance workflow:
 
 #### 2.1 A-F Tagging Schema (JSON)
 
@@ -86,19 +86,41 @@ Input: "Elicit project requirements for build"
     ↓ Step 5 (Generate): Produce output from verified input; F/f gate requires human sign-off
 ```
 
+#### 2.6 Executable Python & CLI Examples (`cerberus`)
+
+```python
+from cerberus import ContinuousVerifier, FiveStepPipeline, ReleaseGate
+
+verifier = ContinuousVerifier()
+report = verifier.verify_text(
+    step="select",
+    text="Based on the available evidence, this requirement remains proposed.",
+    source="Administrator brief",
+)
+assert report.passed
+```
+
+```powershell
+# Run the five-step pipeline on the sample session
+python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json
+
+# Validate a JSON record against the Draft 2020-12 schema
+python -m cerberus validate-record --schema schemas/af-pipeline-record.schema.json --input .agents/skills/cerberus/examples/sample-session.json
+
+# Run continuous verification via the workspace skill helper
+python .agents/skills/cerberus/scripts/cerberus_tool.py verify --step structure --input .agents/skills/cerberus/examples/sample-session.json
+```
+
 ### 3. Code Example Status
 
-- **Status**: All code examples are **conceptual/descriptive only** – they illustrate patterns from the documentation, not executable implementations.
-- **Purpose**: To demonstrate A-F tagging, audit procedures, role responsibilities, and governance pipeline steps as documented in the repository.
+- **Status**: Sections 2.1–2.5 are conceptual patterns; Section 2.6 and the `cerberus/` package are executable Python 3.11+ implementations verified by `tests/`.
+- **Purpose**: To demonstrate and enforce A-F tagging, continuous verification, competing-hypothesis comparison, provenance tracking, and human authorization gates.
 - **Adaptation**: Any code adapted from these patterns must comply with the four-pillar audit (Safety, Privacy, Fairness, Accuracy) and human authorization gate requirements.
 
-### 6. If Implementing Code Examples
+### 6. Running the Implementation
 
-⚠️ **NOT SUPPLIED**: No guidance for implementing code examples is available because this repository has no code execution system.
+Run the test suite and CLI checks from the repository root:
 
-**For administrator-defined implementation**, the following would apply:
-
-- Code must pass four-pillar audit before release
-- F/f gate requires explicit human sign-off
-- Role labels cannot grant permissions or credentials
-- All outputs must be traceable to verified input data
+- `python -m unittest discover -s tests -p "test_*.py" -v`
+- `python -m cerberus check-gate --input <gate_payload.json>`
+- F/f gate enforcement ensures analytical outputs remain advisory until human sign-off is recorded.

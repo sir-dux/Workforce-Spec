@@ -57,4 +57,4 @@ Each piece of information receives exactly one primary tag:
 - **Five-Step Pipeline**: Supplied – documented in `docs/five-step-implementation-sequence.md`
 - **Role Definitions**: Supplied – documented in `AGENTS.md` and `docs/agent-cycle.md`
 - **Human Authorization Gate**: Supplied – described in `GOVERNANCE.md` and `AUDIT_PROCEDURE.md`
-- **.kilo Configuration**: **Pending** – Kilo-specific role and process requirements not confirmed in root
+- **.kilo Configuration**: **Supplied** – Kilo-specific role and process requirements confirmed in `.kilo/agent/kilocode.md`

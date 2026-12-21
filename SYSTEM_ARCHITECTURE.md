@@ -79,3 +79,14 @@ The system operates as an **assisted information retrieval and technical documen
 | Delta-Swarm | Provides distributed swarm behavior, coordinated agent systems, pre-action approval gate, evidence record, governance docs. Python, MIT license. |
 | TM-HUNTER | Provides RAT analysis, incident containment, and removal documentation. Accessible (verified 2026-12-14); contents not integrated. |
 | ethical-ai-research-framework | Provides an auditable, evidence-grounded AI-assisted research framework with examples and reusable templates. Accessible (verified 2026-12-14); contents not integrated. |
+
+### 9. CERBERUS Executable Modules and Schemas
+
+The CERBERUS reasoning, governance, and verification controls are implemented using standard-library Python 3.11+ modules under `cerberus/`, validated against Draft 2020-12 JSON Schemas in `schemas/`, exposed to AI agents through `.agents/skills/cerberus/SKILL.md`, and verified by `tests/`:
+
+- `cerberus/models.py` & `cerberus/provenance.py`: Five evidence statuses (`confirmed`, `proposed`, `assumed`, `disputed`, `unresolved`), five epistemic types (`source_material`, `verified_finding`, `interpretation`, `hypothesis`, `recommendation`), and append-only chronological provenance.
+- `cerberus/hypotheses.py`: Competing hypothesis comparisons preserving supporting/non-supporting evidence, limitations, alternatives, risks, and mitigations.
+- `cerberus/verification.py`: Continuous six-check verification (`authority`, `evidence`, `impact`, `emotional_neutrality`, `supportiveness`, `non_escalation`) at every step of the pipeline.
+- `cerberus/pipeline.py`: Five-step `SELECT -> APPLY -> CONFIGURE -> STRUCTURE -> GENERATE` engine producing advisory `analytical_advisory` outputs.
+- `cerberus/records.py` & `cerberus/gate.py`: Operational requirement/decision validation and human authorization gate separating analytical outputs from approved releases and code-generation readiness.
+- `cerberus/schema_validator.py` & `cerberus/cli.py`: Zero-dependency JSON Schema validator and CLI (`python -m cerberus`).

@@ -34,6 +34,28 @@
 | KILO-001 | .kilo/agents/data.md | data-analysis, notebook, jupyter-agent | 1.0 | Draft | — | 2026-12-17 creation |
 | RPO-001 | PROJECT_REQUIREMENTS_ORCHESTRATION.md | project-requirements, administrator-review, pre-code-generation, traceability | 0.1 | Draft | — | 2026-12-17 creation |
 | AIR-001 | AI_AGENT_ROLE_DEFINITION.md | ai-role, administrator-authority, task-handoffs, verification, rollback | 1.0 | Draft | — | 2026-12-17 creation |
+| CXL-001 | CODE_EXAMPLES.md | code-examples, implementation-patterns, conceptual-examples | 1.0 | Draft | — | 2026-12-15 creation |
+| CFG-001 | CONFIGURATION.md | configuration-philosophy, a-f-taxonomy, five-step-pipeline | 1.0 | Draft | — | 2026-12-15 creation |
+| DEP-001 | DEPENDENCIES.md | repository-dependencies, pending-items | 1.0 | Draft | — | 2026-12-15 creation |
+| GLR-001 | GLOSSARY.md | terminology-glossary, pending-entries | 1.0 | Draft | — | 2026-12-15 creation |
+| RAD-001 | ROLE_ADMINISTRATORS.md | administrator-role-instructions, authority-model | 1.0 | Draft | — | 2026-12-15 creation |
+| RCD-002 | ROLE_CUSTOMERS.md | customer-role-instructions | 1.0 | Draft | — | 2026-12-15 creation |
+| REN-001 | ROLE_ENGINEERS.md | engineer-role-instructions | 1.0 | Draft | — | 2026-12-15 creation |
+| RUS-001 | ROLE_USERS.md | user-role-instructions | 1.0 | Draft | — | 2026-12-15 creation |
+| STU-001 | SETUP.md | setup-instructions, environment-notes | 1.0 | Draft | — | 2026-12-15 creation |
+| WAC-001 | WORKFLOWS_ADMINISTRATIVE_CONTINUITY.md | administrative-continuity-workflow | 1.0 | Draft | — | 2026-12-15 creation |
+| WAY-001 | WORKFLOWS_AGENT_CYCLE.md | agent-cycle-workflow | 1.0 | Draft | — | 2026-12-15 creation |
+| WAP-001 | WORKFLOWS_AUDIT_PROCESS.md | audit-process-workflow | 1.0 | Draft | — | 2026-12-15 creation |
+| WPB-001 | WORKFLOWS_PUBLICATION.md | publication-workflow | 1.0 | Draft | — | 2026-12-15 creation |
+| JSB-001 | JSON_SCHEMAS_BASE.md | base-json-schema-definition | 1.0 | Draft | — | 2026-12-15 creation |
+| JST-001 | JSON_SCHEMAS_STATUS.md | json-schema-status, language-guidelines | 1.0 | Draft | — | 2026-12-15 creation |
+| JSD-001 | JSON_SCHEMAS_DECISIONS.md | json-schema-decision-records | 1.0 | Draft | — | 2026-12-15 creation |
+| JSR-001 | JSON_SCHEMAS_RECORDS.md | json-schema-records | 1.0 | Draft | — | 2026-12-15 creation |
+| CED-001 | docs/cerberus-design.md | cerberus-design, reasoning-controls, information-architecture, human-governance | 1.0 | Draft | — | 2026-12-21 creation |
+| CERB-001 | cerberus/ | cerberus-runtime, provenance, continuous-verification, release-gate | 1.0 | Draft | — | 2026-12-21 creation |
+| SCH-001 | schemas/ | json-schema-2020-12, operational-records, release-gate | 1.0 | Draft | — | 2026-12-21 creation |
+| SKL-001 | .agents/skills/cerberus/ | antigravity-skill, cerberus-tool, workflow-checklist | 1.0 | Draft | — | 2026-12-21 creation |
+| TST-001 | tests/ | automated-tests, unittest-suite | 1.0 | Draft | — | 2026-12-21 creation |
 
 ## 2. Functional Tag Map
 
@@ -114,18 +136,24 @@
 | task-handoffs | Planner, Worker, and Reviewer responsibility separation | AIR-001 |
 | verification | Pre- and post-execution verification requirements | AIR-001 |
 | rollback | Automated rollback, logging, and escalation requirements | AIR-001 |
+| cerberus-runtime | Python 3.11+ CERBERUS engine, provenance ledger, and CLI | CERB-001 |
+| continuous-verification | Per-step six-check verification across the five-step pipeline | CERB-001 |
+| release-gate | Separation between analytical advisory output and human-approved release | CERB-001, SCH-001 |
+| json-schema-2020-12 | Machine-readable Draft 2020-12 schemas | SCH-001 |
+| antigravity-skill | Workspace skill definition and tool helper | SKL-001 |
+| automated-tests | Standard-library unittest suite covering CERBERUS modules and CLI | TST-001 |
 
 ## 3. Change History Mapping
 
 | Date | Component | Change | Authorized By | Audit Result |
 | ------ | ----------- | -------- | --------------- | -------------- |
 | 2026-12-11 | All (GOV-001, ARC-001, AUD-001, DOC-001, REL-001, CHR-001, ARCG-001, RCD-001, ACY-001, RPL-001, SFB-001, SPC-001) | Initial creation of foundational architecture and governance specifications | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-13 | DOC-002, DOC-003, DOC-004, DOC-005, DOC-006, DOC-007, DOC-008, DOC-009, DOC-010, DOC-011 | Creation of Axiom Hive Governance documentation set (Five-Step Implementation Sequence, Sections 6–13) | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-14 | REV-001 | Creation of review record | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-16 | DOC-012 | Creation of AI Assistant Boundaries document | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
-| 2026-12-17 | RPO-001 | Creation of the AI-assisted project requirements orchestration draft | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
+| 2026-12-21 | CED-001, CERB-001, SCH-001, SKL-001, TST-001 | Added CERBERUS design overview, Python 3.11+ package, Draft 2020-12 JSON schemas, workspace skill, unit tests, and updated repository docs | Administrator (approved implementation plan) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 
