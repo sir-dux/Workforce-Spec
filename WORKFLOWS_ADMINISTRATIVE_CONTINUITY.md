@@ -13,7 +13,7 @@
 3. Maintain the chronological inventory with attributable, dated records
 4. Keep the review record current and aligned with all files
 5. Define code-generation gate or record as unresolved
-6. Ensure A-F tags are deterministic and audit-trailed
+6. Ensure A-F tags are consistent and audit-trailed
 7. Record four-pillar audit results
 8. Re-verify repository links and external facts periodically
 
@@ -26,6 +26,6 @@
 - [ ] Administrator has reviewed the records
 - [ ] Approval authority established or recorded as unresolved
 - [ ] Code-generation gate defined or recorded as unresolved
-- [ ] A-F tags deterministic and audit-trailed
+- [ ] A-F tags consistent and audit-trailed
 - [ ] Four-pillar audit results recorded
 - [ ] Repository links and external facts re-verified

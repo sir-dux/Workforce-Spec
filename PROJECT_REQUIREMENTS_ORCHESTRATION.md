@@ -1,4 +1,4 @@
-﻿# AI-Assisted Project Requirements Orchestration
+# AI-Assisted Project Requirements Orchestration
 
 **Version:** 0.1
 **Status:** Draft
@@ -453,7 +453,7 @@ Administrator review is complete only when:
     "avoid_terms": [
       "ingest",
       "probabilistic",
-      "deterministic",
+      "consistent",
       "descriptive characteristics"
     ],
     "avoid_patterns": [

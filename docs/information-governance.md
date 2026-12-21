@@ -1,4 +1,4 @@
-﻿# Information Governance Specifications (Cross-Cutting)
+# Information Governance Specifications (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -15,7 +15,7 @@
 - Preserve source wording, chronology, and historical context when reorganizing content
 - Apply terminology corrections through the Review for Scope mechanism; record original terms and their mapped terms
 
-### Information Categorization â€” A-F Discussion Map
+### Information Categorization — A-F Discussion Map
 
 | Tag | Category | Scope |
 | --- | --- | --- |
@@ -26,7 +26,7 @@
 | E/e | Consolidation & Comparison | Option metrics and evaluation findings |
 | F/f | Resolution & Human Authorization | Bounded recommendations awaiting human sign-off |
 
-Each piece of information receives exactly one primary tag. Tags are applied deterministically based on content analysis. Historical tracking and audit trails are preserved non-destructively.
+Each piece of information receives exactly one primary tag. Tags are applied consistentally based on content analysis. Historical tracking and audit trails are preserved non-destructively.
 
 ### Terminology Corrections & Mapping
 
@@ -39,7 +39,7 @@ The following mappings standardize vocabulary within the documented workflow. Pr
 | Material | Historical Information | Evidentiary baseline | D/d |
 | Evidence Traceability | AF AI Assistance | Supportive review gate | E/e and F/f |
 
-â€œAF AI Assistanceâ€ is retained as supplied; its expansion is not defined here. Its E/e and F/f alignment describes the consolidation and human-review stages, not simultaneous assignment of multiple primary tags. At any one stage, each information item retains exactly one primary tag.
+“AF AI Assistance” is retained as supplied; its expansion is not defined here. Its E/e and F/f alignment describes the consolidation and human-review stages, not simultaneous assignment of multiple primary tags. At any one stage, each information item retains exactly one primary tag.
 
 ### Five-Step Sequence
 

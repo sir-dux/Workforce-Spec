@@ -1,4 +1,4 @@
-﻿# Five-Step Implementation Sequence
+# Five-Step Implementation Sequence
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -41,7 +41,7 @@ The system identifies and selects terms based on explicit definitions, updating 
 
 **Step-Specific Verification:** Verify terms have explicit definitions; no emotional reasoning in selection.
 
-**Integration:** AI identifies terms â†’ A-F system tags as a/A initial topic or flags for clarification.
+**Integration:** AI identifies terms → A-F system tags as a/A initial topic or flags for clarification.
 
 ---
 
@@ -73,13 +73,13 @@ Operational parameters are enforced strictly. Vocabulary corrections are applied
 
 **Step-Specific Verification:** Verify parameter enforcement is supportive, not authoritative.
 
-**Integration:** A-F vocabulary corrections applied â†’ MM Model ensures supportive tone.
+**Integration:** A-F vocabulary corrections applied → MM Model ensures supportive tone.
 
 ---
 
 ## Step 3: Configure
 
-Information is systematically categorized using unique tags and processed through a deterministic, step-by-step pipeline.
+Information is systematically categorized using unique tags and processed through a consistent, step-by-step pipeline.
 
 ### Information Categorization
 
@@ -95,7 +95,7 @@ Information categorized using the six-tier A-F discussion map:
 | F/f | Resolution & Human Authorization |
 
 - Each piece of information receives exactly one primary tag
-- Tags are applied deterministically based on content analysis
+- Tags are applied consistentally based on content analysis
 - Historical tracking and audit trails preserved non-destructively
 
 ### Related Principles
@@ -107,12 +107,12 @@ Information categorized using the six-tier A-F discussion map:
 ### Configuration Safeguards
 
 - [ ] All information receives exactly one primary A-F tag
-- [ ] Tags applied deterministically, not subjectively
+- [ ] Tags applied consistentally, not subjectively
 - [ ] Audit trails preserved for all categorization decisions
 - [ ] No categories created that circumvent human authorization gate (F/f)
 - [ ] E/e (Consolidation) and F/f (Resolution) tags require human verification
 
-**Step-Specific Verification:** Verify A-F tagging is deterministic and audit-trailed.
+**Step-Specific Verification:** Verify A-F tagging is consistent and audit-trailed.
 
 ---
 
@@ -124,12 +124,12 @@ Content is organized into registered A-F listing categories while preserving non
 
 | Tag | Scope |
 | --- | --- |
-| A/a | Primary scope â€” defines core requirements and operational boundaries |
-| B/b | Related dependencies â€” map contextual boundaries and technical constraints |
-| C/c | Continuation content â€” captures sequential iterations and detailed body text |
-| D/d | Referenced baselines â€” maintain historical information and evidence |
-| E/e | Consolidation & comparison â€” cross-references option metrics and evaluation findings |
-| F/f | Resolution & human authorization â€” formulates bounded recommendations awaiting human sign-off |
+| A/a | Primary scope — defines core requirements and operational boundaries |
+| B/b | Related dependencies — map contextual boundaries and technical constraints |
+| C/c | Continuation content — captures sequential iterations and detailed body text |
+| D/d | Referenced baselines — maintain historical information and evidence |
+| E/e | Consolidation & comparison — cross-references option metrics and evaluation findings |
+| F/f | Resolution & human authorization — formulates bounded recommendations awaiting human sign-off |
 
 For information that progresses through multiple steps, retain its history and record the applicable tag at each step. Do not reorder source statements or treat the E/e and F/f stages as multiple simultaneous primary tags.
 
@@ -182,7 +182,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 **Step-Specific Verification:** Verify outputs traceable to verified input data only.
 
-**Integration:** Final outputs from verified input â†’ A-F F/f gate for human authorization.
+**Integration:** Final outputs from verified input → A-F F/f gate for human authorization.
 
 ---
 
@@ -190,6 +190,6 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 - [ ] Step 1 (Select) verified operational across all content types
 - [ ] Step 2 (Apply) verified parameter enforcement consistent
-- [ ] Step 3 (Configure) verified A-F categorization deterministic
+- [ ] Step 3 (Configure) verified A-F categorization consistent
 - [ ] Step 4 (Structure) verified historical tracking preserved
 - [ ] Step 5 (Generate) verified outputs from verified input only

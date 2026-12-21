@@ -28,7 +28,7 @@ Each piece of information receives exactly one primary tag:
 
 - A/a defines the primary scope.
 - F/f content always requires human authorization.
-- Categories are deterministic rather than subjective.
+- Categories are consistent rather than subjective.
 - A category is not expanded without documented justification and human review.
 - Historical records retain explicit lineage and are not overwritten.
 
@@ -38,7 +38,7 @@ Each piece of information receives exactly one primary tag:
 | ------ | --------- | ------------------- |
 | **1. Select** | Identify terms and source material | Use explicit definitions; flag ambiguous or undefined terms. |
 | **2. Apply** | Enforce operational parameters | Apply selected parameters consistently; preserve workflow continuity. |
-| **3. Configure** | Categorize information | Assign exactly one primary A-F tag through deterministic analysis. |
+| **3. Configure** | Categorize information | Assign exactly one primary A-F tag through consistent analysis. |
 | **4. Structure** | Organize verified content | Preserve lineage, audit trails, and human authorization boundaries. |
 | **5. Generate** | Produce final output | Use verified input and structured content only; submit consequential release to human authorization. |
 

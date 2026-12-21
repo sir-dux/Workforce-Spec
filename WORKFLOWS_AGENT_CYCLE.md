@@ -29,7 +29,7 @@
 **Step 3 – Apply:**
 - Implement the plan without changing unrelated behavior
 - Preserve compatibility and non-destructive integration
-- Apply A-F configuration through deterministic analysis
+- Apply A-F configuration through consistent analysis
 
 **Step 4 – Review:**
 - Verify against the specification

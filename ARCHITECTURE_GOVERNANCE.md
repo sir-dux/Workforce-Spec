@@ -1,4 +1,4 @@
-﻿# Axiom Hive Technology â€” Foundational Architecture and Governance Specification
+# Axiom Hive Technology — Foundational Architecture and Governance Specification
 
 **Version:** 1.0
 **Status:** Draft
@@ -49,7 +49,7 @@ Every output must pass:
 
 ## 3. Execution Model
 
-Execution is transparent, deterministic, and non-disruptive.
+Execution is transparent, consistent, and non-disruptive.
 
 - State transitions and execution parameters are traced before modification
 - Module interfaces are verified for coupling and data flow boundaries
@@ -60,10 +60,10 @@ Execution is transparent, deterministic, and non-disruptive.
 
 Before any code modification or implementation path acceptance:
 
-1. **Chronological audit** â€” map change history and functional tags across components
-2. **Relationship and perimeter verification** â€” trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
-3. **Requirement and feasibility check** â€” validate against constraints, backward compatibility rules, non-destructive integration criteria
-4. **Completion and review criteria** â€” define explicit acceptance checks, test coverage targets, and audit conditions before code execution
+1. **Chronological audit** — map change history and functional tags across components
+2. **Relationship and perimeter verification** — trace module interfaces, state transitions, execution parameters; identify coupling, data flow boundaries, failure surfaces
+3. **Requirement and feasibility check** — validate against constraints, backward compatibility rules, non-destructive integration criteria
+4. **Completion and review criteria** — define explicit acceptance checks, test coverage targets, and audit conditions before code execution
 
 ## 5. Post-Execution Audit and Evidence Log
 

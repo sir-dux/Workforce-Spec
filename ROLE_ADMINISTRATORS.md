@@ -17,7 +17,7 @@ Configuration, monitoring, security, and access management.
 1. Approve or reject proposed changes based on four-pillar audit results
 2. Define and maintain the authority model without contradictions
 3. Ensure every pipeline step has a measurable test
-4. Verify A-F tags are assigned by deterministic, reviewed rules
+4. Verify A-F tags are assigned by consistent, reviewed rules
 5. Preserve evidence traceability in machine-readable records
 6. Enforce human authorization before consequential release
 7. Confirm role labels cannot grant permissions or credentials
