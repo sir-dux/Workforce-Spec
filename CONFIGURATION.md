@@ -7,7 +7,7 @@
 
 ### 1. Configuration Philosophy
 
-- The system is **configuration-light**: All state and evidence are captured in documentation artifacts.
+- The system is **configuration-light**: All state and evidence are recorded in documentation artifacts.
 - Configuration is expressed through **A-F tags** (A/a through F/f) assigning exactly one primary tag per piece of information.
 - The five-step governance pipeline (Select, Apply, Configure, Structure, Generate) processes all outputs.
 

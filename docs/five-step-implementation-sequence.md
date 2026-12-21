@@ -126,7 +126,7 @@ Content is organized into registered A-F listing categories while preserving non
 | --- | --- |
 | A/a | Primary scope — defines core requirements and operational boundaries |
 | B/b | Related dependencies — map contextual boundaries and technical constraints |
-| C/c | Continuation content — captures sequential iterations and detailed body text |
+| C/c | Continuation content — records sequential iterations and detailed body text |
 | D/d | Referenced baselines — maintain historical information and evidence |
 | E/e | Consolidation & comparison — cross-references option metrics and evaluation findings |
 | F/f | Resolution & human authorization — formulates bounded recommendations awaiting human sign-off |

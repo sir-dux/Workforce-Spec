@@ -11,7 +11,7 @@
 |------|------------|--------|
 | **A/a – Initial Topic & Primary Scope** | Defines the core requirement and operational boundaries. | Supplied |
 | **B/b – Related Dependencies** | Maps contextual boundaries and technical constraints. | Supplied |
-| **C/c – Continuation & Detailed Content** | Captures sequential iterations and detailed body text. | Supplied |
+| **C/c – Continuation & Detailed Content** | Records sequential iterations and detailed body text. | Supplied |
 | **D/d – Referenced Baseline** | Preserves historical information and evidence. | Supplied |
 | **E/e – Consolidation & Comparison** | Cross-references option metrics and evaluation findings. | Supplied |
 | **F/f – Resolution & Human Authorization** | Formulates bounded recommendations awaiting human sign-off. | Supplied |

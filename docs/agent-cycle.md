@@ -50,7 +50,7 @@ Every piece of information receives exactly one primary tag:
 | ----- | ---------- | --------- |
 | A/a | Initial Topic & Primary Scope | Define the core requirement and operational boundaries. |
 | B/b | Related Dependencies | Map contextual boundaries and technical constraints. |
-| C/c | Continuation & Detailed Content | Capture sequential iterations and detailed body text. |
+| C/c | Continuation & Detailed Content | Records sequential iterations and detailed body text. |
 | D/d | Referenced Baseline | Preserve historical information and evidence. |
 | E/e | Consolidation & Comparison | Cross-reference option metrics and evaluation findings. |
 | F/f | Resolution & Human Authorization | Formulate bounded recommendations awaiting human sign-off. |

@@ -114,7 +114,7 @@ The framework supports information structuring. It must organize and detail past
 
 ## Five-Stage Process
 
-1. **Capture**
+1. **Record**
    - Record original submissions with identifiers.
    - Preserve exact wording and source attribution.
 2. **Clarify**
