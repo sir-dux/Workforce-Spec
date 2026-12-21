@@ -12,6 +12,7 @@ from cerberus.models import (
     EvidenceStatus,
     PillarResult,
     ReleaseState,
+    RequirementRecord,
 )
 from cerberus.records import validate_decision_record
 
@@ -44,6 +45,7 @@ class ReleaseGate:
         four_pillar_audit: dict[str, str],
         human_authorization: dict[str, Any] | None,
         decision_records: list[DecisionRecord] | None = None,
+        requirements_by_id: dict[str, RequirementRecord] | None = None,
     ) -> GateEvaluation:
         """Determine whether an analytical output may advance to an authorized release."""
         blockers: list[str] = []
@@ -76,7 +78,7 @@ class ReleaseGate:
         if not blockers and decision_records:
             decision_errors: list[str] = []
             for decision in decision_records:
-                decision_errors.extend(validate_decision_record(decision))
+                decision_errors.extend(validate_decision_record(decision, requirements_by_id))
             if decision_errors:
                 blockers.extend(decision_errors)
             elif any(decision.code_generation_ready for decision in decision_records):
