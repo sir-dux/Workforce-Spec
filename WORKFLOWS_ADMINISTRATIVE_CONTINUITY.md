@@ -1,4 +1,5 @@
 # Beginner Documentation – Project Workflows: Administrative Continuity
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  
@@ -18,6 +19,7 @@
 8. Re-verify repository links and external facts periodically
 
 ### Transition Checklist
+
 - [ ] Original inputs retained and distinguishable from interpretations
 - [ ] Users, tasks, qualifications, and benchmarks elicited or marked unresolved
 - [ ] Ambiguities and assumptions visible

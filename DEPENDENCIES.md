@@ -1,4 +1,5 @@
 # Beginner Documentation – Dependencies
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  

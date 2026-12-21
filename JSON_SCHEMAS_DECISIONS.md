@@ -1,4 +1,5 @@
 # Beginner Documentation – JSON Schemas for Decisions
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  

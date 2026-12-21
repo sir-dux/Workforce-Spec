@@ -1,4 +1,5 @@
 # Beginner Documentation – JSON Schemas for Records
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  

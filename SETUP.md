@@ -1,4 +1,5 @@
 # Beginner Documentation – Setup
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  
@@ -19,12 +20,15 @@ Since this is a **documentation-only repository**, no runtime setup, build comma
 
 ```bash
 # Clone the repository
+
 git clone https://github.com/your-organization/Workforce-Spec.git
 
 # Navigate into the repository
+
 cd Workforce-Spec
 
 # Review the documentation
+
 ls -la
 ls -la docs/
 ```
@@ -35,9 +39,11 @@ After cloning, verify the repository structure:
 
 ```bash
 # Check key files exist
+
 ls AGENTS.md README.md SPEC_REPORT.md GOVERNANCE.md ARCHITECTURE.md
 
 # Check docs directory
+
 ls docs/
 ```
 
@@ -46,6 +52,7 @@ ls docs/
 ⚠️ **NOT SUPPLIED**: This repository contains no executable implementation, test suite, or runtime service. There is no development environment to configure.
 
 **If an implementation is desired**, the administrator must define:
+
 - Technology stack
 - Build architecture
 - Execution environment

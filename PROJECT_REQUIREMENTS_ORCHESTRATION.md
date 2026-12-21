@@ -453,7 +453,7 @@ Administrator review is complete only when:
     "avoid_terms": [
       "ingest",
       "probabilistic",
-      "consistent",
+      "deterministic",
       "descriptive characteristics"
     ],
     "avoid_patterns": [

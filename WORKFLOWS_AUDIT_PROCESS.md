@@ -1,4 +1,5 @@
 # Beginner Documentation – Project Workflows: Audit and Process
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  
@@ -18,6 +19,7 @@
 8. Obtain commander authorization (Nicholas M. Grossi, Caden McCullen) → Authorization record
 
 **Gating Conditions (all must pass):**
+
 - Four-pillar audit: PASS on all pillars (Safety, Privacy, Fairness, Accuracy)
 - Feasibility check: FEASIBLE
 - Backward compatibility: COMPATIBLE
@@ -47,6 +49,7 @@ Human Authorization (F/f gate)
 ### 5. Change Management Workflow
 
 **Adding a New Component:**
+
 1. Assign a unique Component ID (e.g., COMP-XXX)
 2. Define tag(s) from the A-F taxonomy
 3. Record version number and status (Draft/Active/Deprecated)
@@ -56,6 +59,7 @@ Human Authorization (F/f gate)
 7. Ensure compliance with `DOCUMENTATION_STANDARD.md`
 
 **Modifying an Existing Document:**
+
 1. Record the change date and authorizing authority
 2. Update the change history reference in the chronological inventory
 3. Verify A-F tagging remains correct

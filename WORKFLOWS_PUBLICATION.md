@@ -1,4 +1,5 @@
 # Beginner Documentation – Project Workflows: Publication
+
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
 **Version:** 1.0  
