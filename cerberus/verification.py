@@ -2,8 +2,10 @@
 
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import asdict, dataclass
+from pathlib import Path
 from typing import Any, Sequence
 
 from cerberus.models import EpistemicType, EvidenceStatus
@@ -213,3 +215,125 @@ class ContinuousVerifier:
                         item_id=item_id,
                     )
                 )
+
+
+@dataclass(frozen=True)
+class LanguagePolicy:
+    """Versioned restricted-vocabulary policy loaded without altering source records."""
+
+    policy_id: str
+    version: str
+    status: str
+    restricted_terms: tuple[str, ...]
+    preferred_verbs: tuple[str, ...]
+    check_fields: tuple[str, ...]
+    source_wording_read_only: bool = True
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize policy metadata to a JSON-compatible dictionary."""
+        return {
+            "policy_id": self.policy_id,
+            "version": self.version,
+            "status": self.status,
+            "restricted_terms": list(self.restricted_terms),
+            "preferred_verbs": list(self.preferred_verbs),
+            "check_fields": list(self.check_fields),
+            "source_wording_read_only": self.source_wording_read_only,
+        }
+
+
+@dataclass(frozen=True)
+class LanguageFinding:
+    """Single non-destructive restricted-term finding tied to a record field."""
+
+    record_id: str
+    field_name: str
+    term: str
+    policy_id: str
+    policy_version: str
+    message: str
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize finding to a JSON-compatible dictionary."""
+        return asdict(self)
+
+
+def load_language_policy(policy_path: str | Path) -> LanguagePolicy:
+    """Load a versioned JSON language policy from disk."""
+    path = Path(policy_path)
+    with path.open("r", encoding="utf-8") as handle:
+        data = json.load(handle)
+    if not isinstance(data, dict):
+        raise ValueError(f"Language policy at {path} must be a JSON object.")
+    return LanguagePolicy(
+        policy_id=str(data.get("policy_id") or "LP-UNKNOWN"),
+        version=str(data.get("version") or "0.0"),
+        status=str(data.get("status") or "proposed"),
+        restricted_terms=tuple(str(item) for item in (data.get("restricted_terms") or [])),
+        preferred_verbs=tuple(str(item) for item in (data.get("preferred_verbs") or [])),
+        check_fields=tuple(
+            str(item)
+            for item in (
+                data.get("check_fields")
+                or (
+                    "organized_statement",
+                    "separate_interpretation",
+                    "statement",
+                    "rationale",
+                    "question_text",
+                    "answer",
+                    "reason",
+                )
+            )
+        ),
+        source_wording_read_only=bool(data.get("source_wording_read_only", True)),
+    )
+
+
+def check_records_with_policy(
+    records: Sequence[dict[str, Any]],
+    policy: LanguagePolicy,
+    include_source_wording: bool = False,
+) -> list[LanguageFinding]:
+    """Report restricted terms across records without changing any source wording."""
+    if not policy.restricted_terms:
+        return []
+    ordered_terms = sorted(policy.restricted_terms, key=len, reverse=True)
+    pattern = re.compile(
+        r"\b(" + "|".join(re.escape(term) for term in ordered_terms) + r")\b",
+        re.IGNORECASE,
+    )
+    fields = list(policy.check_fields)
+    if include_source_wording and not policy.source_wording_read_only:
+        if "original_wording" not in fields:
+            fields.append("original_wording")
+
+    findings: list[LanguageFinding] = []
+    preferred_hint = ", ".join(policy.preferred_verbs)
+    for idx, record in enumerate(records):
+        record_id = str(
+            record.get("identifier") or record.get("entry_id") or record.get("id") or f"item-{idx + 1}"
+        )
+        for field_name in fields:
+            raw_value = record.get(field_name)
+            if not isinstance(raw_value, str) or not raw_value.strip():
+                continue
+            for match in pattern.finditer(raw_value):
+                matched = match.group(0)
+                message = (
+                    f"Restricted term {matched!r} found in {field_name!r} "
+                    f"(source record unchanged; policy {policy.policy_id} v{policy.version})."
+                )
+                if preferred_hint:
+                    message += f" Preferred verbs: {preferred_hint}."
+                findings.append(
+                    LanguageFinding(
+                        record_id=record_id,
+                        field_name=field_name,
+                        term=matched,
+                        policy_id=policy.policy_id,
+                        policy_version=policy.version,
+                        message=message,
+                    )
+                )
+    return findings

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Statement Record",
+  "description": "Append-oriented statement record preserving exact original wording, explicit sequence number, separate tag sets, and change history.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "identifier",
+    "sequence_number",
+    "original_wording",
+    "source",
+    "timestamp",
+    "structuring_tag",
+    "af_tag",
+    "tag_rationale",
+    "related_ids",
+    "evidence_references",
+    "status",
+    "change_history"
+  ],
+  "properties": {
+    "identifier": { "type": "string", "pattern": "^ST-[0-9]+$" },
+    "sequence_number": { "type": "integer" },
+    "original_wording": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string" },
+    "structuring_tag": {
+      "type": "string",
+      "enum": ["a", "b", "c", "d", "unresolved"]
+    },
+    "af_tag": {
+      "type": ["string", "null"],
+      "enum": ["A/a", "B/b", "C/c", "D/d", "E/e", "F/f", null]
+    },
+    "tag_rationale": { "type": "string" },
+    "related_ids": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "evidence_references": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "status": {
+      "type": "string",
+      "enum": ["confirmed", "proposed", "assumed", "disputed", "unresolved"]
+    },
+    "change_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": true,
+        "required": ["change_sequence", "change_type", "timestamp", "reason"],
+        "properties": {
+          "change_sequence": { "type": "integer" },
+          "change_type": { "type": "string", "minLength": 1 },
+          "timestamp": { "type": "string" },
+          "actor": { "type": "string" },
+          "reason": { "type": "string", "minLength": 1 }
+        }
+      }
+    }
+  }
+}

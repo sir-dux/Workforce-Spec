@@ -47,6 +47,19 @@
     "approval_status": {
       "type": "string",
       "enum": ["pending", "admin_approved", "rejected", "deferred"]
+    },
+    "conflicts": { "type": "array", "items": { "type": "string" } },
+    "evidence_references": { "type": "array", "items": { "type": "string" } },
+    "source_statement_ids": { "type": "array", "items": { "type": "string" } },
+    "approval_record": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["approver", "approval_method", "approved_at"],
+      "properties": {
+        "approver": { "type": "string", "minLength": 1 },
+        "approval_method": { "type": "string", "minLength": 1 },
+        "approved_at": { "type": "string", "minLength": 1 }
+      }
     }
   }
 }

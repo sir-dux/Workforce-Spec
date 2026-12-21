@@ -28,7 +28,7 @@ class EpistemicType(str, Enum):
 
 
 class AFTag(str, Enum):
-    """Six-tier A-F taxonomy tags assigning one primary category per item."""
+    """Six-tier A-F governance taxonomy tags assigning one primary category per item."""
 
     A = "A/a"
     B = "B/b"
@@ -36,6 +36,24 @@ class AFTag(str, Enum):
     D = "D/d"
     E = "E/e"
     F = "F/f"
+
+
+class StructuringTag(str, Enum):
+    """Four-tier a-d information-structuring tags, separate from A/a-F/f governance tags."""
+
+    A = "a"
+    B = "b"
+    C = "c"
+    D = "d"
+    UNRESOLVED = "unresolved"
+
+
+class QuestionStatus(str, Enum):
+    """Lifecycle states for ambiguity-register question records."""
+
+    OPEN = "open"
+    ANSWERED = "answered"
+    DEFERRED = "deferred"
 
 
 class ApprovalStatus(str, Enum):
@@ -104,6 +122,27 @@ def normalize_af_tag(raw: str | AFTag) -> AFTag:
     return _AF_ALIASES[key]
 
 
+_STRUCTURING_ALIASES: dict[str, StructuringTag] = {
+    "a": StructuringTag.A,
+    "b": StructuringTag.B,
+    "c": StructuringTag.C,
+    "d": StructuringTag.D,
+    "unresolved": StructuringTag.UNRESOLVED,
+}
+
+
+def normalize_structuring_tag(raw: str | StructuringTag) -> StructuringTag:
+    """Normalize an a-d structuring tag string without mixing it with A/a-F/f governance tags."""
+    if isinstance(raw, StructuringTag):
+        return raw
+    key = raw.strip().lower()
+    if key not in _STRUCTURING_ALIASES:
+        raise ValueError(
+            f"Invalid structuring tag: {raw!r}. Expected one of 'a', 'b', 'c', 'd', or 'unresolved'."
+        )
+    return _STRUCTURING_ALIASES[key]
+
+
 def _serialize_value(value: Any) -> Any:
     if isinstance(value, Enum):
         return value.value
@@ -159,6 +198,60 @@ class HypothesisEntry:
         return _serialize_value(asdict(self))
 
 
+@dataclass(frozen=True)
+class ApprovalRecord:
+    """Recorded human approval metadata for a requirement or decision."""
+
+    approver: str
+    approval_method: str
+    approved_at: str
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize approval metadata to a JSON-compatible dictionary."""
+        return _serialize_value(asdict(self))
+
+
+@dataclass(frozen=True)
+class StatementRecord:
+    """Append-oriented statement record preserving exact wording and sequence order."""
+
+    identifier: str
+    sequence_number: int
+    original_wording: str
+    source: str
+    timestamp: str
+    structuring_tag: StructuringTag = StructuringTag.UNRESOLVED
+    af_tag: AFTag | None = None
+    tag_rationale: str = ""
+    related_ids: tuple[str, ...] = ()
+    evidence_references: tuple[str, ...] = ()
+    status: EvidenceStatus = EvidenceStatus.PROPOSED
+    change_history: tuple[dict[str, Any], ...] = ()
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize the statement record to a JSON-compatible dictionary."""
+        return _serialize_value(asdict(self))
+
+
+@dataclass(frozen=True)
+class QuestionRecord:
+    """Ambiguity-register question record tracking open, answered, and deferred questions."""
+
+    identifier: str
+    question_text: str
+    related_ids: tuple[str, ...] = ()
+    reason: str = ""
+    answer: str = ""
+    answer_source: str = ""
+    answer_date: str = ""
+    status: QuestionStatus = QuestionStatus.OPEN
+    resulting_changes: tuple[str, ...] = ()
+
+    def to_dict(self) -> dict[str, Any]:
+        """Serialize the question record to a JSON-compatible dictionary."""
+        return _serialize_value(asdict(self))
+
+
 @dataclass
 class RequirementRecord:
     """Operational requirement record preserving original wording and traceability."""
@@ -176,6 +269,10 @@ class RequirementRecord:
     dependencies: list[str] = field(default_factory=list)
     verification_method: str = ""
     approval_status: ApprovalStatus = ApprovalStatus.PENDING
+    conflicts: list[str] = field(default_factory=list)
+    evidence_references: list[str] = field(default_factory=list)
+    source_statement_ids: list[str] = field(default_factory=list)
+    approval_record: ApprovalRecord | None = None
 
     def to_dict(self) -> dict[str, Any]:
         """Serialize the requirement record to a JSON-compatible dictionary."""
@@ -199,6 +296,9 @@ class DecisionRecord:
     owner: str = ""
     approval_date: str | None = None
     code_generation_ready: bool = False
+    authorized_approver: str = ""
+    approval_method: str = ""
+    approval_record: ApprovalRecord | None = None
 
     def to_dict(self) -> dict[str, Any]:
         """Serialize the decision record to a JSON-compatible dictionary."""
