@@ -26,7 +26,7 @@
 ### Phase 3: Gate Mechanisms (Weeks 5-6)
 1. Test ReleaseGate.evaluate() with analytical outputs
 2. Verify four-pillar audit (Safety, Privacy, Fairness, Accuracy) checks
-3. Validate human authorization requirements (authorized=true, approver_name, approver_role, timestamp)
+3. Validate authorization against a store-recorded, decision-bound approval with decision-level approver/approval record, role, separation-of-duties, and timestamp checks; reject self-reported or unbound approvals
 4. Confirm code_generation_ready only sets True when all gates pass
 
 ### Phase 4: Documentation & Role-Based Guides (Weeks 7-8)
@@ -38,7 +38,7 @@
 ### Phase 5: Integration & Review (Weeks 9-10)
 1. Run full pipeline end-to-end with sample data
 2. Verify release separation is maintained throughout
-3. Confirm all six continuous verification checks pass at each step
+3. Confirm all documented continuous verification checks pass at each step; the current implementation enforces six, and the two additional checks require implementation and tests
 4. Review with administrator for approval before release
 5. Document any unresolved items or next steps
 ## Testing
@@ -48,7 +48,7 @@
 - Validate pipeline exit codes: `0` when `completed: true` (or `passed: true`)
 - Validate gate check exit codes: `0` when governance rules satisfied
 - Confirm unresolved hypotheses and provisional assumptions remain clearly separated from `confirmed_findings`
-- Never mark release `approved_release` or `code_generation_ready: true` without recorded human authorization
+- Never mark release `approved_release` or `code_generation_ready: true` without a store-recorded approval bound to the decision/release and verified against role and separation-of-duties rules
 
 ### Existing Test Modifications
 - Review `tests/` directory for CERBERUS pipeline tests
@@ -62,7 +62,7 @@
 3. Run `python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json`
 4. Run `python -m cerberus check-gate --input <gate_payload.json>`
 5. Verify all exit codes are 0 and appropriate success flags are true
-6. Confirm the six continuous verification checks pass at each pipeline stage
+6. Confirm all documented continuous verification checks pass at each pipeline stage; flag the two additional checks if they remain unimplemented
 7. Ensure release separation is maintained: analytical_advisory outputs separate from approved_release packages
 ## Dependencies
 
@@ -82,7 +82,7 @@ All dependencies are already available in the environment. The CERBERUS package 
 - Ensure `.agents/skills/cerberus/SKILL.md` references align with implemented functionality
 - Maintain compatibility with existing JSON schemas in `schemas/` directory
 - Keep governance store JSONL format consistent for event append operations
-- Preserve human authorization gate requirements in all release paths
+- Enforce store-recorded, decision-bound authorization with decision-level approver/approval records and separation-of-duties checks in all release paths; reject self-reported or unbound approvals
 ## Classes
 
 ### Already Existing Classes (no modification needed)
@@ -97,9 +97,9 @@ All dependencies are already available in the environment. The CERBERUS package 
 
 5. **`GateEvaluation`** (gate.py) - Result of evaluating release separation, audit pillars, and human authorization
 
-6. **`ContinuousVerifier`** (verification.py) - Runs six-check verification at every step
+6. **`ContinuousVerifier`** (verification.py) - Runs the currently implemented six checks at every step; the documented workflow includes eight, with two additional checks requiring implementation
 
-7. **`VerificationReport`** (verification.py) - Summary of all six continuous verification checks for a workflow step
+7. **`VerificationReport`** (verification.py) - Summary of the currently implemented six continuous verification checks for a workflow step; the documented workflow includes eight
 
 8. **`VerificationFinding`** (verification.py) - Single check failure or observation identified during verification
 
@@ -109,7 +109,7 @@ All dependencies are already available in the environment. The CERBERUS package 
 
 11. **`AFTag`** (models.py) - Six-tier A-F governance taxonomy tags assigning one primary category per item
 
-12. **`StructuringTag`** (models.py) - Four-tier a-d information-structuring tags
+12. **`StructuringTag`** (models.py) - Four-tier a-d information-structuring tags plus an UNRESOLVED state
 
 13. **`ApprovalStatus`** (models.py) - Human approval states for requirement records
 
@@ -145,27 +145,26 @@ All required classes already exist in the codebase. The implementation focuses o
 
 2. **`normalize_structuring_tag(raw: str | StructuringTag) -> StructuringTag`** (already exists in models.py)
    - Normalize an a-d structuring tag string without mixing with A/a-F/f governance tags
-   - Used during CONFIGURE step for information structuring
+   - Available for structuring-tag normalization; the current pipeline does not call it in CONFIGURE. Add explicit assignment/normalization and a test if structuring tags are required
 
 3. **`validate_requirement_record(record: RequirementRecord) -> list[str]`** (already exists in records.py)
    - Validate required fields and separation rules on a RequirementRecord
-   - Checks that confirmed requirements have verification_method
+   - Checks that confirmed, pending requirements have verification_method; broadening to approved confirmed requirements is a separate enhancement
 
 4. **`validate_decision_record(record: DecisionRecord, requirements_by_id: dict) -> list[str]`** (already exists in records.py)
    - Validate a DecisionRecord including alternatives, risks, and code-generation readiness
    - Ensures code_generation_ready requires approved status and documented alternatives
 
 5. **`ContinuousVerifier.verify_items(step: str, items: Sequence[dict]) -> VerificationReport`** (already exists in verification.py)
-   - Verify every item at the given workflow step across all six checks: authority, evidence, impact, emotional_neutrality, supportiveness, non_escalation
+   - Verify every item at the given workflow step across the documented checks: authority, evidence, impact, emotional_neutrality, supportiveness, non_escalation, AI_Role, and family/child. The current implementation enforces six; the two additional checks require implementation and tests before full compliance
 
 6. **`ContinuousVerifier.verify_text(step: str, text: str, item_id: str, source: str, evidence_status: str) -> VerificationReport`** (already exists in verification.py)
    - Convenience wrapper to verify a single text block
 
-7. **`GateEvaluation(approved: bool, release_state: ReleaseState, code_generation_ready: bool, blockers: list[str], human_authorization: dict) -> dict`** (already exists in gate.py)
-   - Result of evaluating release separation, audit pillars, and human authorization
+7. **`GateEvaluation`** (see Classes item 5) - frozen dataclass result of evaluating release separation, audit pillars, and human authorization; use `to_dict()` for serialization
 
-8. **`ReleaseGate.evaluate(analytical_output, four_pillar_audit, human_authorization, decision_records, requirements_by_id) -> GateEvaluation`** (already exists in gate.py)
-   - Enforces separation between advisory analytical outputs and authorized human releases
+8. **`ReleaseGate.evaluate(...) -> GateEvaluation`** (already exists in gate.py; see Classes item 4)
+   - Evaluates release separation, audit pillars, and authorization; returns a `GateEvaluation`
 
 ### Modified Functions
 
@@ -191,8 +190,9 @@ All required classes already exist in the codebase. The implementation focuses o
 5. **`FiveStepPipeline._step_structure(topic_id, configured_items, raw_hypotheses, raw_requirements, raw_decisions) -> tuple`** (in pipeline.py)
    - STRUCTURE step: buckets items by primary A-F tag
    - Adds HypothesisEntry objects to registry from raw hypotheses
-   - Creates RequirementRecord objects from raw requirements with validation
-   - Creates DecisionRecord objects from raw decisions with validation
+   - Creates RequirementRecord objects from raw requirements with validation, passing through conflicts, evidence_references, source_statement_ids, and approval_record
+   - Creates DecisionRecord objects from raw decisions with validation, passing through authorized_approver, approval_method, and approval_record
+   - Add round-trip/golden tests to confirm no supported traceability or approval fields are dropped
    - Returns structured buckets, hypothesis comparison, record errors, req_dicts, dec_dicts
 
 6. **`FiveStepPipeline._step_generate(topic_id, configured_items, structured_buckets, unresolved_terms, hypothesis_summary, req_dicts, dec_dicts) -> dict`** (in pipeline.py)
@@ -211,7 +211,7 @@ All required classes already exist in the codebase. The implementation focuses o
 - `cerberus/models.py` - Add any missing enum values or normalization helpers
 - `cerberus/gate.py` - Enhance ReleaseGate evaluation with additional checks
 - `cerberus/pipeline.py` - Ensure FiveStepPipeline integrates all verification and governance features
-- `cerberus/verification.py` - Continuousverifier six-check framework
+- `cerberus/verification.py` - Continuousverifier currently implemented six-check framework; the documented workflow includes eight checks, with two additional checks requiring implementation
 - `cerberus/store.py` - Governancestore append-only event log operations
 - `cerberus/records.py` - Record validators for requirement and decision records
 - `README.md` - Update status and add implementation notes
@@ -244,12 +244,12 @@ All required classes already exist in the codebase. The implementation focuses o
 - `RECOMMENDATION = "recommendation"` - Actionable advice
 
 ### AFTag Enum (A-F Governance Taxonomy)
-- `A = "A/a"` - Critical compliance requirements
-- `B = "B/b"` - Important safety constraints
-- `C = "C/c"` - Recommended best practices
-- `D = "D/d"` - Optional enhancements
-- `E = "E/e"` - Educational support material
-- `F = "F/f"` - Beginner-friendly documentation
+- `A = "A/a"` - Initial topic and primary scope
+- `B = "B/b"` - Dependencies
+- `C = "C/c"` - Continuation and detail
+- `D = "D/d"` - Referenced baseline
+- `E = "E/e"` - Consolidation and comparison
+- `F = "F/f"` - Resolution and human authorization
 
 ### StructuringTag Enum (a-d Information Structuring)
 - `A = "a"` - Initial topic introduction
