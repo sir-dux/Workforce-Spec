@@ -14,6 +14,7 @@
 | `AXIOM_HIVE_WORKFLOW_SOURCE.md` | Source archive preserving the supplied Axiom Hive workflow draft; not an approved specification | Source archive |
 | `AXIOM_HIVE_WORKFLOW_SPECIFICATION.md` | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control | Draft |
 | `AXIOM_HIVE_GAP_REGISTER.md` | Draft gap register with source links, closure criteria, owner placeholders, and approval status | Draft |
+| `BEGINNER_DOCUMENTATION_GUIDE.md` | Beginner-friendly map of repository documentation, reading paths, roles, missing-information labels, research/evidence guidance, and design principles | Draft |
 | `SPEC_REPORT.md` | Complete consolidated design specification report | Supplied |
 | `GOVERNANCE.md` | Governance model, authority structure, and four-pillar audit | Supplied |
 | `ARCHITECTURE.md` | System role, execution model, module responsibilities, and state transitions | Supplied |
@@ -23,7 +24,7 @@
 | `.kilo/` | Kilo-specific agent configuration directory | Supplied |
 | `.agents/skills/cerberus/` | Antigravity workspace skill (`SKILL.md`, helper script, checklist reference, sample session) | Supplied |
 | `cerberus/` | Python 3.11+ standard-library CERBERUS package (models, provenance, hypotheses, verifier, pipeline, gate, schema validator, CLI) | Supplied |
-| `schemas/` | Draft 2020-12 JSON Schemas for provenance, hypotheses, requirements, decisions, pipeline inputs, and release gates | Supplied |
+| `schemas/` | Draft 2020-12 JSON Schemas for provenance, hypotheses, requirements, decisions, statement/question/review-package records, pipeline inputs, and release gates | Supplied |
 | `tests/` | Automated `unittest` suite verifying CERBERUS modules, JSON Schemas, and CLI | Supplied |
 | `PROJECT_REQUIREMENTS_ORCHESTRATION.md` | Draft requirements-collection and pre-code-generation review process | Supplied |
 | `AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md` | Draft Axiom Hive software workflow/product spec (desktop terminal, Agent, Automation Platform, Factories/Open Factory Spec); supplied body preserved verbatim | Supplied (draft) |
@@ -70,6 +71,7 @@
 | `integration-points.md` | MM Model and A-F Governance interaction | Supplied |
 | `supportive-response-principles.md` | Supportive, educational, and non-escalatory principles | Supplied |
 | `cerberus-design.md` | CERBERUS design overview: advanced reasoning controls, information architecture, and human-governance design | Supplied |
+| `conversation-record.md` | Structured conversation record template for topics, requests, outcomes, references, continuations, consolidated points, and open next steps | Draft |
 
 ### 3. Key Observations
 

@@ -11,6 +11,7 @@
 | Approval status | Pending. No approval is recorded. |
 | Source | `AXIOM_HIVE_WORKFLOW_SOURCE.md` |
 | Related record | `AXIOM_HIVE_GAP_REGISTER.md` |
+| Related guide | `BEGINNER_DOCUMENTATION_GUIDE.md` |
 
 ## 1. Purpose and Evidence Boundary
 

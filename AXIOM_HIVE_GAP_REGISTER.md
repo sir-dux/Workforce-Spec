@@ -10,6 +10,7 @@
 | Approval status | Pending. No approval is recorded. |
 | Source archive | `AXIOM_HIVE_WORKFLOW_SOURCE.md` |
 | Related specification | `AXIOM_HIVE_WORKFLOW_SPECIFICATION.md` |
+| Related guide | `BEGINNER_DOCUMENTATION_GUIDE.md` |
 
 ## 1. Purpose and Use
 

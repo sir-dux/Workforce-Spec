@@ -11,10 +11,10 @@ Configuration, monitoring, security, and access management.
 
 ### Authority Model
 
-- **Nicholas M. Grossi**: Primary command authority
-- **Caden McCullen**: Co-command authority
-- **AI Assistant**: Supportive information retrieval only; subordinate to commander leadership
-- **All final design, approval, release, and consequential decisions** remain with designated human authority
+- **Nicholas M. Grossi**: Primary command authority and designated human design/approval authority.
+- **Caden McCullen**: Co-command authority as recorded in existing governance documents; confirm scope for each specific decision.
+- **AI Assistant**: Advisory support only. It does not make independent decisions, claim command authority, or approve releases.
+- **All final design, approval, release, and consequential decisions** remain with the designated human authority.
 
 ### Configuration Responsibilities
 

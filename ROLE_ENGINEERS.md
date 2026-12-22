@@ -33,7 +33,13 @@ Build instructions, extension guide, testing, and maintenance.
 
 ### Testing
 
-⚠️ **NOT SUPPLIED**: No automated test suite or test targets are defined in the current repository.
+The repository includes an automated `unittest` suite under `tests/`. Run it from the repository root:
+
+```powershell
+python -m unittest discover -s tests -p "test_*.py" -v
+```
+
+See `SETUP.md` for prerequisites and additional verification commands. A passing local run is not proof of production readiness and does not replace human approval.
 
 ### Maintenance
 

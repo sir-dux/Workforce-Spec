@@ -44,6 +44,8 @@ Final outputs are generated exclusively from verified input data, preventing spe
 | [axiom-hive-workflow-source.md](../AXIOM_HIVE_WORKFLOW_SOURCE.md) | Source archive of the supplied Axiom Hive workflow draft; not an approved specification |
 | [axiom-hive-workflow-specification.md](../AXIOM_HIVE_WORKFLOW_SPECIFICATION.md) | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control |
 | [axiom-hive-gap-register.md](../AXIOM_HIVE_GAP_REGISTER.md) | Draft gap register with source links, closure criteria, owner placeholders, and approval status |
+| [../BEGINNER_DOCUMENTATION_GUIDE.md](../BEGINNER_DOCUMENTATION_GUIDE.md) | Beginner-friendly map of repository documentation, reading paths, roles, missing-information labels, research/evidence guidance, and design principles |
+| [conversation-record.md](conversation-record.md) | Structured conversation record template for topics, requests, outcomes, references, continuations, consolidated points, and open next steps |
 
 ## A-F Discussion Map (Summary)
 

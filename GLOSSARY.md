@@ -52,3 +52,14 @@
 
 - **.kilo-specific terminology**: Role and process requirements for the `.kilo` agent configuration. **Supplied** – documented in `.kilo/agent/kilocode.md` and `AGENTS.md`.
 - **Implementation-specific terms**: Any terms related to runtime execution, build processes, or code generation. **Not Supplied** – this is a documentation specification only.
+
+### 6. Documentation and Missing-Information Terms
+
+| Term | Definition | Status |
+| ----- | ---------- | ------ |
+| **Beginner-friendly documentation** | Documentation that explains terms and context in plain language for readers with varying experience. | Proposed convention |
+| **Conversation record** | An ordered record of requests, new information, outcomes, references, related continuations, consolidated points, and open next steps. | Proposed template |
+| **Pending** | Waiting for a specific input, action, or owner; not settled. | Supplied convention |
+| **Unresolved** | Unclear, contested, or requiring a decision; not settled. | Supplied convention |
+| **Not Supplied** | The source does not contain the information; do not invent it. | Supplied convention |
+| **Human design/approval authority** | The authority of the designated human decision-maker; per the administrator's direction, Nicholas M. Grossi retains this authority. The AI assistant advises only. | Supplied (administrator direction) |

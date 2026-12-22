@@ -28,6 +28,11 @@ The design is intended to:
 - [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) — draft requirements-collection and pre-code-generation review process.
 - [Axiom Hive software workflow specification](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) — supplied draft workflow/product spec (terminal, agent, automation platform, factories/Open Factory Spec); not audited/approved.
 
+## Beginner Documentation
+
+- [Beginner Documentation Guide](BEGINNER_DOCUMENTATION_GUIDE.md) — map of repository docs, reading paths, roles, missing-information labels, research/evidence guidance, and design principles.
+- [Structured Conversation Record](docs/conversation-record.md) — template for tracking requests, new information, outcomes, references, continuations, consolidated points, and open next steps.
+
 ## Design at a Glance
 
 | Area | Definition |
@@ -54,6 +59,8 @@ The design is intended to:
 | [AI_AGENT_ROLE_DEFINITION.md](AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, task handoffs, verification, and rollback requirements |
 | [PROJECT_REQUIREMENTS_ORCHESTRATION.md](PROJECT_REQUIREMENTS_ORCHESTRATION.md) | Draft requirements-collection and pre-code-generation review process |
 | [AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) | Supplied draft software workflow/product specification (verbatim body, unresolved items preserved) |
+| [AXIOM_HIVE_WORKFLOW_SPECIFICATION.md](AXIOM_HIVE_WORKFLOW_SPECIFICATION.md) | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control |
+| [AXIOM_HIVE_GAP_REGISTER.md](AXIOM_HIVE_GAP_REGISTER.md) | Draft gap register with 44 gaps, source links, closure criteria, owner placeholders, and approval status |
 | [REVIEW.md](REVIEW.md) | Existing review record |
 
 ## Governance Details

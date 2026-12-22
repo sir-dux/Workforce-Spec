@@ -15,6 +15,9 @@ Executable Draft 2020-12 JSON Schema files live in `schemas/` and can be validat
 - `schemas/decision-record.schema.json` — decision rationale, alternatives, risks, mitigations, and code-generation readiness
 - `schemas/af-pipeline-record.schema.json` — five-step `SELECT -> APPLY -> CONFIGURE -> STRUCTURE -> GENERATE` input contract using the full `A/a`–`F/f` taxonomy
 - `schemas/release-gate.schema.json` — separation between `analytical_advisory` outputs and human-authorized `approved_release` packages
+- `schemas/statement-record.schema.json` — append-oriented statement records preserving exact wording, sequence, tags, and change history
+- `schemas/question-record.schema.json` — open, answered, and deferred clarification questions
+- `schemas/review-package.schema.json` — pre-code-generation review package assembly and release-gate status
 
 ### 2. Information Structuring Framework Schema
 
