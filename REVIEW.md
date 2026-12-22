@@ -46,6 +46,7 @@
 | SCH-001 | schemas/ | json-schema-2020-12, operational-records, release-gate | 1.0 | Draft | — | 2026-12-21 creation |
 | SKL-001 | .agents/skills/cerberus/ | antigravity-skill, cerberus-tool, workflow-checklist | 1.0 | Draft | — | 2026-12-21 creation |
 | TST-001 | tests/ | automated-tests, unittest-suite | 1.0 | Draft | — | 2026-12-21 creation |
+| AHS-001 | AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md | axiom-hive-workflow, desktop-terminal, automation-platform, factories, open-factory-spec, draft-spec | 0.1 | Draft | — | 2026-12-22 creation |
 | REV-001 | REVIEW.md | review, audit-record | 1.0 | Draft | — | REV-001 |
 
 ## 3. Relationship Audit Summary
@@ -65,6 +66,7 @@
 | 2026-12-17 | RPO-001 | Added the AI-assisted project requirements orchestration specification | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | AIR-001 | Added the AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-21 | CED-001, CERB-001, SCH-001, SKL-001, TST-001 | Added CERBERUS design overview, Python 3.11+ package, JSON schemas, Antigravity skill, unit tests, and updated setup/layout docs | Administrator (approved implementation plan) | Pending four-pillar audit |
+| 2026-12-22 | AHS-001 | Added administrator-supplied Axiom Hive software workflow specification draft (verbatim body) with repository metadata | Administrator (implementation requested) | Pending four-pillar audit |
 
 ## 5. Repository Verification
 
@@ -96,6 +98,7 @@
 | F-13 | Medium | Initial CERBERUS draft had filename typo (`cererus-design.md`) and broken link to `JSON_SCHEMAS_STATUS.md` | Renamed to `docs/cerberus-design.md`, fixed link to `../JSON_SCHEMAS_STATUS.md`, and linked `cerberus/`, `schemas/`, and skill files |
 | F-14 | Medium | `JSON_SCHEMAS_RECORDS.md` and `JSON_SCHEMAS_STATUS.md` lacked machine-readable schemas and CERBERUS `evidence_status` alignment | Added `schemas/*.schema.json` Draft 2020-12 files and updated schema docs |
 | F-15 | Info | Executable CERBERUS engine, workspace skill, and automated test suite were not yet present | Added `cerberus/`, `.agents/skills/cerberus/`, and `tests/` |
+| F-16 | Info | Administrator-supplied Axiom Hive software workflow/product spec was not represented in repository | Added `AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md` as draft (supplied body preserved verbatim; “Not supplied” items remain unresolved; no approval/release claim) |
 
 ## 7. Completion Criteria Status
 

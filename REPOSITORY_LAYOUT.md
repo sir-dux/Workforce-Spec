@@ -11,6 +11,9 @@
 |------|-------------|--------|
 | `AGENTS.md` | Agent guidelines, role hierarchy, safety, and process requirements | Supplied |
 | `README.md` | Repository overview, version, status, and core document references | Supplied |
+| `AXIOM_HIVE_WORKFLOW_SOURCE.md` | Source archive preserving the supplied Axiom Hive workflow draft; not an approved specification | Source archive |
+| `AXIOM_HIVE_WORKFLOW_SPECIFICATION.md` | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control | Draft |
+| `AXIOM_HIVE_GAP_REGISTER.md` | Draft gap register with source links, closure criteria, owner placeholders, and approval status | Draft |
 | `SPEC_REPORT.md` | Complete consolidated design specification report | Supplied |
 | `GOVERNANCE.md` | Governance model, authority structure, and four-pillar audit | Supplied |
 | `ARCHITECTURE.md` | System role, execution model, module responsibilities, and state transitions | Supplied |
@@ -23,6 +26,7 @@
 | `schemas/` | Draft 2020-12 JSON Schemas for provenance, hypotheses, requirements, decisions, pipeline inputs, and release gates | Supplied |
 | `tests/` | Automated `unittest` suite verifying CERBERUS modules, JSON Schemas, and CLI | Supplied |
 | `PROJECT_REQUIREMENTS_ORCHESTRATION.md` | Draft requirements-collection and pre-code-generation review process | Supplied |
+| `AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md` | Draft Axiom Hive software workflow/product spec (desktop terminal, Agent, Automation Platform, Factories/Open Factory Spec); supplied body preserved verbatim | Supplied (draft) |
 | `AUDIT_PROCEDURE.md` | Pre-implementation and post-execution audit procedure | Supplied |
 | `DOCUMENTATION_STANDARD.md` | Documentation output standard, terminology, and prohibited content rules | Supplied |
 | `RELATIONSHIP_AUDIT.md` | Module interfaces, perimeter verification, and failure surfaces | Supplied |

@@ -8,6 +8,8 @@ import sys
 from pathlib import Path
 from typing import Any, Sequence
 
+MAX_JSON_INPUT_BYTES = 2 * 1024 * 1024  # 2 MiB safety limit for local CLI input
+
 from cerberus.gate import ReleaseGate
 from cerberus.models import (
     AFTag,
@@ -32,8 +34,16 @@ from cerberus.verification import (
 
 def _read_json_input(input_arg: str) -> Any:
     if input_arg == "-":
-        return json.load(sys.stdin)
+        raw = sys.stdin.buffer.read(MAX_JSON_INPUT_BYTES + 1)
+        if len(raw) > MAX_JSON_INPUT_BYTES:
+            raise ValueError(f"JSON input exceeds {MAX_JSON_INPUT_BYTES} byte limit.")
+        return json.loads(raw.decode("utf-8"))
     path = Path(input_arg)
+    if not path.exists() or not path.is_file():
+        raise ValueError(f"Input file not found: {path}")
+    size = path.stat().st_size
+    if size > MAX_JSON_INPUT_BYTES:
+        raise ValueError(f"JSON input exceeds {MAX_JSON_INPUT_BYTES} byte limit.")
     with path.open("r", encoding="utf-8") as handle:
         return json.load(handle)
 

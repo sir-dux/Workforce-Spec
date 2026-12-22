@@ -56,6 +56,7 @@
 | SCH-001 | schemas/ | json-schema-2020-12, operational-records, release-gate | 1.0 | Draft | — | 2026-12-21 creation |
 | SKL-001 | .agents/skills/cerberus/ | antigravity-skill, cerberus-tool, workflow-checklist | 1.0 | Draft | — | 2026-12-21 creation |
 | TST-001 | tests/ | automated-tests, unittest-suite | 1.0 | Draft | — | 2026-12-21 creation |
+| AHS-001 | AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md | axiom-hive-workflow, desktop-terminal, automation-platform, factories, open-factory-spec, draft-spec | 0.1 | Draft | — | 2026-12-22 creation |
 
 ## 2. Functional Tag Map
 
@@ -142,6 +143,12 @@
 | json-schema-2020-12 | Machine-readable Draft 2020-12 schemas | SCH-001 |
 | antigravity-skill | Workspace skill definition and tool helper | SKL-001 |
 | automated-tests | Standard-library unittest suite covering CERBERUS modules and CLI | TST-001 |
+| axiom-hive-workflow | Axiom Hive product/workflow draft specification (terminal, agent, automation, factories) | AHS-001 |
+| desktop-terminal | Interactive local terminal workflow surface described in supplied spec | AHS-001 |
+| automation-platform | Cloud/background agent trigger and run model described in supplied spec | AHS-001 |
+| factories | Factory workflow routing/review/measurement concept described in supplied spec | AHS-001 |
+| open-factory-spec | Open Factory Spec workflow definition reference (details not supplied) | AHS-001 |
+| draft-spec | Draft specification added for review; not approved or implemented | AHS-001 |
 
 ## 3. Change History Mapping
 
@@ -154,6 +161,7 @@
 | 2026-12-17 | RPO-001, AIR-001 | Creation of the AI-assisted project requirements orchestration draft and AI agent role definition | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-17 | RPT-001, KILO-001 | Registration of the specification report and data analysis agent in the component inventory; removal of the unresolved data-investigation skill dependency | Commander leadership (Grossi, McCullen) | Pending four-pillar audit |
 | 2026-12-21 | CED-001, CERB-001, SCH-001, SKL-001, TST-001 | Added CERBERUS design overview, Python 3.11+ package, Draft 2020-12 JSON schemas, workspace skill, unit tests, and updated repository docs | Administrator (approved implementation plan) | Pending four-pillar audit |
+| 2026-12-22 | AHS-001 | Added administrator-supplied Axiom Hive software workflow specification draft with repository metadata; supplied body preserved verbatim | Administrator (implementation requested) | Pending four-pillar audit |
 
 ## 4. Inventory Maintenance
 

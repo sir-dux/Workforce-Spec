@@ -26,6 +26,7 @@ The design is intended to:
 - [Architecture specification](ARCHITECTURE.md) — system role, modules, state transitions, and failure surfaces.
 - [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) — administrator authority, task handoffs, verification, and rollback requirements.
 - [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) — draft requirements-collection and pre-code-generation review process.
+- [Axiom Hive software workflow specification](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) — supplied draft workflow/product spec (terminal, agent, automation platform, factories/Open Factory Spec); not audited/approved.
 
 ## Design at a Glance
 
@@ -52,6 +53,7 @@ The design is intended to:
 | [CHRONOLOGICAL_INVENTORY.md](CHRONOLOGICAL_INVENTORY.md) | Component inventory and change history |
 | [AI_AGENT_ROLE_DEFINITION.md](AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, task handoffs, verification, and rollback requirements |
 | [PROJECT_REQUIREMENTS_ORCHESTRATION.md](PROJECT_REQUIREMENTS_ORCHESTRATION.md) | Draft requirements-collection and pre-code-generation review process |
+| [AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) | Supplied draft software workflow/product specification (verbatim body, unresolved items preserved) |
 | [REVIEW.md](REVIEW.md) | Existing review record |
 
 ## Governance Details

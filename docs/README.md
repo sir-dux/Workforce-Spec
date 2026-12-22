@@ -41,6 +41,9 @@ Final outputs are generated exclusively from verified input data, preventing spe
 | [roles-permissions.md](roles-permissions.md) | Roles as logical labels only — not authentication credentials or permission grants |
 | [supportive-feedback.md](supportive-feedback.md) | Feedback pattern when filebase documentation is absent |
 | [spec-updates.md](spec-updates.md) | Applying updates and improvements to meet revised specifications |
+| [axiom-hive-workflow-source.md](../AXIOM_HIVE_WORKFLOW_SOURCE.md) | Source archive of the supplied Axiom Hive workflow draft; not an approved specification |
+| [axiom-hive-workflow-specification.md](../AXIOM_HIVE_WORKFLOW_SPECIFICATION.md) | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control |
+| [axiom-hive-gap-register.md](../AXIOM_HIVE_GAP_REGISTER.md) | Draft gap register with source links, closure criteria, owner placeholders, and approval status |
 
 ## A-F Discussion Map (Summary)
 

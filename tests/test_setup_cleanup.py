@@ -1,10 +1,36 @@
 import os
+import shutil
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1] / 'setup-cerberus.sh'
+
+
+def _find_bash() -> str | None:
+    candidates = []
+    for env_name in ("BASH", "GIT_BASH"):
+        value = os.environ.get(env_name)
+        if value:
+            candidates.append(value)
+    candidates.extend(["bash", "sh"])
+    pf = os.environ.get("ProgramFiles", r"C:\Program Files")
+    candidates.extend([
+        str(Path(pf) / "Git" / "bin" / "bash.exe"),
+        str(Path(pf) / "Git" / "usr" / "bin" / "bash.exe"),
+    ])
+    for candidate in candidates:
+        exe = shutil.which(candidate) if not Path(candidate).is_absolute() else (candidate if Path(candidate).exists() else None)
+        if not exe:
+            continue
+        probe = subprocess.run([exe, "--version"], capture_output=True, text=True)
+        if probe.returncode == 0 and "bash" in ((probe.stdout or "") + (probe.stderr or "")).lower():
+            return exe
+    return None
+
+
+BASH = _find_bash()
 
 class SetupCleanupTests(unittest.TestCase):
     def setUp(self):
@@ -34,7 +60,9 @@ class SetupCleanupTests(unittest.TestCase):
         self.git('commit', '-qm', 'fixture')
 
     def run_setup(self):
-        return subprocess.run(['bash', str(self.source / 'setup-cerberus.sh'), str(self.target)],
+        if not BASH:
+            self.skipTest('bash not available on this system')
+        return subprocess.run([BASH, str(self.source / 'setup-cerberus.sh'), str(self.target)],
                               cwd=self.root, env=self.env, capture_output=True, text=True)
 
     def test_new_empty_target_removed_on_failure(self):

@@ -1,3 +1,4 @@
+import os
 import shlex
 import shutil
 import unittest
@@ -5,8 +6,11 @@ import unittest
 import test_setup_cleanup as cleanup
 
 
+@unittest.skipUnless(os.name != "nt", "POSIX shell/PATH shim test")
 class NonemptyFailureTests(unittest.TestCase):
     def test_new_target_with_data_is_preserved_after_archive_failure(self):
+        if not cleanup.BASH:
+            self.skipTest('bash not available on this system')
         fixture = cleanup.SetupCleanupTests()
         fixture.setUp()
         self.addCleanup(fixture.doCleanups)
@@ -27,7 +31,7 @@ class NonemptyFailureTests(unittest.TestCase):
             'exec ' + shlex.quote(real_git) + ' "$@"\n'
         )
         wrapper.chmod(0o755)
-        fixture.env['PATH'] = str(bin_dir) + ':' + fixture.env.get('PATH', '')
+        fixture.env['PATH'] = str(bin_dir) + os.pathsep + fixture.env.get('PATH', '')
         result = fixture.run_setup()
         self.assertNotEqual(result.returncode, 0, result.stdout)
         self.assertTrue(fixture.target.is_dir(), result.stderr)
