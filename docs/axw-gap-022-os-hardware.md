@@ -3,7 +3,8 @@
 **Gap ID:** AXW-GAP-022  
 **Gap Type:** Missing information  
 **Source:** §6.2 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register  
-**Status:** Open — Awaiting documentation and administrator review  
+**Status:** Open — Awaiting documentation and administrator review
+
 ---
 
 ## 1. Problem Statement
@@ -15,8 +16,8 @@ Supported operating systems and hardware requirements cannot be stated beyond th
 - **Platform constraints:** Any limitations on virtual environments, container environments, or remote access
 - **Version requirements:** Specific OS version requirements and end-of-life considerations
 
-**Why this matters:** Without documented OS/hardware requirements, users cannot determine:
-- Whether their environment is supported
+**Why this matters:** Without documented OS/hardware requirements, users cannot determine whether their environment is supported.
+
 ---
 
 ## 2. Proposed Resolution Framework
@@ -24,14 +25,39 @@ Supported operating systems and hardware requirements cannot be stated beyond th
 Per the five-step Axiom Hive information processing sequence:
 
 ### Step 1: Select
+
 - Terms to clarify: "operating system," "hardware requirements," "compatibility," "platform"
 - Map to Information Governance taxonomy without changing source records
 
 ### Step 2: Apply
+
 - Enforce vocabulary corrections supportively
 - Maintain neutral, non-authoritative tone
 
 ### Step 3: Configure
+
+No content was supplied for this step.
+
+### Step 4: Structure
+
+- Organize by platform type (Windows, macOS, Linux) and workflow type
+- Document supported combinations, minimum specs, version requirements
+- Preserve audit trail of platform decisions
+
+### Step 5: Generate
+
+- Produce output from verified information
+- Flag unresolved for administrator platform review
+- Supportive, non-authoritative tone
+
+**Required input/evidence:**
+
+- OS/hardware matrix with supported combinations
+- Minimum and recommended hardware specifications
+- Version requirements and compatibility notes
+- Virtual environment and container environment support
+- Display resolution and input method compatibility
+
 ---
 
 ## 3. Proposed OS and Hardware Model (Template)
@@ -73,6 +99,10 @@ Per the five-step Axiom Hive information processing sequence:
 | Remote access | SSH and firewall considerations | Cloud-agent, factory |
 | Input methods | Keyboard/mouse/touch support | Terminal operator, all |
 
+- Assign A-F category: **F/f** — Resolution & human authorization (requires platform decisions)
+- Also **B/b** — Related dependencies (connected to AXW-GAP-002, 023, 024, 027)
+- Also **A/a** — Initial topic & primary scope (runtime environment is foundational)
+
 ---
 
 ## 4. Decision Points for Administrator
@@ -95,6 +125,7 @@ Each decision requires recorded human authorization per Spec §6.2, §9, §13, �
 **Status:** Open — Awaiting administrator documentation of supported operating systems and hardware requirements.
 
 **Next steps toward closure:**
+
 1. Administrator provides documented OS/hardware matrix with supported combinations
 2. Documented requirements added to repository governance artifacts
 3. Terminal emulator specification (docs/terminal-emulator-specification.md) updated to reflect supported environments
@@ -103,6 +134,13 @@ Each decision requires recorded human authorization per Spec §6.2, §9, §13, �
 6. Installation and setup documentation updated to reference supported environments
 
 **Governance note:** This record is not platform specification. Closure requires recorded human decisions with OS/hardware matrix, minimum specifications, and approved environment lists per Spec §6.2, §9, §13, §15.
+
+**Links to related gaps:**
+
+- AXW-GAP-002 (Supported operating systems, hardware, and terminal installation requirements)
+- AXW-GAP-023 (Installation steps and version requirements across the platform)
+- AXW-GAP-027 (Supported tools, languages, and runtime environments)
+- AXW-GAP-024 (Agent CLI installation and command reference)
 
 ---
 
@@ -122,35 +160,5 @@ Each decision requires recorded human authorization per Spec §6.2, §9, §13, �
 | Date | Action | Authorized By | Decision Status |
 | ---- | ------ | ------------- | -------------- |
 | 2026-12-22 | Gap documentation created | AI support (no approval authority) | Open — Awaiting administrator documentation of OS/hardware requirements |
-- Assign A-F category: **F/f** — Resolution & human authorization (requires platform decisions)
-- Also **B/b** — Related dependencies (connected to AXW-GAP-002, 023, 024, 027)
-- Also **A/a** — Initial topic & primary scope (runtime environment is foundational)
-
-### Step 4: Structure
-- Organize by platform type (Windows, macOS, Linux) and workflow type
-- Document supported combinations, minimum specs, version requirements
-- Preserve audit trail of platform decisions
-
-### Step 5: Generate
-- Produce output from verified information
-- Flag unresolved for administrator platform review
-- Supportive, non-authoritative tone
-- What installation steps to expect
-- Whether upgrades or downgrades are needed
-- If there are platform-specific feature variations
 
 This gap directly affects the terminal emulator app specification and all workflow types that depend on a compatible runtime environment.
-
-**Required input/evidence:**
-- OS/hardware matrix with supported combinations
-- Minimum and recommended hardware specifications
-- Version requirements and compatibility notes
-- Virtual environment and container environment support
-- Display resolution and input method compatibility
-
-**Links to related gaps:**
-- AXW-GAP-002 (Supported operating systems, hardware, and terminal installation requirements)
-- AXW-GAP-023 (Installation steps and version requirements across the platform)
-- AXW-GAP-027 (Supported tools, languages, and runtime environments)
-- AXW-GAP-024 (Agent CLI installation and command reference)
-**Date:** 2026-12-22  

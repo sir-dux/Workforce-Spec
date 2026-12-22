@@ -3,7 +3,8 @@
 **Gap ID:** AXW-GAP-006  
 **Gap Type:** Missing information  
 **Source:** §4.3, §6.2, §11, §13 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register  
-**Status:** Open — Awaiting documentation and administrator review  
+**Status:** Open — Awaiting documentation and administrator review
+
 ---
 
 ## 1. Problem Statement
@@ -24,14 +25,39 @@ What run data is kept, how long it is retained, and how privacy and security are
 Per the five-step Axiom Hive information processing sequence:
 
 ### Step 1: Select
+
 - Terms to clarify: "data retention," "privacy," "security documentation," "retention period"
 - Map to Information Governance taxonomy without changing source records
 
 ### Step 2: Apply
+
 - Enforce vocabulary corrections supportively
 - Maintain privacy-focused, non-authoritative tone
 
 ### Step 3: Configure
+
+No content was supplied for this step.
+
+### Step 4: Structure
+
+- Organize by data type and workflow context
+- Document retention periods, privacy descriptions, security controls
+- Preserve audit trail of privacy decisions
+
+### Step 5: Generate
+
+- Produce output from verified information
+- Flag unresolved for privacy administrator review
+- Supportive, non-authoritative tone with clear risk acknowledgment
+
+**Required input/evidence:**
+
+- Data inventory (what data is collected, generated, stored)
+- Retention periods per data type
+- Privacy and security documentation
+- Incident or access-change procedures
+- Compliance scope and limitations
+
 ---
 
 ## 3. Proposed Data Retention and Privacy Model (Template)
@@ -74,6 +100,10 @@ Per the five-step Axiom Hive information processing sequence:
 | Privacy controls | Description of privacy handling | All systems | Annual review + upon change |
 | Incident procedures | Access-change and breach procedures | As applicable | As needed + quarterly drill |
 
+- Assign A-F category: **F/f** — Resolution & human authorization (requires privacy decisions)
+- Also **B/b** — Related dependencies (connected to AXW-GAP-005, 007, 027, 040)
+- Also **A/a** — Initial topic & primary scope (data retention is foundational to governance)
+
 ---
 
 ## 4. Decision Points for Administrator and Privacy Authorities
@@ -96,6 +126,7 @@ Each decision requires recorded human authorization. Privacy decisions may requi
 **Status:** Open — Awaiting privacy documentation and administrator decisions on data retention and privacy controls.
 
 **Next steps toward closure:**
+
 1. Privacy team/authority provides documentation on data inventory, retention periods, and privacy handling
 2. Administrator decisions recorded on the decision points above
 3. Documented controls added to repository governance artifacts
@@ -104,6 +135,13 @@ Each decision requires recorded human authorization. Privacy decisions may requi
 6. Privacy review and acceptance by appropriate authorities and legal counsel if PII is involved
 
 **Governance note:** This record is not privacy implementation. Closure requires recorded human decisions with controls documentation, approval methods, and authorized approvers per Spec §9, §11, §13, §15.
+
+**Links to related gaps:**
+
+- AXW-GAP-005 (Credential handling, storage, access, revocation)
+- AXW-GAP-007 (Network controls and external service access)
+- AXW-GAP-027 (Supported tools, languages, and runtime environments)
+- AXW-GAP-040 (Privacy and security page contents; no security or compliance claims)
 
 ---
 
@@ -123,29 +161,3 @@ Each decision requires recorded human authorization. Privacy decisions may requi
 | Date | Action | Authorized By | Decision Status |
 | ---- | ------ | ------------- | -------------- |
 | 2026-12-22 | Gap documentation created | AI support (no approval authority) | Open — Awaiting privacy documentation and administrator decisions |
-- Assign A-F category: **F/f** — Resolution & human authorization (requires privacy decisions)
-- Also **B/b** — Related dependencies (connected to AXW-GAP-005, 007, 027, 040)
-- Also **A/a** — Initial topic & primary scope (data retention is foundational to governance)
-
-### Step 4: Structure
-- Organize by data type and workflow context
-- Document retention periods, privacy descriptions, security controls
-- Preserve audit trail of privacy decisions
-
-### Step 5: Generate
-- Produce output from verified information
-- Flag unresolved for privacy administrator review
-- Supportive, non-authoritative tone with clear risk acknowledgment
-**Required input/evidence:**
-- Data inventory (what data is collected, generated, stored)
-- Retention periods per data type
-- Privacy and security documentation
-- Incident or access-change procedures
-- Compliance scope and limitations
-
-**Links to related gaps:**
-- AXW-GAP-005 (Credential handling, storage, access, revocation)
-- AXW-GAP-007 (Network controls and external service access)
-- AXW-GAP-027 (Supported tools, languages, and runtime environments)
-- AXW-GAP-040 (Privacy and security page contents; no security or compliance claims)
-**Date:** 2026-12-22  

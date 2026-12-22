@@ -3,7 +3,7 @@
 **Gap ID:** AXW-GAP-003  
 **Status:** Open — Awaiting administrator decision  
 **Source:** §4.2, §5.1, §9 — Axiom Hive Software Workflow Specification  
-**Date:** 2026-12-22  
+**Date:** 2026-12-22
 
 ---
 
@@ -14,9 +14,11 @@ It is unclear when approval is required, who may approve, and what permissions a
 **Required:** Approval flows, permission roles/scopes, denial/retry rules, audit records.
 
 **Decision points for administrator:**
+
 - Approval authority distribution
 - Approval thresholds/quorum
 - Denial handling procedures
+
 ---
 
 ## 1. Problem Statement
@@ -35,6 +37,25 @@ Without these controls, users cannot determine when review is required or what a
 ---
 
 ## 2. Proposed Framework (Template)
+
+No template content was supplied for this section.
+
+### 2.1 Processing Notes
+
+**Step 1: Select** — Clarify terms: "action approval," "land," "permission model," "approval flow"
+
+**Step 2: Apply** — Enforce vocabulary corrections supportively without authoritative tone
+
+**Step 3: Configure** — Assign A-F categories; this gap = F/f (Resolution & human authorization), B/b (Dependencies)
+
+**Step 4: Structure** — Organize with chronology preserved; document proposed controls
+
+**Step 5: Generate** — Produce output from verified information; flag unresolved for administrator
+
+- Audit requirements
+- Automatic vs. explicit approval
+- Denial consequences
+
 ---
 
 ## 3. Proposed Approval Control Model
@@ -59,24 +80,27 @@ Without these controls, users cannot determine when review is required or what a
 | Factory Coordinator | Factory workflow changes | Can pause workflow | Resume after concerns addressed |
 
 Per the five-step Axiom Hive information processing sequence:
+
 ### 3.3 Approval Flow Sequences
 
 **Local Interactive Workflow:**
+
 1. Agent proposes action → Person reviews → Person approves/denies → Action lands or rejected
 2. If denied: Agent re-plans or requests clarification
 3. If approved: Change lands; run records approval event
 
 **Cloud-Agent Workflow:**
+
 1. Trigger starts run → Cloud agent performs work → Run records progress → Person reviews output
 2. Approval points defined per trigger type
 3. Output (PR, report, transcript) → Person reviews → Accept/revise/reject
 
 **Factory Workflow:**
+
 1. Work item routed through stages → Each stage has designated reviewer → Stage approval required
 2. Changes tracked through Open Factory Spec
 3. Final adoption requires factory administrator approval
 
-**Step 1: Select** — Clarify terms: "action approval," "land," "permission model," "approval flow"
 ---
 
 ## 4. Decision Points for Administrator
@@ -95,17 +119,11 @@ Each decision requires recorded human authorization per Spec §9, §13, §15.
 ---
 
 ## 5. Current Status
----
-
-## 6. Change History
-
-| Date | Action | Authorized By | Decision Status |
-| ---- | ------ | ------------- | -------------- |
-| 2026-12-22 | Gap documentation created | AI support (no approval authority) | Open — Awaiting administrator decision |
 
 **Status:** Open — Awaiting administrator decisions on approval controls, permission models, and audit requirements.
 
 **Next steps toward closure:**
+
 1. Administrator provides decisions on the decision points above
 2. Documented approval flows recorded with specific roles, conditions, and sequences
 3. Permission model updated in repository governance documents
@@ -116,20 +134,17 @@ Each decision requires recorded human authorization per Spec §9, §13, §15.
 
 ---
 
-## 6. Bibliography
+## 6. Change History
+
+| Date | Action | Authorized By | Decision Status |
+| ---- | ------ | ------------- | -------------- |
+| 2026-12-22 | Gap documentation created | AI support (no approval authority) | Open — Awaiting administrator decision |
+
+---
+
+## 7. Bibliography
 
 - [AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md] — Spec sections §4.2, §5.1, §9
 - [AXIOM_HIVE_GAP_REGISTER.md] — Gap AXW-GAP-003
 - [AI_ROLE_CONFIGURATION_PLAN.md] — Documentation constraints
 - [FIVE-STEP-IMPLEMENTATION-SEQUENCE.md] — Processing pipeline
-
-**Step 2: Apply** — Enforce vocabulary corrections supportively without authoritative tone
-
-**Step 3: Configure** — Assign A-F categories; this gap = F/f (Resolution & human authorization), B/b (Dependencies)
-
-**Step 4: Structure** — Organize with chronology preserved; document proposed controls
-
-**Step 5: Generate** — Produce output from verified information; flag unresolved for administrator
-- Audit requirements
-- Automatic vs. explicit approval
-- Denial consequences
