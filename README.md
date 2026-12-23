@@ -2,9 +2,9 @@
 
 **Version:** 1.0
 **Status:** Draft
-**Scope:** Axiom Hive governance and supportive agent workflow documentation
+**Scope:** Axiom Hive governance, supportive agent workflow documentation, and CERBERUS reasoning implementation
 
-Workforce Spec defines a documentation-only design for a supportive, evidence-grounded agent workflow. It combines a planner/worker/reviewer task cycle with a five-step Axiom Hive governance pipeline.
+Workforce Spec defines a supportive, evidence-grounded agent workflow combining a planner/worker/reviewer task cycle with the five-step Axiom Hive governance pipeline and the CERBERUS Python engine (`cerberus/`), JSON Schemas (`schemas/`), and workspace skill (`.agents/skills/cerberus/`).
 
 The design is intended to:
 
@@ -27,6 +27,8 @@ The design is intended to:
 - [Architecture specification](ARCHITECTURE.md) - system role, modules, state transitions, and failure surfaces.
 - [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) - administrator authority, task handoffs, verification, and rollback requirements.
 - [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) - draft requirements-collection and pre-code-generation review process.
+- [Axiom Hive software workflow specification](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) - supplied workflow and product description; unresolved details remain draft.
+- [Axiom Hive workflow gap register](AXIOM_HIVE_GAP_REGISTER.md) - open questions, source links, and closure criteria.
 - [Commercialization readiness](COMMERCIALIZATION_READINESS.md) - proposed pilot-first evaluation path and unresolved rights and business decisions.
 
 ## Design at a Glance
@@ -38,8 +40,8 @@ The design is intended to:
 | Information taxonomies | The a-d structuring tags and A-F governance categories are separate systems. Any relationship between them is unresolved until approved. |
 | Evidence rule | Claims require verified input; assumptions and gaps remain explicit. |
 | Authorization rule | Human sign-off is required for consequential release packages. |
-| Data boundary | Documentation artifacts only; no runtime state is defined. |
-| Repository status | Documentation specification; no executable implementation or test suite. |
+| Data boundary | Documentation artifacts and local JSON records; no external service or credential store is defined. |
+| Repository status | Governance specification with Python 3.11+ CERBERUS package, Draft 2020-12 JSON Schemas, workspace skill, and `unittest` suite. |
 
 ## Core Documents
 
@@ -70,9 +72,20 @@ The detailed governance set is indexed in [docs/README.md](docs/README.md). Key 
 - [Integration points](docs/integration-points.md)
 - [Supportive response principles](docs/supportive-response-principles.md)
 - [AI assistant boundaries](docs/ai-assistant-boundaries.md)
+- [CERBERUS design overview](docs/cerberus-design.md)
 
 ## Current Status
 
-This repository is a draft specification. It contains no application code, runtime service, executable test suite, or machine-readable implementation of the governance pipeline.
+This repository includes the Axiom Hive governance specification alongside the Python 3.11+ standard-library **CERBERUS** package (`cerberus/`), Draft 2020-12 JSON Schemas (`schemas/`), Antigravity workspace skill (`.agents/skills/cerberus/`), and automated `unittest` suite (`tests/`).
 
-The complete report identifies unresolved authority-model tensions and future acceptance criteria. Review [SPEC_REPORT.md](SPEC_REPORT.md) before using the design as an implementation baseline.
+The complete report identifies authority-model alignment questions and acceptance criteria. Review [SPEC_REPORT.md](SPEC_REPORT.md) and [docs/cerberus-design.md](docs/cerberus-design.md) before using the design or engine for consequential release decisions.
+
+## Run CERBERUS Locally
+
+```powershell
+python -m unittest discover -s tests -p "test_*.py" -v
+python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json
+python -m cerberus validate-record --schema schemas/af-pipeline-record.schema.json --input .agents/skills/cerberus/examples/sample-session.json
+```
+
+The package uses the Python 3.11+ standard library. A passing local test run verifies the implementation behavior in this repository; it does not replace the required human review for a consequential release.

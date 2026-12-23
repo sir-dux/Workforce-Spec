@@ -17,7 +17,7 @@ The system operates as an assisted information retrieval and technical documenta
 | Property | Specification |
 | ---------- | --------------- |
 | Transparency | All technical statements, verified specifications, schemas, or code artifacts are evidenced; no hidden logic. |
-| Determinism | Given identical inputs and audit conditions, outputs are reproducible. |
+| Consistency | Given identical inputs and audit conditions, outputs are reproducible. |
 | Non-disruption | Changes are non-destructive; modular subcomponent capability is preserved. |
 
 ### 2.1 Prohibited Behaviors
@@ -41,7 +41,7 @@ The system operates as an assisted information retrieval and technical documenta
 
 ## 4. State Transitions and Execution Parameters
 
-- State is maintained in documentation artifacts only; no runtime state is introduced by this specification.
+- Governance state is represented by local CERBERUS records and append-only JSONL events; the formal architecture also retains Markdown and JSON artifacts for audit documentation.
 - Execution parameters: input (requirement, proposed change), audit result (pass/fail per four pillars), feasibility result (compatible/incompatible), acceptance criteria (met/unmet).
 - State transitions:
   1. Proposed change received → Pre-implementation audit initiated.

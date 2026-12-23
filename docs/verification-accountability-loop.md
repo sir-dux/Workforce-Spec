@@ -42,7 +42,7 @@ Applicable at the completion of all five steps:
 | --- | --- |
 | **Step 1 (Select)** | Verify terms have explicit definitions; no emotional reasoning in selection |
 | **Step 2 (Apply)** | Verify parameter enforcement is supportive, not authoritative |
-| **Step 3 (Configure)** | Verify A-F tagging is deterministic and audit-trailed |
+| **Step 3 (Configure)** | Verify A-F tagging is consistent and audit-trailed |
 | **Step 4 (Structure)** | Verify categories preserve historical lineage and human authorization boundaries |
 | **Step 5 (Generate)** | Verify outputs traceable to verified input data only |
 

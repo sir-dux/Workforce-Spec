@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Five-Step Pipeline Input Record",
+  "description": "Structured input contract for SELECT -> APPLY -> CONFIGURE -> STRUCTURE -> GENERATE processing.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["topic_id", "items"],
+  "properties": {
+    "topic_id": { "type": "string", "minLength": 1 },
+    "definitions": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "vocabulary_map": {
+      "type": "object",
+      "additionalProperties": { "type": "string" }
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "timestamp",
+          "source",
+          "original_wording",
+          "evidence_status",
+          "epistemic_type",
+          "af_tag"
+        ],
+        "properties": {
+          "id": { "type": "string", "minLength": 1 },
+          "timestamp": { "type": "string", "format": "date-time" },
+          "source": { "type": "string", "minLength": 1 },
+          "original_wording": { "type": "string", "minLength": 1 },
+          "separate_interpretation": { "type": "string" },
+          "evidence_status": {
+            "type": "string",
+            "enum": ["confirmed", "proposed", "assumed", "disputed", "unresolved"]
+          },
+          "epistemic_type": {
+            "type": "string",
+            "enum": [
+              "source_material",
+              "verified_finding",
+              "interpretation",
+              "hypothesis",
+              "recommendation"
+            ]
+          },
+          "af_tag": {
+            "type": "string",
+            "enum": ["A/a", "B/b", "C/c", "D/d", "E/e", "F/f", "A", "B", "C", "D", "E", "F", "a", "b", "c", "d", "e", "f"]
+          },
+          "terms": { "type": "array", "items": { "type": "string" } },
+          "parent_ids": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "hypotheses": { "type": "array", "items": { "type": "object" } },
+    "requirements": { "type": "array", "items": { "type": "object" } },
+    "decisions": { "type": "array", "items": { "type": "object" } }
+  }
+}

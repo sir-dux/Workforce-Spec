@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Provenance Entry",
+  "description": "Append-only chronological statement record preserving original wording separately from interpretation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "entry_id",
+    "timestamp",
+    "source",
+    "original_wording",
+    "separate_interpretation",
+    "evidence_status",
+    "epistemic_type",
+    "parent_ids"
+  ],
+  "properties": {
+    "entry_id": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "source": { "type": "string", "minLength": 1 },
+    "original_wording": { "type": "string", "minLength": 1 },
+    "separate_interpretation": { "type": "string" },
+    "evidence_status": {
+      "type": "string",
+      "enum": ["confirmed", "proposed", "assumed", "disputed", "unresolved"]
+    },
+    "epistemic_type": {
+      "type": "string",
+      "enum": [
+        "source_material",
+        "verified_finding",
+        "interpretation",
+        "hypothesis",
+        "recommendation"
+      ]
+    },
+    "parent_ids": {
+      "type": "array",
+      "items": { "type": "string", "minLength": 1 }
+    },
+    "author_role": { "type": "string", "minLength": 1 },
+    "af_tag": {
+      "type": ["string", "null"],
+      "enum": ["A/a", "B/b", "C/c", "D/d", "E/e", "F/f", null]
+    }
+  }
+}

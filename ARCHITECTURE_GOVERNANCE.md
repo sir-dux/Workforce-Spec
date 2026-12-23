@@ -50,7 +50,7 @@ Every output must pass:
 
 ## 3. Execution Model
 
-Execution is transparent, deterministic, and non-disruptive.
+Execution is transparent, consistent, and non-disruptive.
 
 - State transitions and execution parameters are traced before modification
 - Module interfaces are verified for coupling and data flow boundaries

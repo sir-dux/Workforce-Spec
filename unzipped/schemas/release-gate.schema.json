@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Release Gate Record",
+  "description": "Enforces release separation between analytical advisory outputs and human-authorized releases.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "package_id",
+    "release_state",
+    "four_pillar_audit",
+    "continuous_verification_passed",
+    "unresolved_hypotheses_excluded_from_conclusions",
+    "code_generation_ready",
+    "human_authorization"
+  ],
+  "properties": {
+    "package_id": { "type": "string", "minLength": 1 },
+    "release_state": {
+      "type": "string",
+      "enum": ["analytical_advisory", "approved_release", "rejected"]
+    },
+    "four_pillar_audit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["Safety", "Privacy", "Fairness", "Accuracy"],
+      "properties": {
+        "Safety": { "type": "string", "enum": ["Pass", "Fail"] },
+        "Privacy": { "type": "string", "enum": ["Pass", "Fail"] },
+        "Fairness": { "type": "string", "enum": ["Pass", "Fail"] },
+        "Accuracy": { "type": "string", "enum": ["Pass", "Fail"] }
+      }
+    },
+    "continuous_verification_passed": { "type": "boolean" },
+    "unresolved_hypotheses_excluded_from_conclusions": { "type": "boolean" },
+    "code_generation_ready": { "type": "boolean" },
+    "human_authorization": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authorized", "approver_name", "approver_role", "timestamp"],
+      "properties": {
+        "authorized": { "type": "boolean" },
+        "approver_name": { "type": "string" },
+        "approver_role": {
+          "type": "string",
+          "enum": ["administrator", "commander_leadership"]
+        },
+        "timestamp": { "type": "string", "format": "date-time" },
+        "signature_note": { "type": "string" }
+      }
+    }
+  }
+}

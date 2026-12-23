@@ -40,6 +40,12 @@
 | PDI-001 | PROJECT_DOCUMENTATION.json | project-documentation, setup, glossary, role-guidance | 1.0 | Draft | - | 2026-12-17 creation |
 | PIS-001 | PROJECT_IMPLEMENTATION_SCHEMA.json | json-schema, implementation-record, code-generation-gate | 1.0 | Draft | - | 2026-12-18 creation |
 | KILO-002 | .kilo/agent/kilocode.md | kilo-agent, repository-instructions | 1.0 | Implemented | - | 2026-12-17 creation |
+| CED-001 | docs/cerberus-design.md | cerberus-design, reasoning-controls, information-architecture, human-governance | 1.0 | Draft | - | 2026-12-21 creation |
+| CERB-001 | cerberus/ | cerberus-runtime, provenance, continuous-verification, release-gate | 1.0 | Implemented | - | 2026-12-21 creation |
+| SCH-001 | schemas/ | json-schema-2020-12, operational-records, release-gate | 1.0 | Implemented | - | 2026-12-21 creation |
+| SKL-001 | .agents/skills/cerberus/ | antigravity-skill, cerberus-tool, workflow-checklist | 1.0 | Implemented | - | 2026-12-21 creation |
+| TST-001 | tests/ | automated-tests, unittest-suite | 1.0 | Implemented | - | 2026-12-21 creation |
+| AHS-001 | AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md | axiom-hive-workflow, desktop-terminal, automation-platform, factories, open-factory-spec, draft-spec | 0.1 | Draft | - | 2026-12-22 creation |
 
 ## 2. Functional Tag Map
 
@@ -50,7 +56,7 @@
 | audit-pillars | Safety, Privacy, Fairness, Accuracy | GOV-001, AUD-001 |
 | repo-verification | Referenced repository access status and verified facts | GOV-001, REL-001, CHRONOLOGICAL_INVENTORY.md, ARCHITECTURE.md |
 | architecture | System role, execution model, module map | ARC-001 |
-| execution-model | Transparent, deterministic, non-disruptive | ARC-001 |
+| execution-model | transparent, consistent, non-disruptive | ARC-001 |
 | modules | Module responsibilities and boundaries | ARC-001, REL-001 |
 | repo-integration | Referenced repository integration notes | ARC-001, ARCHITECTURE.md |
 | audit-procedure | Pre-implementation audit sequence | AUD-001 |
@@ -97,7 +103,7 @@
 | evidence-differentiation | Direct and indirect evidence mapped separately | DOC-007 |
 | information-governance | Dynamic structuring and tagging framework | DOC-008 |
 | a-f-map | Six-tier A-F discussion map | DOC-008 |
-| tagging | Deterministic A-F tagging | DOC-008 |
+| tagging | Consistent A-F tagging | DOC-008 |
 | quick-reference | Agent self-check questions | DOC-009 |
 | stop-conditions | Immediate stop and rework conditions | DOC-009 |
 | integration | Axiom Hive + MM Model + A-F interaction | DOC-010 |
@@ -129,6 +135,18 @@
 | json-schema | Draft-07 implementation configuration schema | PIS-001 |
 | code-generation-gate | Approval and approver record for implementation | PIS-001 |
 | kilo-agent | Kilo-specific repository instructions | KILO-002 |
+| cerberus-runtime | Python 3.11+ CERBERUS engine, provenance ledger, and CLI | CERB-001 |
+| continuous-verification | Per-step six-check verification across the five-step pipeline | CERB-001 |
+| release-gate | Separation between analytical advisory output and human-approved release | CERB-001, SCH-001 |
+| json-schema-2020-12 | Machine-readable Draft 2020-12 governance schemas | SCH-001 |
+| antigravity-skill | Workspace skill definition and tool helper | SKL-001 |
+| automated-tests | Standard-library unittest suite covering CERBERUS modules and CLI | TST-001 |
+| axiom-hive-workflow | Axiom Hive product/workflow draft specification | AHS-001 |
+| desktop-terminal | Interactive local terminal workflow surface described in supplied spec | AHS-001 |
+| automation-platform | Cloud/background agent trigger and run model described in supplied spec | AHS-001 |
+| factories | Factory workflow routing/review/measurement concept described in supplied spec | AHS-001 |
+| open-factory-spec | Open Factory Spec workflow definition reference; details not supplied | AHS-001 |
+| draft-spec | Draft specification; not approved or implemented | AHS-001 |
 
 ## 3. Change History Mapping
 
@@ -143,6 +161,9 @@
 | 2026-12-17 | RPO-001, RCD-001, DOC-003, DOC-008, ACY-001, RPT-001 | Added status conventions, separate a-d/A-F taxonomy guidance, proposed record structures, ambiguity register, and implementation acceptance criteria; corrected unsupported deterministic-tag and exactly-one-tag claims | Pending administrator approval | Pending four-pillar audit |
 | 2026-12-18 | COM-001 | Created and revised the proposed pilot-first commercialization readiness plan, including rights and four-pillar safeguards; no license or agreement selected | Pending administrator approval | Pending rights review |
 | 2026-12-18 | AGT-001, PLAN-001, PDI-001, PIS-001, KILO-002, GOV-001, ARC-001, AUD-001, DOC-001, ARCG-001, REL-001, REV-001 | Corrected encoding, synchronized omitted component records, and separated final human authority from advisory AI support | Grossi final human authority; pending recorded approval | Pending four-pillar audit |
+| 2026-12-21 | CED-001, CERB-001, SCH-001, SKL-001, TST-001 | Added CERBERUS design overview, Python package, JSON schemas, workspace skill, and automated tests | Approval record not supplied here | Pending four-pillar audit |
+| 2026-12-22 | AHS-001 | Added supplied Axiom Hive workflow specification draft; unresolved items retained | Administrator-supplied material; approval not implied | Pending four-pillar audit |
+| 2026-12-23 | RCD-001, RPT-001, ARC-001, STU-001, DOC-002, CED-001 | Updated public status, setup reference, and architecture descriptions to distinguish the local implementation from unimplemented product components | Administrator request; separate approval record not supplied | Documentation validation passed |
 
 ## 4. Inventory Maintenance
 

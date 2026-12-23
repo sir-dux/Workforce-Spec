@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Stage 5 Review Package",
+  "description": "Pre-code-generation review package assembling chronological statements, separate tag buckets, open questions, requirements, decisions, language findings, and release-gate status.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "package_version",
+    "generated_at",
+    "project_name",
+    "project_status",
+    "release_state",
+    "code_generation_ready",
+    "gate_definition_status",
+    "statements",
+    "structuring_buckets",
+    "governance_buckets",
+    "requirements",
+    "questions",
+    "assumptions",
+    "conflicts",
+    "dependencies",
+    "decisions",
+    "risks",
+    "evidence_gaps",
+    "unresolved_items",
+    "language_findings",
+    "empty_categories",
+    "source_index",
+    "blockers"
+  ],
+  "properties": {
+    "package_version": { "type": "string", "minLength": 1 },
+    "generated_at": { "type": "string", "minLength": 1 },
+    "project_name": { "type": "string" },
+    "project_status": { "type": "string", "minLength": 1 },
+    "release_state": {
+      "type": "string",
+      "enum": ["analytical_advisory", "approved_release", "rejected"]
+    },
+    "code_generation_ready": { "type": "boolean" },
+    "gate_definition_status": {
+      "type": "string",
+      "enum": ["defined", "unresolved"]
+    },
+    "statements": { "type": "array", "items": { "type": "object" } },
+    "structuring_buckets": { "type": "object" },
+    "governance_buckets": { "type": "object" },
+    "requirements": { "type": "array", "items": { "type": "object" } },
+    "questions": { "type": "array", "items": { "type": "object" } },
+    "assumptions": { "type": "array", "items": { "type": "object" } },
+    "conflicts": { "type": "array", "items": { "type": "object" } },
+    "dependencies": { "type": "array", "items": { "type": "object" } },
+    "decisions": { "type": "array", "items": { "type": "object" } },
+    "risks": { "type": "array", "items": { "type": "object" } },
+    "evidence_gaps": { "type": "array", "items": { "type": "object" } },
+    "unresolved_items": { "type": "array", "items": { "type": "object" } },
+    "language_findings": { "type": "array", "items": { "type": "object" } },
+    "empty_categories": { "type": "array", "items": { "type": "string" } },
+    "source_index": { "type": "object" },
+    "blockers": { "type": "array", "items": { "type": "string" } }
+  }
+}

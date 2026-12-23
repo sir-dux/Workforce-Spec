@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Competing Hypothesis Record",
+  "description": "Tracks an individual hypothesis with supporting evidence, non-supporting evidence, limitations, alternatives, risks, and mitigations.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "hypothesis_id",
+    "topic_id",
+    "statement",
+    "supporting_evidence",
+    "non_supporting_evidence",
+    "limitations",
+    "alternatives",
+    "risks",
+    "mitigations",
+    "evidence_status"
+  ],
+  "properties": {
+    "hypothesis_id": { "type": "string", "minLength": 1 },
+    "topic_id": { "type": "string", "minLength": 1 },
+    "statement": { "type": "string", "minLength": 1 },
+    "supporting_evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["direct", "indirect"],
+      "properties": {
+        "direct": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+        "indirect": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "non_supporting_evidence": { "type": "array", "items": { "type": "string" } },
+    "limitations": { "type": "array", "items": { "type": "string" } },
+    "alternatives": { "type": "array", "items": { "type": "string" } },
+    "risks": { "type": "array", "items": { "type": "string" } },
+    "mitigations": { "type": "array", "items": { "type": "string" } },
+    "missing_data": { "type": "array", "items": { "type": "string" } },
+    "evidence_status": {
+      "type": "string",
+      "enum": ["confirmed", "proposed", "assumed", "disputed", "unresolved"]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+Workforce Spec codebase supply
+=============================
+
+Repository: Workforce Spec
+HEAD: b48dff69efd05117bcb819afa4444c8a08d5162b
+Commit date (UTC): 2026-12-22T15:54:50-05:00
+Build date (UTC): 2026-12-22T21:10:18.793174+00:00
+Python: 3.15.3 (CPython)
+Platform: Windows-11-10.0.26300-SP0
+
+Archive: Workforce-Spec-codebase-2026-12-22.zip
+Archive SHA-256: 65fdfe2464f417e47c6e2d85d26d3570a4614da9fc737db129cdfc6ecdd61847
+Included tracked files: 139
+Total included bytes: 738272
+Excluded tracked files: 23
+
+Exclusions:
+- __pycache__ directories and *.pyc files
+- .kilo/plans/**
+- .kilo2/**
+- supplied-codebase/**
+- Untracked non-ignored files (tracked-only delivery rule)
+
+Untracked non-ignored files excluded:
+- docs/terminal-emulator-specification-v1.0-draft2.md
+- docs/terminal-emulator-specification.md
+
+This archive is a source snapshot of tracked files. It is not a git repository,
+not a release, and not human authorization. It contains no secrets by design;
+review still applies.

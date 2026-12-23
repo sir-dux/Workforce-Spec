@@ -9,7 +9,9 @@
 
 This report defines the complete current design represented by the Workforce Spec repository. It consolidates the system role, agent task cycle, five-step governance pipeline, evidence controls, audit procedure, output rules, and documentation relationships into one specification.
 
-This repository currently contains documentation only. It does not contain a runtime implementation, executable service, or automated test suite.
+The repository contains governance documentation plus a local, standard-library Python implementation of CERBERUS. The implementation includes provenance and governance records, JSON Schema validation, a five-step pipeline, release gating, a CLI, and an automated `unittest` suite.
+
+It does not by itself implement the full Axiom Hive product described in the supplied workflow documents. Terminal application, automation-host, factory, credential, and infrastructure requirements remain draft or unresolved where no implementation evidence is supplied.
 
 ## 2. Design Summary
 
@@ -64,7 +66,7 @@ It must not:
 
 ## 5. Architecture
 
-The architecture is documentation-centered. All state, evidence, decisions, and audit results are represented in Markdown artifacts. No runtime state is introduced.
+The architecture combines governance documentation with local runtime records. CERBERUS persists governance state in append-only JSONL events and exposes structured JSON review artifacts; Markdown documents remain the public design and audit record.
 
 | Module | Responsibility | Boundary |
 | -------- | ---------------- | ---------- |
@@ -81,16 +83,17 @@ Modules are loosely coupled through shared terminology and documentation referen
 
 ## 6. Data and Perimeter
 
-The design has a documentation-only data boundary:
+The governance design has a local, file-based data boundary:
 
-- Inputs are requirements, proposed changes, repository files, and verified specifications.
-- Intermediate state is represented by audit records and structured documentation.
-- Outputs are analytical support, specifications, audit summaries, or proposed changes.
+- Inputs are requirements, proposed changes, repository files, JSON records, and verified specifications.
+- Intermediate state is represented by local JSON/JSONL records and structured documentation.
+- CERBERUS outputs analytical support, review packages, validation reports, specifications, audit summaries, or proposed changes.
+- The implemented governance store persists state in a local append-only JSONL file. It does not define a remote database or external credential store.
 - Sensitive personal data, credentials, and unauthorized internal system exposure must not cross the boundary.
 - External repositories are read-only reference sources.
 - Inaccessible or unverified repositories are excluded from technical claims.
 
-No runtime state, database, service endpoint, secret storage, or executable component is defined by the current design.
+CERBERUS is an executable local Python package, and `minimal_service/` contains a small local HTTP service. The repository does not define a remote database, external credential store, or production deployment for the complete Axiom Hive product.
 
 ## 7. Agent Task Cycle
 
@@ -355,30 +358,30 @@ Repository status is an external fact that can change. The specification should 
 
 ## 19. Current Design Status
 
-The repository is a documentation specification, not an implemented system.
+The repository is both a governance specification and a local CERBERUS implementation.
 
-Current limitations:
+Current implementation status:
 
-- No executable runtime exists.
-- No automated test suite exists.
-- No test target or acceptance harness is defined.
-- No machine-readable schema implements the A-F taxonomy.
-- No runtime persistence implements the audit state transitions.
-- No authorization mechanism implements the human sign-off gate.
+- Python 3.11+ standard-library modules implement models, provenance, hypotheses, verification, the five-step pipeline, review packages, schema validation, the CLI, and release gating.
+- Append-only JSONL persistence implements local governance history and record reconstruction.
+- Automated `unittest` coverage verifies the implemented store, pipeline, schemas, CLI controls, and release checks.
+- Draft 2020-12 JSON Schemas implement the governance records and review artifacts.
+- The release gate separates analytical output from approved release or code-generation readiness and requires explicit human authorization metadata.
+- The Axiom Hive terminal, automation host, factory runtime, infrastructure controls, credentials, and security deployment are not implemented as a complete product in this repository.
 - Repository status and external facts require periodic re-verification.
 
-The design should remain Draft until the repository resolves the governance tensions described below and defines executable acceptance checks.
+The governance design should remain Draft until the repository resolves the authority tensions described below and the designated human authority approves consequential use.
 
 ## 20. Governance Tensions Requiring Resolution
 
 The current documentation contains overlapping authority models:
 
-- `GOVERNANCE.md` and `ARCHITECTURE_GOVERNANCE.md` use different leadership labels for the same authority model.
+- Current governance documents identify Nicholas M. Grossi as final human authority and Caden McCullen as a historical community reference; older records may retain historical labels that must not be treated as separate approval authority.
 - `docs/agent-cycle.md`, `docs/role-authority-safeguards.md`, and the five-step documents require a strictly non-authoritative, supportive role.
-- `AUDIT_PROCEDURE.md` requires commander authorization for implementation paths.
+- The audit procedure and implementation records require explicit human review and approval before consequential release.
 - The task-cycle documents define human authorization separately from planner, worker, and reviewer labels.
 
-The design should explicitly define which authority model applies to each operation, while preserving:
+Remaining documentation should consistently apply the current authority model, while preserving:
 
 - Human authorization for consequential decisions.
 - No task-role credential escalation.
@@ -391,7 +394,7 @@ An implementation of this design should be accepted only when:
 
 1. The authority model is documented without contradictions.
 2. Every pipeline step has a measurable test.
-3. A-F tags are assigned by deterministic, reviewed rules.
+3. A-F tags are assigned by consistent, reviewed rules.
 4. Evidence traceability is preserved in machine-readable records.
 5. Human authorization is enforced before consequential release.
 6. Role labels cannot grant permissions or credentials.
@@ -402,11 +405,11 @@ An implementation of this design should be accepted only when:
 
 ## 22. Release Recommendation
 
-The current design is suitable as a complete documentation specification and review baseline. It is not ready for runtime implementation or autonomous release because:
+The repository provides a local CERBERUS implementation and a documentation baseline. It is not a complete Axiom Hive product or a production-readiness certification because:
 
-- No executable acceptance harness exists.
-- The authority model contains unresolved tensions.
-- Audit and authorization gates are descriptive rather than enforced.
-- The repository's review records do not yet align with all current files.
+- Unit tests and local release checks exist, but they do not cover every governance requirement or external product workflow end to end.
+- The CERBERUS release gate checks supplied audit results and human authorization metadata; it does not authorize deployment or replace human review.
+- The full terminal, cloud automation, and factory product components are not implemented here.
+- Four-pillar review and administrator approval for consequential use remain required.
 
-The next step is to resolve the authority model, add executable acceptance checks, and update the chronological inventory and review record to match the full current file set.
+The next work is to maintain traceability and record human review outcomes before any consequential release.

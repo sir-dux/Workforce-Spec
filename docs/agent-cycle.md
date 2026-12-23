@@ -23,7 +23,7 @@ Roles are **task labels**, not identity credentials. They describe what a step i
 
 ## Axiom Hive Governance Integration
 
-The task cycle also follows the Axiom Hive governance framework. The framework applies a deterministic five-step implementation sequence and uses the A-F taxonomy to preserve evidence, scope, and human oversight.
+The task cycle also follows the Axiom Hive governance framework. The framework applies a consistent five-step implementation sequence and uses the A-F taxonomy to preserve evidence, scope, and human oversight.
 
 The framework has two interacting parts:
 
@@ -51,7 +51,7 @@ information-structuring tags is unresolved until approved:
 | ----- | ---------- | --------- |
 | A/a | Initial Topic & Primary Scope | Define the core requirement and operational boundaries. |
 | B/b | Related Dependencies | Map contextual boundaries and technical constraints. |
-| C/c | Continuation & Detailed Content | Capture sequential iterations and detailed body text. |
+| C/c | Continuation & Detailed Content | Records sequential iterations and detailed body text. |
 | D/d | Referenced Baseline | Preserve historical information and evidence. |
 | E/e | Consolidation & Comparison | Cross-reference option metrics and evaluation findings. |
 | F/f | Resolution & Human Authorization | Formulate bounded recommendations awaiting human sign-off. |

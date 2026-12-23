@@ -1,0 +1,65 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Requirement Record",
+  "description": "Operational requirement record preserving original wording, separate interpretation, evidence status, and administrator approval.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "identifier",
+    "original_wording",
+    "source",
+    "date",
+    "organized_statement",
+    "separate_interpretation",
+    "evidence_status",
+    "epistemic_type",
+    "rationale",
+    "related_questions",
+    "dependencies",
+    "verification_method",
+    "approval_status"
+  ],
+  "properties": {
+    "identifier": { "type": "string", "pattern": "^FR-[0-9]+$" },
+    "original_wording": { "type": "string", "minLength": 1 },
+    "source": { "type": "string", "minLength": 1 },
+    "date": { "type": "string", "format": "date" },
+    "organized_statement": { "type": "string", "minLength": 1 },
+    "separate_interpretation": { "type": "string" },
+    "evidence_status": {
+      "type": "string",
+      "enum": ["confirmed", "proposed", "assumed", "disputed", "unresolved"]
+    },
+    "epistemic_type": {
+      "type": "string",
+      "enum": [
+        "source_material",
+        "verified_finding",
+        "interpretation",
+        "hypothesis",
+        "recommendation"
+      ]
+    },
+    "rationale": { "type": "string", "minLength": 1 },
+    "related_questions": { "type": "array", "items": { "type": "string" } },
+    "dependencies": { "type": "array", "items": { "type": "string" } },
+    "verification_method": { "type": "string" },
+    "approval_status": {
+      "type": "string",
+      "enum": ["pending", "admin_approved", "rejected", "deferred"]
+    },
+    "conflicts": { "type": "array", "items": { "type": "string" } },
+    "evidence_references": { "type": "array", "items": { "type": "string" } },
+    "source_statement_ids": { "type": "array", "items": { "type": "string" } },
+    "approval_record": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "required": ["approver", "approval_method", "approved_at"],
+      "properties": {
+        "approver": { "type": "string", "minLength": 1 },
+        "approval_method": { "type": "string", "minLength": 1 },
+        "approved_at": { "type": "string", "minLength": 1 }
+      }
+    }
+  }
+}

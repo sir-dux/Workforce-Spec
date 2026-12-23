@@ -117,7 +117,7 @@ Information categorized using the six-tier A-F discussion map:
 - [ ] No categories created that circumvent human authorization gate (F/f)
 - [ ] E/e (Consolidation) and F/f (Resolution) tags require human verification
 
-**Step-Specific Verification:** Verify A-F tagging is deterministic and audit-trailed.
+**Step-Specific Verification:** Verify A-F tagging is consistent and audit-trailed.
 
 ---
 

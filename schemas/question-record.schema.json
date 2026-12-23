@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CERBERUS Question Record",
+  "description": "Ambiguity-register question record tracking open, answered, and deferred clarification questions.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "identifier",
+    "question_text",
+    "related_ids",
+    "reason",
+    "answer",
+    "answer_source",
+    "answer_date",
+    "status",
+    "resulting_changes"
+  ],
+  "properties": {
+    "identifier": { "type": "string", "pattern": "^Q-[0-9]+$" },
+    "question_text": { "type": "string", "minLength": 1 },
+    "related_ids": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "reason": { "type": "string", "minLength": 1 },
+    "answer": { "type": "string" },
+    "answer_source": { "type": "string" },
+    "answer_date": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["open", "answered", "deferred"]
+    },
+    "resulting_changes": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+  }
+}

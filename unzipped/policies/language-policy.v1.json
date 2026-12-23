@@ -1,0 +1,38 @@
+{
+  "policy_id": "LP-1",
+  "version": "1.0",
+  "status": "proposed",
+  "source": "Information Structuring and Requirements Governance Technical Specification (v0.1, 2026-12-17) and JSON_SCHEMAS_STATUS.md",
+  "note": "Language checks report findings without altering or deleting original source wording.",
+  "restricted_terms": [
+    "ingest",
+    "ingested",
+    "ingesting",
+    "ingestion",
+    "probabilistic",
+    "deterministic",
+    "descriptive characteristics",
+    "capture",
+    "captured",
+    "capturing"
+  ],
+  "preferred_verbs": [
+    "records",
+    "organizes",
+    "updates",
+    "consolidates",
+    "references",
+    "checks",
+    "lists"
+  ],
+  "check_fields": [
+    "organized_statement",
+    "separate_interpretation",
+    "statement",
+    "rationale",
+    "question_text",
+    "answer",
+    "reason"
+  ],
+  "source_wording_read_only": true
+}
