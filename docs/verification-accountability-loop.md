@@ -1,4 +1,4 @@
-# Verification & Accountability Loop (Cross-Cutting)
+﻿# Verification & Accountability Loop (Cross-Cutting)
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 

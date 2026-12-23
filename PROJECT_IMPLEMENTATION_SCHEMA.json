@@ -1,0 +1,62 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ProjectImplementationConfig",
+  "type": "object",
+  "properties": {
+    "projectId": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": ["pending", "unresolved", "approved", "in_progress", "completed"]
+    },
+    "authority": {
+      "type": "object",
+      "properties": {
+        "finalApproval": {
+          "type": "string",
+          "default": "Grossi"
+        },
+        "assistantRole": {
+          "type": "string",
+          "default": "advisory"
+        }
+      },
+      "required": ["finalApproval", "assistantRole"]
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "status": {
+            "type": "string"
+          }
+        },
+        "required": ["id", "description", "status"]
+      }
+    },
+    "codeGenerationGate": {
+      "type": "object",
+      "properties": {
+        "approved": {
+          "type": "boolean"
+        },
+        "approver": {
+          "type": "string"
+        }
+      },
+      "required": ["approved"]
+    }
+  },
+  "required": ["projectId", "version", "status", "authority", "requirements", "codeGenerationGate"]
+}

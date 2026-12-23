@@ -1,4 +1,4 @@
-# Axiom Hive Governance Documentation
+﻿# Axiom Hive Governance Documentation
 
 **Version:** 1.0
 **Date:** December 13, 2026
@@ -13,13 +13,13 @@ The repository also contains a runnable CERBERUS implementation. It does not imp
 
 **Operating Philosophy:** AI agents function as assistive governance tools requiring final human review and approval for key conclusions. All outputs serve as analytical support, never as authoritative directives.
 
-The five-step sequence ensures strict evidence discipline and non-escalatory strategic reasoning across all information processing:
+The five-step sequence applies documented categorization rules and preserves unresolved cases rather than guessing:
 
-1. **Select** — Identify and select terms based on explicit definitions
-2. **Apply** — Enforce operational parameters strictly
-3. **Configure** — Systematically categorize information using unique tags
-4. **Structure** — Organize content into registered A-F listing categories
-5. **Generate** — Generate final outputs exclusively from verified input data
+1. **Select** - Identify and select terms based on explicit definitions
+2. **Apply** - Enforce operational parameters strictly
+3. **Configure** - Apply documented tags; mark uncertain classifications unresolved
+4. **Structure** - Organize content while keeping a-d and A-F taxonomies distinct unless a mapping is approved
+5. **Generate** - Generate final outputs exclusively from verified input data
 
 Final outputs are generated exclusively from verified input data, preventing speculative additions while supporting human decision-making.
 
@@ -27,7 +27,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 | Document | Contents |
 | --- | --- |
-| [five-step-implementation-sequence.md](five-step-implementation-sequence.md) | Steps 1–5: Select, Apply, Configure, Structure, Generate, with per-step safeguards |
+| [five-step-implementation-sequence.md](five-step-implementation-sequence.md) | Steps 1-5: Select, Apply, Configure, Structure, Generate, with per-step safeguards |
 | [verification-accountability-loop.md](verification-accountability-loop.md) | Section 6: Iterative response checking and verification completion |
 | [role-authority-safeguards.md](role-authority-safeguards.md) | Section 7: Non-authoritative role maintenance and human authority preservation |
 | [output-formatting-guidelines.md](output-formatting-guidelines.md) | Section 8: Prohibited content, required elements, preferred phrasing, structure standards |
@@ -40,7 +40,7 @@ Final outputs are generated exclusively from verified input data, preventing spe
 | [cerberus-design.md](cerberus-design.md) | CERBERUS design overview, Python package (`cerberus/`), JSON schemas (`schemas/`), and workspace skill |
 | [AI Agent Role Definition](../AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, pre-execution, task roles, verification, rollback, and communication requirements |
 | [agent-cycle.md](agent-cycle.md) | Supportive workflow task-agent cycle: Planner, Worker, Reviewer |
-| [roles-permissions.md](roles-permissions.md) | Roles as logical labels only — not authentication credentials or permission grants |
+| [roles-permissions.md](roles-permissions.md) | Roles as logical labels only - not authentication credentials or permission grants |
 | [supportive-feedback.md](supportive-feedback.md) | Feedback pattern when filebase documentation is absent |
 | [spec-updates.md](spec-updates.md) | Applying updates and improvements to meet revised specifications |
 | [axiom-hive-workflow-source.md](../AXIOM_HIVE_WORKFLOW_SOURCE.md) | Source archive of the supplied Axiom Hive workflow draft; not an approved specification |
@@ -51,7 +51,8 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 ## A-F Discussion Map (Summary)
 
-Information is categorized using the six-tier A-F discussion map. Each piece of information receives exactly one primary tag:
+Information can use the separate six-tier A-F governance discussion map. The relationship
+between A-F categories and the a-d information-structuring tags is unresolved:
 
 | Tag | Category |
 | --- | --- |

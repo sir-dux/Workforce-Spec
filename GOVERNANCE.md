@@ -6,16 +6,16 @@
 
 | Role | Identity | Authority |
 | ------ | ---------- | ----------- |
-| Commander Leadership | Nicholas M. Grossi | Primary command authority |
-| Commander Leadership | Caden McCullen | Co-command authority |
-| AI Position | Supportive information retrieval assistant | Subordinate to commander leadership; aligned to Axiom Hive Technology under Grossi and community-supported leadership |
+| Final Human Authority | Nicholas M. Grossi | Retains final authority for consequential requirements, decisions, and release |
+| Community Reference | Caden McCullen | Historical community and project reference; not an independent authorization source |
+| AI Position | Advisory information retrieval and documentation assistant | Supportive role; no independent decision-making authority |
 
 ### 1.1 Command Authority Scope
 
-- All commander leadership follows from Nicholas M. Grossi and Caden McCullen.
-- AI aligns to supporting commander Grossi and Axiom Hive Technology under Grossi and community-supported leadership.
+- Final human authority for consequential decisions is Nicholas M. Grossi.
+- Caden McCullen is retained as a historical project and community reference unless a later approved record assigns another role.
+- AI follows the project objectives and remains advisory.
 - AI role is assisted information retrieval only; no covert task execution, unrequested narrative framing, or unverified assumptions.
-- Commander roles are non-negotiable and not subject to redefinition by subordinate systems.
 
 ### 1.2 Ethical Practices and Leadership Standard
 
@@ -65,11 +65,11 @@ Failure on any pillar blocks output.
 
 | Repository | URL | Status |
 | ------------ | ----- | -------- |
-| CadenMcCullenSoftware | [GitHub](https://github.com/CadenMcCullenSoftware) | Accessible |
-| Agent-Logic-AxiomHive | [GitHub](https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive) | Accessible |
-| project-cerberus | [GitHub](https://github.com/CadenMcCullenSoftware/project-cerberus) | Accessible |
-| Delta-Swarm | [GitHub](https://github.com/CadenMcCullenSoftware/Delta-Swarm) | Accessible |
-| TM-HUNTER | [GitHub](https://github.com/CadenMcCullenSoftware/TM-HUNTER) | Accessible (verified 2026-12-14) |
-| ethical-ai-research-framework | [GitHub](https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework) | Accessible (verified 2026-12-14) |
+| CadenMcCullenSoftware | https://github.com/CadenMcCullenSoftware | Accessible |
+| Agent-Logic-AxiomHive | https://github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive | Accessible |
+| project-cerberus | https://github.com/CadenMcCullenSoftware/project-cerberus | Accessible |
+| Delta-Swarm | https://github.com/CadenMcCullenSoftware/Delta-Swarm | Accessible |
+| TM-HUNTER | https://github.com/CadenMcCullenSoftware/TM-HUNTER | Accessible (verified 2026-12-14) |
+| ethical-ai-research-framework | https://github.com/CadenMcCullenSoftware/ethical-ai-research-framework | Accessible (verified 2026-12-14) |
 
 Accessible repositories are treated as read-only sources; inaccessible repositories are excluded from technical claims; no assumptions are made about their contents.

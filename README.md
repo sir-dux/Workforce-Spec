@@ -1,4 +1,4 @@
-# Workforce Spec
+﻿# Workforce Spec
 
 **Version:** 1.0
 **Status:** Draft
@@ -17,21 +17,19 @@ The design is intended to:
 
 ## Start Here
 
-- [Complete specification report](SPEC_REPORT.md) — consolidated system design, architecture, controls, audit process, and current status.
-- [CERBERUS design overview](docs/cerberus-design.md) — evidence-first reasoning controls, `cerberus/` Python library, `schemas/` JSON Schemas, and `.agents/skills/cerberus/` skill.
-- [Agent task cycle](docs/agent-cycle.md) — planner, worker, and reviewer workflow.
-- [Five-step implementation sequence](docs/five-step-implementation-sequence.md) — Select, Apply, Configure, Structure, Generate.
-- [Axiom Hive governance documentation index](docs/README.md) — detailed governance documents.
-- [Governance specification](GOVERNANCE.md) — authority model, operational boundaries, and four-pillar audit.
-- [Architecture specification](ARCHITECTURE.md) — system role, modules, state transitions, and failure surfaces.
-- [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) — administrator authority, task handoffs, verification, and rollback requirements.
-- [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) — draft requirements-collection and pre-code-generation review process.
-- [Axiom Hive software workflow specification](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) — supplied draft workflow/product spec (terminal, agent, automation platform, factories/Open Factory Spec); not audited/approved.
-
-## Beginner Documentation
-
-- [Beginner Documentation Guide](BEGINNER_DOCUMENTATION_GUIDE.md) — map of repository docs, reading paths, roles, missing-information labels, research/evidence guidance, and design principles.
-- [Structured Conversation Record](docs/conversation-record.md) — template for tracking requests, new information, outcomes, references, continuations, consolidated points, and open next steps.
+- [Complete specification report](SPEC_REPORT.md) - consolidated system design, architecture, controls, audit process, and current status.
+- [Structured project documentation](PROJECT_DOCUMENTATION.json) - implementation-ready JSON covering layout, architecture, setup, examples, role guidance, and continuity.
+- [Project implementation JSON Schema](PROJECT_IMPLEMENTATION_SCHEMA.json) - Draft-07 schema for project status, authority, requirements, and code-generation approval.
+- [Agent task cycle](docs/agent-cycle.md) - planner, worker, and reviewer workflow.
+- [Five-step implementation sequence](docs/five-step-implementation-sequence.md) - Select, Apply, Configure, Structure, Generate.
+- [Axiom Hive governance documentation index](docs/README.md) - detailed governance documents.
+- [Governance specification](GOVERNANCE.md) - authority model, operational boundaries, and four-pillar audit.
+- [Architecture specification](ARCHITECTURE.md) - system role, modules, state transitions, and failure surfaces.
+- [AI agent role definition](AI_AGENT_ROLE_DEFINITION.md) - administrator authority, task handoffs, verification, and rollback requirements.
+- [AI-assisted project requirements orchestration](PROJECT_REQUIREMENTS_ORCHESTRATION.md) - draft requirements-collection and pre-code-generation review process.
+- [Axiom Hive software workflow specification](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) - supplied workflow and product description; unresolved details remain draft.
+- [Axiom Hive workflow gap register](AXIOM_HIVE_GAP_REGISTER.md) - open questions, source links, and closure criteria.
+- [Commercialization readiness](COMMERCIALIZATION_READINESS.md) - proposed pilot-first evaluation path and unresolved rights and business decisions.
 
 ## Design at a Glance
 
@@ -39,7 +37,7 @@ The design is intended to:
 | ------ | ------------ |
 | Task roles | Planner, Worker, and Reviewer describe workflow activity only. |
 | Processing pipeline | Select, Apply, Configure, Structure, Generate. |
-| Information taxonomy | A/a through F/f, with exactly one primary tag per piece of information. |
+| Information taxonomies | The a-d structuring tags and A-F governance categories are separate systems. Any relationship between them is unresolved until approved. |
 | Evidence rule | Claims require verified input; assumptions and gaps remain explicit. |
 | Authorization rule | Human sign-off is required for consequential release packages. |
 | Data boundary | Documentation artifacts and local JSON records; no external service or credential store is defined. |
@@ -58,9 +56,7 @@ The design is intended to:
 | [CHRONOLOGICAL_INVENTORY.md](CHRONOLOGICAL_INVENTORY.md) | Component inventory and change history |
 | [AI_AGENT_ROLE_DEFINITION.md](AI_AGENT_ROLE_DEFINITION.md) | Administrator authority, task handoffs, verification, and rollback requirements |
 | [PROJECT_REQUIREMENTS_ORCHESTRATION.md](PROJECT_REQUIREMENTS_ORCHESTRATION.md) | Draft requirements-collection and pre-code-generation review process |
-| [AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md](AXIOM_HIVE_SOFTWARE_WORKFLOW_SPECIFICATION.md) | Supplied draft software workflow/product specification (verbatim body, unresolved items preserved) |
-| [AXIOM_HIVE_WORKFLOW_SPECIFICATION.md](AXIOM_HIVE_WORKFLOW_SPECIFICATION.md) | Draft formal specification, definitions, components, workflows, requirements, traceability, and change control |
-| [AXIOM_HIVE_GAP_REGISTER.md](AXIOM_HIVE_GAP_REGISTER.md) | Draft gap register with 44 gaps, source links, closure criteria, owner placeholders, and approval status |
+| [COMMERCIALIZATION_READINESS.md](COMMERCIALIZATION_READINESS.md) | Proposed pilot-first commercialization planning; not an approved license or legal agreement |
 | [REVIEW.md](REVIEW.md) | Existing review record |
 
 ## Governance Details

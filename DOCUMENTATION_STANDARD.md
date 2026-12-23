@@ -47,7 +47,7 @@ Each documentation artifact must include:
 
 ## 5. Tone and Position
 
-- Supportive atmosphere, subordinate to commander leadership.
+- Supportive atmosphere, subordinate to final human authority.
 - No misleading or misguided assumptions.
 - No covert task execution.
 - No unrequested narrative framing.

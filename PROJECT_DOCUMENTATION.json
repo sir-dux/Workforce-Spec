@@ -1,0 +1,681 @@
+{
+  "$schema": "./PROJECT_IMPLEMENTATION_SCHEMA.json",
+  "projectId": "Workforce-Spec",
+  "version": "1.0",
+  "status": "pending",
+  "authority": {
+    "finalApproval": "Grossi",
+    "assistantRole": "advisory"
+  },
+  "requirements": [
+    {
+      "id": "FR-1",
+      "description": "Record project requirements and original wording.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-2",
+      "description": "Identify users, customers, engineers, administrators, and their tasks.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-3",
+      "description": "Preserve source provenance and chronological change history.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-4",
+      "description": "Separate source material, verified findings, interpretations, assumptions, and recommendations.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-5",
+      "description": "Keep unresolved items visible and require evidence for factual claims.",
+      "status": "pending"
+    },
+    {
+      "id": "FR-6",
+      "description": "Require human review and authorization for consequential decisions.",
+      "status": "pending"
+    }
+  ],
+  "codeGenerationGate": {
+    "approved": false,
+    "approver": "Grossi"
+  },
+  "documentation": {
+    "title": "Repository Standards and Project Guide",
+    "language": "en",
+    "clarityLevel": "accessible_to_all_ages_and_skill_levels",
+    "sections": [
+      {
+        "id": 1,
+        "name": "Repository Layout and Directory Structure",
+        "requiredContent": ["standard_repository_layout", "directory_structure_formatting"]
+      },
+      {
+        "id": 2,
+        "name": "System Architecture, Modules, and Technical Specifications",
+        "requiredContent": ["system_architecture", "modules", "technical_specifications", "configuration_settings"]
+      },
+      {
+        "id": 3,
+        "name": "Requirements, Dependencies, and Setup Instructions",
+        "requiredContent": ["comprehensive_requirements_list", "dependencies", "setup_instructions"]
+      },
+      {
+        "id": 4,
+        "name": "Practical Code Examples and Implementation Patterns",
+        "requiredContent": ["code_examples", "implementation_patterns"]
+      },
+      {
+        "id": 5,
+        "name": "Glossary",
+        "requiredContent": ["application_details", "technical_terms", "design_definitions"]
+      },
+      {
+        "id": 6,
+        "name": "Role-Based Documentation",
+        "roles": [
+          {"role": "users", "requiredContent": ["usage_guide", "main_features"]},
+          {"role": "customers", "requiredContent": ["deliverables_overview", "support_and_change_requests"]},
+          {"role": "engineers", "requiredContent": ["build_instructions", "extension_guide", "testing", "maintenance"]},
+          {"role": "administrators", "requiredContent": ["configuration", "monitoring", "security", "access_management"]}
+        ]
+      },
+      {
+        "id": 7,
+        "name": "Project Management, Publication, Modification, and Administrative Continuity Protocols",
+        "requiredContent": ["project_management", "publication_process", "modification_process", "administrative_continuity"]
+      },
+      {
+        "id": 8,
+        "name": "Structured JSON Schema for Implementation",
+        "requiredContent": ["schema_definition", "enforcement_rules"]
+      }
+    ],
+    "enforcementRules": {
+      "requireAllSectionsPresent": true,
+      "preserveOriginalConcepts": true,
+      "noUnrelatedTopics": true,
+      "requireRolesCoverage": ["users", "customers", "engineers", "administrators"],
+      "requireGlossaryTermsForTechnicalTerms": true,
+      "requirePlainLanguageExplanations": true,
+      "responseFormat": "plain_text"
+    }
+  },
+  "project_documentation": {
+  "schema_name": "Workforce_Spec_Project_Documentation",
+  "schema_version": "1.0",
+  "document_status": "draft",
+  "document_status_note": "The repository is a documentation specification. No implementation, runtime service, executable test suite, or approved package is present.",
+  "title": "Workforce Spec Repository and Project Guide",
+  "purpose": "Describe the repository, governance design, setup boundaries, role guidance, examples, and continuity procedures in a clear implementation-ready format.",
+  "scope": {
+    "in_scope": [
+      "Documentation repository layout",
+      "System architecture and module responsibilities",
+      "Requirements and setup prerequisites",
+      "Practical documentation and record patterns",
+      "Role-based guidance",
+      "Project management, publication, modification, and continuity",
+      "Ethical and governance controls"
+    ],
+    "out_of_scope": [
+      "Technology stack selection",
+      "Code generation",
+      "Runtime implementation",
+      "Performance target selection",
+      "Security-control implementation",
+      "Legal, tax, financial, or business advice",
+      "License, ownership, or commercial authorization"
+    ]
+  },
+  "repository_layout": {
+    "standard_layout": [
+      {
+        "path": "/",
+        "purpose": "Top-level project specifications and indexes."
+      },
+      {
+        "path": "/docs/",
+        "purpose": "Detailed governance, workflow, response, and operational guidance."
+      },
+      {
+        "path": "/.kilo/",
+        "purpose": "Local AI agent role and configuration guidance."
+      },
+      {
+        "path": "/.kilo/agent/",
+        "purpose": "Agent-specific repository instructions."
+      },
+      {
+        "path": "/.kilo/agents/",
+        "purpose": "Specialized agent definitions."
+      }
+    ],
+    "top_level_files": [
+      {
+        "path": "README.md",
+        "purpose": "Project entry point and navigation index."
+      },
+      {
+        "path": "AGENTS.md",
+        "purpose": "Repository-wide administrator authority, task-handoff, and process guidelines."
+      },
+      {
+        "path": "SPEC_REPORT.md",
+        "purpose": "Consolidated design specification."
+      },
+      {
+        "path": "AI_ROLE_CONFIGURATION_PLAN.md",
+        "purpose": "Ordered plan for configuring AI role and process requirements."
+      },
+      {
+        "path": "GOVERNANCE.md",
+        "purpose": "Authority model and four-pillar audit."
+      },
+      {
+        "path": "ARCHITECTURE.md",
+        "purpose": "Architecture, modules, data boundary, and failure surfaces."
+      },
+      {
+        "path": "ARCHITECTURE_GOVERNANCE.md",
+        "purpose": "Consolidated architecture and governance specification."
+      },
+      {
+        "path": "AUDIT_PROCEDURE.md",
+        "purpose": "Pre-implementation audit and authorization gates."
+      },
+      {
+        "path": "DOCUMENTATION_STANDARD.md",
+        "purpose": "Evidence, terminology, output, and prohibitions."
+      },
+      {
+        "path": "RELATIONSHIP_AUDIT.md",
+        "purpose": "Interface and perimeter review."
+      },
+      {
+        "path": "CHRONOLOGICAL_INVENTORY.md",
+        "purpose": "Component inventory and change history."
+      },
+      {
+        "path": "AI_AGENT_ROLE_DEFINITION.md",
+        "purpose": "Administrator authority and AI task-handoff requirements."
+      },
+      {
+        "path": "PROJECT_REQUIREMENTS_ORCHESTRATION.md",
+        "purpose": "Requirements collection and pre-code-generation review process."
+      },
+      {
+        "path": "COMMERCIALIZATION_READINESS.md",
+        "purpose": "Proposed pilot planning and unresolved rights or business decisions."
+      },
+      {
+        "path": "REVIEW.md",
+        "purpose": "Existing review record and audit findings."
+      },
+      {
+        "path": "PROJECT_DOCUMENTATION.json",
+        "purpose": "Implementation-ready project documentation for this repository."
+      },
+      {
+        "path": "PROJECT_IMPLEMENTATION_SCHEMA.json",
+        "purpose": "Draft-07 implementation configuration schema."
+      },
+      {
+        "path": ".kilo/agent/kilocode.md",
+        "purpose": "Kilo-specific repository instructions."
+      }
+    ],
+    "directory_rules": [
+      "Keep project-wide requirements in README.md.",
+      "Place detailed workflow guidance under docs/.",
+      "Place revised specifications under docs/specs/ when that structure is created.",
+      "Update docs/agent-cycle.md when the workflow changes.",
+      "Add new components to CHRONOLOGICAL_INVENTORY.md with an ID, tags, version, status, and change reference.",
+      "Do not overwrite historical records; preserve explicit change lineage."
+    ]
+  },
+  "architecture": {
+    "type": "documentation_centered",
+    "runtime_state": "none",
+    "inputs": [
+      "Project requirements",
+      "Proposed changes",
+      "Repository files",
+      "Verified specifications"
+    ],
+    "outputs": [
+      "Specification updates",
+      "Audit summaries",
+      "Requirement records",
+      "Proposed documentation changes"
+    ],
+    "modules": [
+      {
+        "name": "Governance",
+        "responsibility": "Define leadership boundaries and four-pillar audit requirements.",
+        "source": "GOVERNANCE.md"
+      },
+      {
+        "name": "Architecture",
+        "responsibility": "Define system role, modules, state transitions, and failure surfaces.",
+        "source": "ARCHITECTURE.md"
+      },
+      {
+        "name": "Audit Procedure",
+        "responsibility": "Gate changes through feasibility, compatibility, evidence, and authorization checks.",
+        "source": "AUDIT_PROCEDURE.md"
+      },
+      {
+        "name": "Documentation Standard",
+        "responsibility": "Control evidence, terminology, output structure, and prohibited content.",
+        "source": "DOCUMENTATION_STANDARD.md"
+      },
+      {
+        "name": "Relationship Audit",
+        "responsibility": "Document interfaces, data boundaries, coupling, and failure surfaces.",
+        "source": "RELATIONSHIP_AUDIT.md"
+      },
+      {
+        "name": "Chronological Inventory",
+        "responsibility": "Track components, tags, versions, and change history.",
+        "source": "CHRONOLOGICAL_INVENTORY.md"
+      },
+      {
+        "name": "Agent Task Cycle",
+        "responsibility": "Separate Planner, Worker, and Reviewer activities.",
+        "source": "docs/agent-cycle.md"
+      },
+      {
+        "name": "Five-Step Governance",
+        "responsibility": "Apply Select, Apply, Configure, Structure, and Generate processing.",
+        "source": "docs/five-step-implementation-sequence.md"
+      }
+    ],
+    "data_boundaries": [
+      "State is maintained in documentation artifacts.",
+      "No database, service endpoint, secret store, or executable component is defined.",
+      "Sensitive personal data and unauthorized internal information must not cross the boundary.",
+      "External repositories are read-only reference sources.",
+      "Unverified repositories must not support technical claims."
+    ],
+    "state_transitions": [
+      "Proposed change received",
+      "Pre-implementation audit initiated",
+      "Audit passes all four pillars",
+      "Feasibility and backward compatibility checked",
+      "Change authorized or rejected",
+      "Post-execution evidence and test outcomes recorded"
+    ],
+    "failure_surfaces": [
+      "Missing evidence",
+      "Failed safety, privacy, fairness, or accuracy check",
+      "Infeasible change",
+      "Backward incompatibility",
+      "Missing human authorization",
+      "Destructive or non-lineage-preserving modification"
+    ]
+  },
+  "configuration": {
+    "selected_settings": [
+      {
+        "key": "repository_type",
+        "value": "documentation_only",
+        "status": "verified"
+      },
+      {
+        "key": "language",
+        "value": "English",
+        "status": "verified"
+      },
+      {
+        "key": "task_roles",
+        "value": ["Planner", "Worker", "Reviewer"],
+        "status": "verified",
+        "note": "Task labels describe activity; they do not grant permissions."
+      },
+      {
+        "key": "four_pillar_audit",
+        "value": ["Safety", "Privacy", "Fairness", "Accuracy"],
+        "status": "verified"
+      }
+    ],
+    "unresolved_settings": [
+      "Runtime technology stack",
+      "Code-generation system",
+      "Performance thresholds",
+      "Security-control implementation",
+      "Test framework",
+      "A-d and A-F taxonomy relationship",
+      "Project process owner as a separate role",
+      "Commercial integration target",
+      "License model"
+    ]
+  },
+  "requirements": {
+    "functional": [
+      {
+        "id": "FR-1",
+        "requirement": "Record project requirements and original wording.",
+        "status": "draft"
+      },
+      {
+        "id": "FR-2",
+        "requirement": "Identify users, customers, engineers, administrators, and their tasks.",
+        "status": "draft"
+      },
+      {
+        "id": "FR-3",
+        "requirement": "Preserve source provenance and chronological change history.",
+        "status": "draft"
+      },
+      {
+        "id": "FR-4",
+        "requirement": "Separate source material, verified findings, interpretations, assumptions, and recommendations.",
+        "status": "draft"
+      },
+      {
+        "id": "FR-5",
+        "requirement": "Keep unresolved items visible and require evidence for factual claims.",
+        "status": "draft"
+      },
+      {
+        "id": "FR-6",
+        "requirement": "Require human review and authorization for consequential decisions.",
+        "status": "draft"
+      }
+    ],
+    "documentation": [
+      "Repository layout and directory structure",
+      "Architecture, modules, technical specifications, and configuration",
+      "Requirements, dependencies, and setup instructions",
+      "Practical examples and implementation patterns",
+      "Glossary and plain-language technical explanations",
+      "Role-based guidance",
+      "Project management, publication, modification, and continuity"
+    ],
+    "approval_gate": [
+      "Four-pillar audit passes",
+      "Change is feasible",
+      "Backward compatibility is preserved",
+      "Non-destructive integration is approved",
+      "Human authorization is recorded"
+    ]
+  },
+  "dependencies": {
+    "runtime": [],
+    "build": [],
+    "test": [],
+    "documentation_tools": [],
+    "external_reference_status": [
+      {
+        "repository": "Agent-Logic-AxiomHive",
+        "access_status": "accessible",
+        "integration_status": "reference_only",
+        "technology_notes": ["Python", "HTML", "CSS"],
+        "license_status": "MIT"
+      },
+      {
+        "repository": "project-cerberus",
+        "access_status": "accessible",
+        "integration_status": "reference_only",
+        "technology_notes": ["Python"],
+        "license_status": "unresolved"
+      },
+      {
+        "repository": "Delta-Swarm",
+        "access_status": "accessible",
+        "integration_status": "reference_only",
+        "technology_notes": ["Python"],
+        "license_status": "MIT"
+      }
+    ]
+  },
+  "setup": {
+    "prerequisites": [
+      "Git",
+      "A text editor or Markdown viewer",
+      "Access to the repository"
+    ],
+    "steps": [
+      "Clone the repository.",
+      "Read README.md first.",
+      "Review SPEC_REPORT.md for the consolidated design.",
+      "Review GOVERNANCE.md and AI_AGENT_ROLE_DEFINITION.md before making changes.",
+      "Use Markdown for documentation updates.",
+      "Use valid JSON for structured machine-readable records.",
+      "Run repository-specific validation only after a validation tool or test framework is selected."
+    ],
+    "current_limitations": [
+      "No installation command is defined.",
+      "No build command is defined.",
+      "No runtime startup command is defined.",
+      "No test command is defined.",
+      "No environment variables are required by the current documentation-only design."
+    ]
+  },
+  "examples": {
+    "requirement_record": {
+      "identifier": "FR-EXAMPLE",
+      "original_wording": "Record exact source wording.",
+      "source": "PROJECT_REQUIREMENTS_ORCHESTRATION.md",
+      "date": "2026-12-17",
+      "chronological_position": "example_only",
+      "organized_statement": "Capture source wording with an attributable record.",
+      "interpretation": "This example illustrates a record shape; it is not an implementation.",
+      "status": "supplied",
+      "rationale": "Preserve provenance and separate interpretation.",
+      "dependencies": [],
+      "conflicts": [],
+      "verification_method": "Compare the record to the named source.",
+      "evidence_references": ["PROJECT_REQUIREMENTS_ORCHESTRATION.md"],
+      "approval_status": "unapproved"
+    },
+    "documentation_update_pattern": [
+      "Identify the missing or outdated requirement.",
+      "Add or revise the specification under docs/specs/ when that structure exists.",
+      "Update docs/agent-cycle.md if the workflow changes.",
+      "Update README.md if project-wide requirements change.",
+      "Run the Planner, Worker, and Reviewer cycle.",
+      "Record the change and evidence.",
+      "Obtain human authorization before consequential release."
+    ],
+    "missing_specification_response": {
+      "pattern": [
+        "State what the repository currently supports.",
+        "Identify the missing requirement or adjustment.",
+        "Explain where it could be added.",
+        "Provide a concrete next step.",
+        "Do not present an assumption as an approved requirement."
+      ],
+      "example": "The repository is documentation-only. It does not define a runtime stack. Add an approved specification, then run the pre-implementation audit."
+    }
+  },
+  "role_based_guidance": [
+    {
+      "role": "users",
+      "guidance": [
+        "Start with README.md.",
+        "Read SPEC_REPORT.md for the complete design.",
+        "Use docs/README.md to navigate detailed governance documents.",
+        "Treat draft documents as proposed guidance, not implementation guarantees."
+      ]
+    },
+    {
+      "role": "customers",
+      "guidance": [
+        "Review the delivered documents and unresolved decisions before adoption.",
+        "Confirm scope, deliverables, support terms, data handling, and change requests in writing.",
+        "Do not infer approval, rights, licensing, or readiness from a repository status."
+      ]
+    },
+    {
+      "role": "engineers",
+      "guidance": [
+        "Read the current files and specifications before editing.",
+        "Keep documentation and runtime concerns separated unless approved.",
+        "Preserve backward compatibility and historical lineage.",
+        "Define acceptance checks before implementation.",
+        "Run the smallest applicable verification after a change.",
+        "Document test outcomes and unresolved failures."
+      ]
+    },
+    {
+      "role": "administrators",
+      "guidance": [
+        "Retain final authority for requirements, consequential decisions, and release.",
+        "Record approvals separately from draft or proposed statements.",
+        "Review safety, privacy, fairness, and accuracy for each release.",
+        "Confirm access, monitoring, retention, and security requirements before runtime use.",
+        "Escalate rollback failures that cannot be completed safely."
+      ]
+    }
+  ],
+  "project_continuity": {
+    "project_management": [
+      "Use Planner, Worker, and Reviewer task labels only as workflow activities.",
+      "Keep original requirements separate from interpretations.",
+      "Track dated, attributable changes.",
+      "Keep unresolved items visible.",
+      "Preserve decisions, alternatives, rationale, risks, and evidence references."
+    ],
+    "publication": [
+      "Use the four-pillar audit before release.",
+      "Require feasibility, compatibility, and non-destructive integration approval.",
+      "Require recorded human authorization for consequential release.",
+      "Review rights and licensing before commercial distribution.",
+      "Do not publish license, ownership, or readiness claims without evidence."
+    ],
+    "modification": [
+      "Read relevant specifications and repository state.",
+      "Identify the gap or requested change.",
+      "Add or revise the specification.",
+      "Run the task cycle again.",
+      "Record the change and verification result.",
+      "Do not overwrite prior lineage."
+    ],
+    "administrative_continuity": [
+      "Maintain a named human approver for final decisions.",
+      "Maintain the chronological inventory and evidence references.",
+      "Retain review records and unresolved-decision registers.",
+      "Document handoffs and rollback outcomes.",
+      "Schedule review for June 13, 2027 or after a significant framework modification.",
+      "Use qualified legal and technical reviewers for rights, security, and compliance decisions."
+    ],
+    "rollback": {
+      "required_behavior": [
+        "Use a targeted rollback for a failed implementation or verification.",
+        "Preserve logs and evidence.",
+        "Do not use broad or destructive rollback commands.",
+        "Escalate to the administrator if safe automated rollback is unavailable."
+      ],
+      "outcome_record": [
+        "Failure description",
+        "Affected component",
+        "Rollback action",
+        "Rollback result",
+        "Remaining risk",
+        "Administrator decision"
+      ]
+    }
+  },
+  "glossary": [
+    {
+      "term": "Audit pillar",
+      "definition": "A required review category: Safety, Privacy, Fairness, or Accuracy."
+    },
+    {
+      "term": "Authorization",
+      "definition": "Explicit human approval recorded for a consequential decision or release."
+    },
+    {
+      "term": "Planner",
+      "definition": "A task label for reviewing specifications and proposing work."
+    },
+    {
+      "term": "Worker",
+      "definition": "A task label for applying an approved plan or documentation update."
+    },
+    {
+      "term": "Reviewer",
+      "definition": "A task label for checking work against specifications and reporting gaps."
+    },
+    {
+      "term": "Evidence",
+      "definition": "Verifiable source material that supports a factual claim."
+    },
+    {
+      "term": "Assumption",
+      "definition": "An unverified item that must be identified separately and not presented as fact."
+    },
+    {
+      "term": "F/f gate",
+      "definition": "The human-authorization checkpoint in the A-F governance taxonomy."
+    },
+    {
+      "term": "Lineage",
+      "definition": "The dated history that connects original records to later changes."
+    }
+  ],
+  "governance": {
+    "authority": "The administrator retains primary decision authority.",
+    "ai_role": "Supportive, evidence-grounded analysis and documentation only.",
+    "ethical_requirements": [
+      "No covert task execution",
+      "No unrequested narrative framing",
+      "No unverified assumptions presented as fact",
+      "No unsupported universal utility claims",
+      "No deceptive or opinionated feedback",
+      "Neutral and consistent technical criteria",
+      "No sensitive or unauthorized information in outputs",
+      "Human authorization for consequential decisions"
+    ],
+    "verification": [
+      "Authority: no commander-level authority is implied.",
+      "Evidence: claims have adequate support.",
+      "Support: feedback remains neutral and helpful.",
+      "Impact: observable outcomes are reported.",
+      "Safety: no destructive or unguarded instruction is introduced.",
+      "Privacy: no unauthorized personal or internal data is included.",
+      "Fairness: comparable cases use consistent criteria.",
+      "Lineage: historical records remain explicit."
+    ]
+  },
+  "enforcement_rules": {
+    "requireAllSectionsPresent": true,
+    "preserveOriginalConcepts": true,
+    "noUnrelatedTopics": true,
+    "requireRoleCoverage": [
+      "users",
+      "customers",
+      "engineers",
+      "administrators"
+    ],
+    "requireGlossaryTermsForTechnicalTerms": true,
+    "requirePlainLanguageExplanations": true,
+    "requireSourceReferences": true,
+    "requireUnresolvedStatus": true,
+    "requireHumanAuthorizationForConsequentialRelease": true,
+    "responseFormat": "structured_json"
+  },
+  "sources": [
+    "README.md",
+    "SPEC_REPORT.md",
+    "GOVERNANCE.md",
+    "ARCHITECTURE.md",
+    "AUDIT_PROCEDURE.md",
+    "DOCUMENTATION_STANDARD.md",
+    "RELATIONSHIP_AUDIT.md",
+    "CHRONOLOGICAL_INVENTORY.md",
+    "PROJECT_REQUIREMENTS_ORCHESTRATION.md",
+    "AI_AGENT_ROLE_DEFINITION.md",
+    "COMMERCIALIZATION_READINESS.md",
+    "PROJECT_IMPLEMENTATION_SCHEMA.json",
+    "docs/README.md",
+    "docs/agent-cycle.md",
+    "docs/spec-updates.md"
+  ]
+  }
+}

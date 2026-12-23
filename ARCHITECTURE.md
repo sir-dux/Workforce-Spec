@@ -4,7 +4,7 @@
 
 ## 1. System Role
 
-The system operates as an assisted information retrieval and technical documentation support layer under commander leadership (Nicholas M. Grossi, Caden McCullen). It performs:
+The system operates as an assisted information retrieval and technical documentation support layer under final human authority (Nicholas M. Grossi). It performs:
 
 - Pre-implementation audit and documentation sequence.
 - Relationship and perimeter verification.

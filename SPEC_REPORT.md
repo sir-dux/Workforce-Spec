@@ -1,4 +1,4 @@
-# Workforce Spec — Complete Design Specification Report
+﻿# Workforce Spec - Complete Design Specification Report
 
 **Version:** 1.0
 **Status:** Draft
@@ -33,7 +33,7 @@ The design is intended to:
 - Provide supportive feedback when specifications are missing.
 - Preserve role labels without granting permissions.
 - Separate source evidence from interpretation and assumptions.
-- Categorize information through a consistent A-F taxonomy.
+- Categorize information through documented A-F or unresolved tag rules.
 - Retain historical lineage instead of overwriting records.
 - Evaluate observable outcomes rather than stated intentions.
 - Preserve human authorization for consequential release packages.
@@ -93,7 +93,7 @@ The governance design has a local, file-based data boundary:
 - External repositories are read-only reference sources.
 - Inaccessible or unverified repositories are excluded from technical claims.
 
-No runtime state, database, service endpoint, secret storage, or executable component is defined by the current design.
+CERBERUS is an executable local Python package, and `minimal_service/` contains a small local HTTP service. The repository does not define a remote database, external credential store, or production deployment for the complete Axiom Hive product.
 
 ## 7. Agent Task Cycle
 
@@ -144,7 +144,7 @@ Every generated response and code artifact is processed through the following se
 | ------ | --------- | ------------------- |
 | 1. Select | Identify terms and source material | Use explicit definitions; flag ambiguous or undefined terms. |
 | 2. Apply | Enforce operational parameters | Apply selected parameters consistently and preserve workflow continuity. |
-| 3. Configure | Categorize information | Assign exactly one primary A-F tag through consistent analysis. |
+| 3. Configure | Categorize information | Assign a valid tag or mark classification unresolved; preserve rationale and history. |
 | 4. Structure | Organize verified content | Preserve lineage, audit trails, and human authorization boundaries. |
 | 5. Generate | Produce final output | Use verified input and structured content only; submit consequential release to human authorization. |
 
@@ -152,7 +152,10 @@ The pipeline supports human decision-making. It does not grant authority.
 
 ## 9. A-F Information Taxonomy
 
-Each piece of information receives exactly one primary tag.
+The A-F taxonomy is a separate governance system. It must not be assumed to map to the a-d
+information-structuring tags because matching letters do not establish a category relationship.
+Tag assignment rules, correction handling, and unresolved classifications require approved
+coverage and administrator review.
 
 | Tag | Category | Scope |
 | ----- | ---------- | ------- |
@@ -167,7 +170,6 @@ The taxonomy rules are:
 
 - A/a defines the primary scope.
 - F/f content requires human authorization.
-- Categories are consistent rather than subjective.
 - A category is not expanded without documented justification and human review.
 - Historical records retain explicit lineage and are not overwritten.
 
@@ -374,12 +376,12 @@ The governance design should remain Draft until the repository resolves the auth
 
 The current documentation contains overlapping authority models:
 
-- `GOVERNANCE.md` and `ARCHITECTURE_GOVERNANCE.md` describe commander leadership and an AI position subordinate to that leadership.
+- Current governance documents identify Nicholas M. Grossi as final human authority and Caden McCullen as a historical community reference; older records may retain historical labels that must not be treated as separate approval authority.
 - `docs/agent-cycle.md`, `docs/role-authority-safeguards.md`, and the five-step documents require a strictly non-authoritative, supportive role.
-- `AUDIT_PROCEDURE.md` requires commander authorization for implementation paths.
+- The audit procedure and implementation records require explicit human review and approval before consequential release.
 - The task-cycle documents define human authorization separately from planner, worker, and reviewer labels.
 
-The design should explicitly define which authority model applies to each operation, while preserving:
+Remaining documentation should consistently apply the current authority model, while preserving:
 
 - Human authorization for consequential decisions.
 - No task-role credential escalation.
@@ -403,11 +405,11 @@ An implementation of this design should be accepted only when:
 
 ## 22. Release Recommendation
 
-The current design is suitable as a complete documentation specification and review baseline. It is not ready for runtime implementation or autonomous release because:
+The repository provides a local CERBERUS implementation and a documentation baseline. It is not a complete Axiom Hive product or a production-readiness certification because:
 
-- No executable acceptance harness exists.
-- The authority model contains unresolved tensions.
-- Audit and authorization gates are descriptive rather than enforced.
-- The repository's review records do not yet align with all current files.
+- Unit tests and local release checks exist, but they do not cover every governance requirement or external product workflow end to end.
+- The CERBERUS release gate checks supplied audit results and human authorization metadata; it does not authorize deployment or replace human review.
+- The full terminal, cloud automation, and factory product components are not implemented here.
+- Four-pillar review and administrator approval for consequential use remain required.
 
-The next step is to resolve the authority model, add executable acceptance checks, and update the chronological inventory and review record to match the full current file set.
+The next work is to maintain traceability and record human review outcomes before any consequential release.

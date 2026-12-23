@@ -1,4 +1,4 @@
-# Five-Step Implementation Sequence
+﻿# Five-Step Implementation Sequence
 
 **Version:** 1.0 | **Date:** December 13, 2026 | **Framework:** Axiom Hive Technology
 
@@ -41,7 +41,7 @@ The system identifies and selects terms based on explicit definitions, updating 
 
 **Step-Specific Verification:** Verify terms have explicit definitions; no emotional reasoning in selection.
 
-**Integration:** AI identifies terms → A-F system tags as a/A initial topic or flags for clarification.
+**Integration:** AI identifies terms and flags uncertain A-F or a-d classification for clarification.
 
 ---
 
@@ -79,7 +79,9 @@ Operational parameters are enforced strictly. Vocabulary corrections are applied
 
 ## Step 3: Configure
 
-Information is systematically categorized using unique tags and processed through a consistent, step-by-step pipeline.
+Information is systematically categorized using documented tag rules and a step-by-step pipeline.
+The mapping between the a-d structuring tags and A-F governance categories remains unresolved
+unless an administrator approves a mapping.
 
 ### Information Categorization
 
@@ -94,8 +96,11 @@ Information categorized using the six-tier A-F discussion map:
 | E/e | Consolidation & Comparison |
 | F/f | Resolution & Human Authorization |
 
-- Each piece of information receives exactly one primary tag
-- Tags are applied consistentally based on content analysis
+- Each item is assigned a valid tag or explicitly marked unresolved
+- Tag assignment rules require documented coverage and administrator review
+- A tag is not evidence that a statement is true or approved
+- Uncertain classifications remain unresolved
+- Previous assignments remain visible when corrected
 - Historical tracking and audit trails preserved non-destructively
 
 ### Related Principles
@@ -106,8 +111,8 @@ Information categorized using the six-tier A-F discussion map:
 
 ### Configuration Safeguards
 
-- [ ] All information receives exactly one primary A-F tag
-- [ ] Tags applied consistentally, not subjectively
+- [ ] All information has a valid tag or an explicit unresolved classification
+- [ ] Tag rules and uncertain cases are documented and reviewable
 - [ ] Audit trails preserved for all categorization decisions
 - [ ] No categories created that circumvent human authorization gate (F/f)
 - [ ] E/e (Consolidation) and F/f (Resolution) tags require human verification
@@ -124,12 +129,12 @@ Content is organized into registered A-F listing categories while preserving non
 
 | Tag | Scope |
 | --- | --- |
-| A/a | Primary scope — defines core requirements and operational boundaries |
-| B/b | Related dependencies — map contextual boundaries and technical constraints |
-| C/c | Continuation content — records sequential iterations and detailed body text |
-| D/d | Referenced baselines — maintain historical information and evidence |
-| E/e | Consolidation & comparison — cross-references option metrics and evaluation findings |
-| F/f | Resolution & human authorization — formulates bounded recommendations awaiting human sign-off |
+| A/a | Primary scope - defines core requirements and operational boundaries |
+| B/b | Related dependencies - map contextual boundaries and technical constraints |
+| C/c | Continuation content - captures sequential iterations and detailed body text |
+| D/d | Referenced baselines - maintain historical information and evidence |
+| E/e | Consolidation & comparison - cross-references option metrics and evaluation findings |
+| F/f | Resolution & human authorization - formulates bounded recommendations awaiting human sign-off |
 
 For information that progresses through multiple steps, retain its history and record the applicable tag at each step. Do not reorder source statements or treat the E/e and F/f stages as multiple simultaneous primary tags.
 
@@ -141,7 +146,7 @@ For information that progresses through multiple steps, retain its history and r
 
 ### Structure Safeguards
 
-- [ ] Content categorized using exactly one primary A-F tag per piece
+- [ ] Content has a valid tag or explicit unresolved classification
 - [ ] A/a (Initial Topic) defines explicit operational boundaries
 - [ ] F/f (Resolution) categories always require human authorization sign-off
 - [ ] Historical records retained with explicit lineage, not overwritten
@@ -190,6 +195,6 @@ Final outputs are generated exclusively from verified input data, preventing spe
 
 - [ ] Step 1 (Select) verified operational across all content types
 - [ ] Step 2 (Apply) verified parameter enforcement consistent
-- [ ] Step 3 (Configure) verified A-F categorization consistent
+- [ ] Step 3 (Configure) verified the tag assignment or marked it unresolved
 - [ ] Step 4 (Structure) verified historical tracking preserved
 - [ ] Step 5 (Generate) verified outputs from verified input only
