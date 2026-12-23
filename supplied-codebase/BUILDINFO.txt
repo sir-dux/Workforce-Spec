@@ -22,7 +22,7 @@ Exclusions:
 - Untracked non-ignored files (tracked-only delivery rule)
 
 Untracked non-ignored files excluded:
-- docs/terminal-emulator-specification-v1.0-draft2.md
+- docs/terminal-emulator-specification-v1.0-draft2.md
 - docs/terminal-emulator-specification.md
 
 This archive is a source snapshot of tracked files. It is not a git repository,
