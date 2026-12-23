@@ -6,7 +6,7 @@
 
 This document describes the design of CERBERUS, a structured, evidence-first reasoning system. It explains how the system preserves uncertainty, traceability, and human control instead of producing confident answers without support.
 
-This specification is accompanied by standard-library Python modules in `cerberus/`, Draft 2020-12 JSON Schemas in `schemas/`, an Antigravity workspace skill in `.agents/skills/cerberus/`, and unit tests in `tests/`. Verification of individual deployments and acceptance of any release package remain subject to recorded checks and human approval. Where a project detail has not been supplied, it is marked as pending, unresolved, or not supplied.
+This specification is implemented by standard-library Python modules in `cerberus/`, Draft 2020-12 JSON Schemas in `schemas/`, an Antigravity workspace skill in `.agents/skills/cerberus/`, and unit tests in `tests/`. The implementation provides local validation and analysis; it does not certify production readiness. Verification of individual deployments and acceptance of any release package remain subject to recorded checks and human approval. Where a project detail has not been supplied, it is marked as pending, unresolved, or not supplied.
 
 Human design and approval authority remains with the designated human approver. The assistant provides advisory support only and has no independent decision-making authority.
 

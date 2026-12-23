@@ -9,7 +9,9 @@
 
 This report defines the complete current design represented by the Workforce Spec repository. It consolidates the system role, agent task cycle, five-step governance pipeline, evidence controls, audit procedure, output rules, and documentation relationships into one specification.
 
-This repository currently contains documentation only. It does not contain a runtime implementation, executable service, or automated test suite.
+The repository contains governance documentation plus a local, standard-library Python implementation of CERBERUS. The implementation includes provenance and governance records, JSON Schema validation, a five-step pipeline, release gating, a CLI, and an automated `unittest` suite.
+
+It does not by itself implement the full Axiom Hive product described in the supplied workflow documents. Terminal application, automation-host, factory, credential, and infrastructure requirements remain draft or unresolved where no implementation evidence is supplied.
 
 ## 2. Design Summary
 
@@ -64,7 +66,7 @@ It must not:
 
 ## 5. Architecture
 
-The architecture is documentation-centered. All state, evidence, decisions, and audit results are represented in Markdown artifacts. No runtime state is introduced.
+The architecture combines governance documentation with local runtime records. CERBERUS persists governance state in append-only JSONL events and exposes structured JSON review artifacts; Markdown documents remain the public design and audit record.
 
 | Module | Responsibility | Boundary |
 | -------- | ---------------- | ---------- |
@@ -81,11 +83,12 @@ Modules are loosely coupled through shared terminology and documentation referen
 
 ## 6. Data and Perimeter
 
-The design has a documentation-only data boundary:
+The governance design has a local, file-based data boundary:
 
-- Inputs are requirements, proposed changes, repository files, and verified specifications.
-- Intermediate state is represented by audit records and structured documentation.
-- Outputs are analytical support, specifications, audit summaries, or proposed changes.
+- Inputs are requirements, proposed changes, repository files, JSON records, and verified specifications.
+- Intermediate state is represented by local JSON/JSONL records and structured documentation.
+- CERBERUS outputs analytical support, review packages, validation reports, specifications, audit summaries, or proposed changes.
+- The implemented governance store persists state in a local append-only JSONL file. It does not define a remote database or external credential store.
 - Sensitive personal data, credentials, and unauthorized internal system exposure must not cross the boundary.
 - External repositories are read-only reference sources.
 - Inaccessible or unverified repositories are excluded from technical claims.
@@ -353,19 +356,19 @@ Repository status is an external fact that can change. The specification should 
 
 ## 19. Current Design Status
 
-The repository is a documentation specification, not an implemented system.
+The repository is both a governance specification and a local CERBERUS implementation.
 
-Current limitations:
+Current implementation status:
 
-- No executable runtime exists.
-- No automated test suite exists.
-- No test target or acceptance harness is defined.
-- No machine-readable schema implements the A-F taxonomy.
-- No runtime persistence implements the audit state transitions.
-- No authorization mechanism implements the human sign-off gate.
+- Python 3.11+ standard-library modules implement models, provenance, hypotheses, verification, the five-step pipeline, review packages, schema validation, the CLI, and release gating.
+- Append-only JSONL persistence implements local governance history and record reconstruction.
+- Automated `unittest` coverage verifies the implemented store, pipeline, schemas, CLI controls, and release checks.
+- Draft 2020-12 JSON Schemas implement the governance records and review artifacts.
+- The release gate separates analytical output from approved release or code-generation readiness and requires explicit human authorization metadata.
+- The Axiom Hive terminal, automation host, factory runtime, infrastructure controls, credentials, and security deployment are not implemented as a complete product in this repository.
 - Repository status and external facts require periodic re-verification.
 
-The design should remain Draft until the repository resolves the governance tensions described below and defines executable acceptance checks.
+The governance design should remain Draft until the repository resolves the authority tensions described below and the designated human authority approves consequential use.
 
 ## 20. Governance Tensions Requiring Resolution
 

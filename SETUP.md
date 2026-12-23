@@ -19,7 +19,7 @@ The CERBERUS Python package (`cerberus/`), schema validator, CLI, and automated 
 
 ```powershell
 # Clone the repository and enter the workspace
-git clone https://github.com/your-organization/Workforce-Spec.git
+git clone https://github.com/sir-dux/Workforce-Spec.git
 cd Workforce-Spec
 
 # Verify Python is available

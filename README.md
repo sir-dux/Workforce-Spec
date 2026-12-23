@@ -83,3 +83,13 @@ The detailed governance set is indexed in [docs/README.md](docs/README.md). Key 
 This repository includes the Axiom Hive governance specification alongside the Python 3.11+ standard-library **CERBERUS** package (`cerberus/`), Draft 2020-12 JSON Schemas (`schemas/`), Antigravity workspace skill (`.agents/skills/cerberus/`), and automated `unittest` suite (`tests/`).
 
 The complete report identifies authority-model alignment questions and acceptance criteria. Review [SPEC_REPORT.md](SPEC_REPORT.md) and [docs/cerberus-design.md](docs/cerberus-design.md) before using the design or engine for consequential release decisions.
+
+## Run CERBERUS Locally
+
+```powershell
+python -m unittest discover -s tests -p "test_*.py" -v
+python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json
+python -m cerberus validate-record --schema schemas/af-pipeline-record.schema.json --input .agents/skills/cerberus/examples/sample-session.json
+```
+
+The package uses the Python 3.11+ standard library. A passing local test run verifies the implementation behavior in this repository; it does not replace the required human review for a consequential release.

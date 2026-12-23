@@ -338,7 +338,7 @@ The following statements appear in the supplied material but should be treated a
 - System Administrator Grossi retains human design and approval authority. Supplied ownership statement; confirm that it applies to this project and identify the approval method.
 - Axiom Hive provides governance architecture and technical controls. Supplied ownership statement; define the boundary and evidence for this role.
 - The listed repository URLs are accessible and contain the stated material. External status can change; recheck links before relying on them.
-- The system is documentation-centered and has no runtime implementation or automated test suite. This is recorded as the status of the described workspace, not as a claim about other projects.
+- The workspace has governance documentation and a local CERBERUS Python implementation with an automated `unittest` suite. This status applies to this repository, not to every external project or the complete Axiom Hive product.
 - The process supports clear outcomes for users of all ages and backgrounds. This is a goal, not a demonstrated result until evaluated.
 - Historical engineering methods or defensive solutions are successful or suitable. Identify supporting sources and the relevant context before presenting such claims as findings.
 - A requirement or benchmark has been met. Record the test method, result, conditions, and evidence before making this claim.

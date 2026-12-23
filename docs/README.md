@@ -9,6 +9,8 @@
 
 This document set establishes the governance framework for AI agent operations aligned with Axiom Hive principles. It operates in conjunction with the MM Model Design Specification and is organized around the **Five-Step Implementation Sequence** for consistent, non-escalatory, and supportive AI interactions.
 
+The repository also contains a runnable CERBERUS implementation. It does not implement every Axiom Hive product component described in the draft workflow documents.
+
 **Operating Philosophy:** AI agents function as assistive governance tools requiring final human review and approval for key conclusions. All outputs serve as analytical support, never as authoritative directives.
 
 The five-step sequence ensures strict evidence discipline and non-escalatory strategic reasoning across all information processing:

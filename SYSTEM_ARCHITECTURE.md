@@ -46,7 +46,7 @@ The system operates as an **assisted information retrieval and technical documen
 
 ### 5. State Transitions and Execution Parameters
 
-- State is maintained in documentation artifacts only; no runtime state is introduced.
+- Governance state is represented by local CERBERUS records and append-only JSONL events. Markdown artifacts remain the documentation and audit record.
 - Execution parameters: input (requirement, proposed change), audit result (pass/fail per four pillars), feasibility result (compatible/incompatible), acceptance criteria (met/unmet).
 
 **State Transition Sequence:**
