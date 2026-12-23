@@ -1,9 +1,9 @@
 # CLI Terminal Emulator App Specification — Warp-like Terminal
 
-**Version:** 1.0  
-**Status:** Draft — administrator review required  
-**Date:** 2026-12-22  
-**Scope:** Interactive local terminal workflow surface for Axiom Hive agent workflow  
+**Version:** 1.0
+**Status:** Draft — administrator review required
+**Date:** 2026-12-22
+**Scope:** Interactive local terminal workflow surface for Axiom Hive agent workflow
 **Evidence boundary:** Documentation only; no runtime implementation or executable component
 
 ---

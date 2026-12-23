@@ -1,8 +1,8 @@
 # AXW-GAP-005: Credential Handling, Storage, Access, and Revocation
 
-**Gap ID:** AXW-GAP-005  
-**Status:** Open — Awaiting documentation and administrator review  
-**Source:** §4.3, §6.2, §11 — Axiom Hive Software Workflow Specification  
+**Gap ID:** AXW-GAP-005
+**Status:** Open — Awaiting documentation and administrator review
+**Source:** §4.3, §6.2, §11 — Axiom Hive Software Workflow Specification
 **Date:** 2026-12-22
 
 ---

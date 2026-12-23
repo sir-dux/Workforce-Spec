@@ -1,8 +1,8 @@
 # AXW-GAP-004: Meaning of "Land"
 
-**Gap ID:** AXW-GAP-004  
-**Status:** Open — Awaiting administrator definition  
-**Source:** §4.2, §5.1, §9 — Axiom Hive Software Workflow Specification  
+**Gap ID:** AXW-GAP-004
+**Status:** Open — Awaiting administrator definition
+**Source:** §4.2, §5.1, §9 — Axiom Hive Software Workflow Specification
 **Date:** 2026-12-22
 
 ---

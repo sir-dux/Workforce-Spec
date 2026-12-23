@@ -1,8 +1,8 @@
 # Build Plan — Information Structuring and Requirements Governance Engine
 
-**Status:** Implementation-ready (Planner phase complete; all 4 Open Decisions resolved)  
-**Target:** Extend existing `cerberus/` Python 3.11+ stdlib package  
-**Approver:** Nicholas M. Grossi  
+**Status:** Implementation-ready (Planner phase complete; all 4 Open Decisions resolved)
+**Target:** Extend existing `cerberus/` Python 3.11+ stdlib package
+**Approver:** Nicholas M. Grossi
 **Plan file:** `.kilo/plans/1797885079958-governance-engine-plan.md`
 
 ---

@@ -1,8 +1,8 @@
 # AXW-GAP-006: Data Retention, Privacy, and Security Documentation
 
-**Gap ID:** AXW-GAP-006  
-**Gap Type:** Missing information  
-**Source:** §4.3, §6.2, §11, §13 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register  
+**Gap ID:** AXW-GAP-006
+**Gap Type:** Missing information
+**Source:** §4.3, §6.2, §11, §13 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register
 **Status:** Open — Awaiting documentation and administrator review
 
 ---

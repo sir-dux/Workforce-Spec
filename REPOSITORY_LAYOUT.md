@@ -2,8 +2,8 @@
 
 ## Workforce Spec – Axiom Hive Governance and Agent Workflow
 
-**Version:** 1.0  
-**Status:** Draft – Under Construction  
+**Version:** 1.0
+**Status:** Draft – Under Construction
 
 ### 1. Root Directory Files
 

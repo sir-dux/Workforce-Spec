@@ -1,10 +1,10 @@
 ﻿# AI-Assisted Project Requirements Orchestration
 
-**Version:** 0.1  
-**Status:** Draft for administrator review  
-**Date:** December 17, 2026  
-**Language:** English  
-**Document type:** Technical specification  
+**Version:** 0.1
+**Status:** Draft for administrator review
+**Date:** December 17, 2026
+**Language:** English
+**Document type:** Technical specification
 **Implementation status:** Proposed design; implementation and acceptance testing are not established by this specification
 
 ## Status Conventions

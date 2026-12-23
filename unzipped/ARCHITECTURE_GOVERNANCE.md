@@ -2,9 +2,9 @@
 
 **Version:** 1.0
 **Status:** Draft
-**Date:** 2026-12-10  
-**Scope:** Workforce Spec support architecture  
-**Leadership:** Nicholas M. Grossi (commander leadership), Caden McCullen (commander leadership)  
+**Date:** 2026-12-10
+**Scope:** Workforce Spec support architecture
+**Leadership:** Nicholas M. Grossi (commander leadership), Caden McCullen (commander leadership)
 **Referral sources:** github.com/CadenMcCullenSoftware; github.com/CadenMcCullenSoftware/Agent-Logic-AxiomHive; github.com/CadenMcCullenSoftware/project-cerberus; github.com/CadenMcCullenSoftware/Delta-Swarm; github.com/CadenMcCullenSoftware/TM-HUNTER; github.com/CadenMcCullenSoftware/ethical-ai-research-framework
 
 ## 1. System Role

@@ -1,8 +1,8 @@
 # AXW-GAP-003: Approval Controls and Permission Model
 
-**Gap ID:** AXW-GAP-003  
-**Status:** Open — Awaiting administrator decision  
-**Source:** §4.2, §5.1, §9 — Axiom Hive Software Workflow Specification  
+**Gap ID:** AXW-GAP-003
+**Status:** Open — Awaiting administrator decision
+**Source:** §4.2, §5.1, §9 — Axiom Hive Software Workflow Specification
 **Date:** 2026-12-22
 
 ---

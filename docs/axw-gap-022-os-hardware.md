@@ -1,8 +1,8 @@
 # AXW-GAP-022: Platform-Wide Supported Operating Systems and Hardware Requirements
 
-**Gap ID:** AXW-GAP-022  
-**Gap Type:** Missing information  
-**Source:** §6.2 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register  
+**Gap ID:** AXW-GAP-022
+**Gap Type:** Missing information
+**Source:** §6.2 — Axiom Hive Software Workflow Specification, Axiom Hive Gap Register
 **Status:** Open — Awaiting documentation and administrator review
 
 ---
