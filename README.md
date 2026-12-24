@@ -18,6 +18,7 @@ The design is intended to:
 ## Start Here
 
 - [Complete specification report](SPEC_REPORT.md) - consolidated system design, architecture, controls, audit process, and current status.
+- [Current completeness review](REVIEW_COMPLETENESS.md) - repository-wide status, confirmed control gaps, validation results, and required administrator decisions.
 - [Structured project documentation](PROJECT_DOCUMENTATION.json) - implementation-ready JSON covering layout, architecture, setup, examples, role guidance, and continuity.
 - [Project implementation JSON Schema](PROJECT_IMPLEMENTATION_SCHEMA.json) - Draft-07 schema for project status, authority, requirements, and code-generation approval.
 - [Agent task cycle](docs/agent-cycle.md) - planner, worker, and reviewer workflow.
