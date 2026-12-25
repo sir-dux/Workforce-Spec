@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Governance Workflow Record",
+  "description": "Validates the supplied governance fields and allowed values only; it does not define gate progression or approval-record details.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "authority",
+    "workflow_gate",
+    "gate_status",
+    "content_tag",
+    "workflow_state",
+    "gate_decision"
+  ],
+  "properties": {
+    "authority": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Designated human approver holding final approval authority."
+    },
+    "workflow_gate": {
+      "type": "string",
+      "enum": [
+        "research_authorization",
+        "analysis_authorization",
+        "development_authorization",
+        "execution_authorization",
+        "release_authorization",
+        "role_lock_enforcement",
+        "lifecycle"
+      ],
+      "description": "The seventh gate is named only 'lifecycle'; any expanded label remains unresolved."
+    },
+    "gate_status": {
+      "type": "string",
+      "enum": ["resolved", "held", "checked"]
+    },
+    "content_tag": {
+      "type": "string",
+      "enum": ["A", "B", "C", "D", "E", "F"],
+      "description": "A: Active; B: New; C: Semantic continuation; D: Reference match; E: Substantial duplication; F: Decisions or open questions."
+    },
+    "workflow_state": {
+      "type": "string",
+      "enum": [
+        "Draft",
+        "Scoped",
+        "Planned",
+        "Ready",
+        "Awaiting Approval",
+        "Approved",
+        "Executing",
+        "Succeeded",
+        "Partial",
+        "Failed",
+        "Stopped",
+        "Blocked",
+        "Rollback Pending"
+      ]
+    },
+    "gate_decision": {
+      "type": "string",
+      "enum": ["allow", "deny", "ask", "defer"]
+    },
+    "structured_error": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "error_type",
+        "location",
+        "cause",
+        "impact",
+        "recovery_action"
+      ],
+      "properties": {
+        "error_type": { "type": "string" },
+        "location": { "type": "string" },
+        "cause": { "type": "string" },
+        "impact": { "type": "string" },
+        "recovery_action": {
+          "type": "string",
+          "enum": ["stop", "explain", "reset", "human review"]
+        }
+      }
+    },
+    "approval_record": {
+      "type": "object",
+      "description": "Pending: supplied details end after 'Approval record by'; fields are not defined."
+    }
+  }
+}

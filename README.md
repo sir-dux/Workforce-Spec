@@ -21,6 +21,7 @@ The design is intended to:
 - [Current completeness review](REVIEW_COMPLETENESS.md) - repository-wide status, confirmed control gaps, validation results, and required administrator decisions.
 - [Structured project documentation](PROJECT_DOCUMENTATION.json) - implementation-ready JSON covering layout, architecture, setup, examples, role guidance, and continuity.
 - [Project implementation JSON Schema](PROJECT_IMPLEMENTATION_SCHEMA.json) - Draft-07 schema for project status, authority, requirements, and code-generation approval.
+- [Governance workflow record JSON Schema](schemas/governance-workflow-record.schema.json) - validates the supplied workflow gates, statuses, tags, states, decisions, and structured errors without defining gate progression or unresolved approval fields.
 - [Agent task cycle](docs/agent-cycle.md) - planner, worker, and reviewer workflow.
 - [Five-step implementation sequence](docs/five-step-implementation-sequence.md) - Select, Apply, Configure, Structure, Generate.
 - [Axiom Hive governance documentation index](docs/README.md) - detailed governance documents.
@@ -87,6 +88,9 @@ The complete report identifies authority-model alignment questions and acceptanc
 python -m unittest discover -s tests -p "test_*.py" -v
 python -m cerberus pipeline --input .agents/skills/cerberus/examples/sample-session.json
 python -m cerberus validate-record --schema schemas/af-pipeline-record.schema.json --input .agents/skills/cerberus/examples/sample-session.json
+python -m cerberus validate-record --schema schemas/governance-workflow-record.schema.json --input path/to/governance-record.json
 ```
 
 The package uses the Python 3.11+ standard library. A passing local test run verifies the implementation behavior in this repository; it does not replace the required human review for a consequential release.
+
+The governance workflow schema checks one gate record's supplied fields and allowed values. It does not define gate order or transitions. The expanded lifecycle label and approval-record fields remain unresolved.

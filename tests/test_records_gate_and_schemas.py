@@ -116,6 +116,67 @@ class OperationalRecordsAndGateTests(unittest.TestCase):
 class SchemaAndCliTests(unittest.TestCase):
     """Verify Draft 2020-12 JSON schemas and CLI/skill execution."""
 
+    def test_governance_workflow_schema_validates_supplied_fields(self) -> None:
+        schema = load_schema(_SCHEMAS_DIR / "governance-workflow-record.schema.json")
+        record = {
+            "authority": "Administrator",
+            "workflow_gate": "research_authorization",
+            "gate_status": "checked",
+            "content_tag": "A",
+            "workflow_state": "Awaiting Approval",
+            "gate_decision": "ask",
+            "structured_error": {
+                "error_type": "missing_input",
+                "location": "requirements",
+                "cause": "A required detail was not supplied.",
+                "impact": "The next gate cannot be evaluated.",
+                "recovery_action": "human review",
+            },
+        }
+        self.assertEqual(validate_instance(record, schema), [])
+
+        record["workflow_gate"] = "lifecycle"
+        self.assertEqual(validate_instance(record, schema), [])
+
+    def test_governance_workflow_schema_rejects_unsupported_values(self) -> None:
+        schema = load_schema(_SCHEMAS_DIR / "governance-workflow-record.schema.json")
+        base_record = {
+            "authority": "Administrator",
+            "workflow_gate": "research_authorization",
+            "gate_status": "checked",
+            "content_tag": "A",
+            "workflow_state": "Ready",
+            "gate_decision": "allow",
+        }
+        invalid_values = {
+            "workflow_gate": "planning",
+            "gate_status": "started",
+            "content_tag": "G",
+            "workflow_state": "In Review",
+            "gate_decision": "approve",
+        }
+        for field, value in invalid_values.items():
+            with self.subTest(field=field):
+                record = dict(base_record)
+                record[field] = value
+                errors = validate_instance(record, schema)
+                self.assertTrue(any(f"$.{field}:" in error for error in errors))
+
+        record = dict(base_record)
+        record["structured_error"] = {
+            "error_type": "missing_input",
+            "location": "requirements",
+            "impact": "The next gate cannot be evaluated.",
+            "recovery_action": "human review",
+        }
+        errors = validate_instance(record, schema)
+        self.assertTrue(any("$.structured_error" in error and "cause" in error for error in errors))
+
+        record["structured_error"]["cause"] = "A required detail was not supplied."
+        record["structured_error"]["recovery_action"] = "continue"
+        errors = validate_instance(record, schema)
+        self.assertTrue(any("recovery_action" in error for error in errors))
+
     def test_all_schemas_validate_valid_and_reject_invalid_instances(self) -> None:
         with _SAMPLE_SESSION.open("r", encoding="utf-8") as handle:
             sample = json.load(handle)
